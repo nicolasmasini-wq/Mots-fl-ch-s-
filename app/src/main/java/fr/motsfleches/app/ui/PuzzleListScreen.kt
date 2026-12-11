@@ -47,6 +47,12 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import fr.motsfleches.app.data.PuzzleSummary
 import fr.motsfleches.core.Puzzle
+import fr.motsfleches.core.Theme
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -64,7 +70,8 @@ fun PuzzleListScreen(
 
     if (askLevel) {
         NewPuzzleDialog(
-            onPick = { lvl -> askLevel = false; vm.generate(lvl, onOpen) },
+            initialLevel = level ?: 1,
+            onCreate = { lvl, theme -> askLevel = false; vm.generate(lvl, theme, onOpen) },
             onDismiss = { askLevel = false },
         )
     }
@@ -93,11 +100,7 @@ fun PuzzleListScreen(
         },
         floatingActionButton = {
             ExtendedFloatingActionButton(
-                onClick = {
-                    // Niveau déjà choisi dans le filtre : on génère directement, sinon on demande.
-                    val lvl = level
-                    if (lvl != null) vm.generate(lvl, onOpen) else askLevel = true
-                },
+                onClick = { if (!generating) askLevel = true },
                 containerColor = Palette.mystery,
                 contentColor = Color.White,
                 icon = {
@@ -126,24 +129,49 @@ fun PuzzleListScreen(
     }
 }
 
-/** Choix du niveau de la grille à générer. */
+/** Nouvelle grille : choix du niveau, puis du thème (ou sans thème). */
 @Composable
-private fun NewPuzzleDialog(onPick: (Int) -> Unit, onDismiss: () -> Unit) {
+private fun NewPuzzleDialog(initialLevel: Int, onCreate: (Int, Theme?) -> Unit, onDismiss: () -> Unit) {
+    var lvl by rememberSaveable { mutableIntStateOf(initialLevel) }
+    var themeName by rememberSaveable { mutableStateOf<String?>(null) }
+    val theme = Theme.entries.firstOrNull { it.name == themeName }
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text("Nouvelle grille", style = MaterialTheme.typography.headlineSmall) },
         text = {
-            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Puzzle.DIFFICULTY_LEVELS.forEach { lvl ->
-                    OutlinedButton(onClick = { onPick(lvl) }, modifier = Modifier.fillMaxWidth()) {
-                        LevelBadge(lvl)
-                        Spacer(Modifier.width(12.dp))
-                        Text(LEVEL_NAMES.getValue(lvl), modifier = Modifier.weight(1f))
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text("Niveau", style = MaterialTheme.typography.titleMedium)
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Puzzle.DIFFICULTY_LEVELS.forEach { l ->
+                        FilterChip(
+                            selected = l == lvl,
+                            onClick = { lvl = l },
+                            label = { Text("$l") },
+                            colors = FilterChipDefaults.filterChipColors(
+                                selectedContainerColor = Palette.level(l),
+                                selectedLabelColor = Color.White,
+                            ),
+                        )
                     }
+                }
+                Text(LEVEL_NAMES.getValue(lvl), color = Palette.level(lvl), fontWeight = FontWeight.SemiBold)
+                Spacer(Modifier.height(4.dp))
+                Text("Thème", style = MaterialTheme.typography.titleMedium)
+                FilterChip(
+                    selected = theme == null,
+                    onClick = { themeName = null },
+                    label = { Text("🎲 Sans thème") },
+                )
+                Theme.entries.forEach { t ->
+                    FilterChip(
+                        selected = t == theme,
+                        onClick = { themeName = t.name },
+                        label = { Text("${t.emoji} ${t.label}") },
+                    )
                 }
             }
         },
-        confirmButton = {},
+        confirmButton = { Button(onClick = { onCreate(lvl, theme) }) { Text("Créer la grille") } },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Annuler") } },
     )
 }

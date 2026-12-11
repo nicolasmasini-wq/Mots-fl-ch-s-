@@ -19,6 +19,7 @@ import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import fr.motsfleches.core.Scoring
+import fr.motsfleches.core.Theme
 import fr.motsfleches.app.data.ScoreEntity
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.FlowPreview
@@ -58,13 +59,13 @@ class PuzzleListViewModel(private val repo: PuzzleRepository, private val handle
         viewModelScope.launch { repo.seedFromAssets() }
     }
 
-    /** Génère une grille aléatoire du niveau [level] puis appelle [onReady] avec son identifiant. */
-    fun generate(level: Int, onReady: (String) -> Unit) {
+    /** Génère une grille aléatoire (niveau, thème facultatif) puis appelle [onReady] avec son identifiant. */
+    fun generate(level: Int, theme: Theme?, onReady: (String) -> Unit) {
         if (_generating.value) return
         _generating.value = true
         viewModelScope.launch {
             try {
-                onReady(repo.generate(level))
+                onReady(repo.generate(level, theme))
             } catch (e: GenerationException) {
                 _error.value = "La génération a échoué, réessaie."
             } finally {

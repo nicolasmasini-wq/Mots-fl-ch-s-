@@ -56,13 +56,14 @@ import fr.motsfleches.core.Direction
 import fr.motsfleches.core.GameState
 import fr.motsfleches.core.Pos
 import fr.motsfleches.core.Scoring
+import fr.motsfleches.core.Theme
 import kotlinx.coroutines.delay
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun GameScreen(
     onBack: () -> Unit,
-    onNewPuzzle: (level: Int) -> Unit,
+    onNewPuzzle: (level: Int, theme: Theme?) -> Unit,
     onSettings: () -> Unit,
     soundEnabled: Boolean,
     vm: GameViewModel = viewModel(factory = GameViewModel.Factory),
@@ -97,6 +98,9 @@ fun GameScreen(
                 title = {
                     Column {
                         Text("Niveau $level · ${LEVEL_NAMES[level]}", style = MaterialTheme.typography.titleMedium)
+                        current?.game?.puzzle?.theme?.let { theme ->
+                            Text("${theme.emoji} ${theme.label}", style = MaterialTheme.typography.bodySmall)
+                        }
                     }
                 },
                 navigationIcon = { TextButton(onClick = onBack) { Text("‹ Grilles", color = Color.White) } },
@@ -133,7 +137,7 @@ fun GameScreen(
             VictoryDialog(
                 result = result,
                 mystery = game.puzzle.mystery?.word,
-                onNewPuzzle = { vm.dismissVictory(); onNewPuzzle(level) },
+                onNewPuzzle = { vm.dismissVictory(); onNewPuzzle(level, game.puzzle.theme) },
                 onBackToList = { vm.dismissVictory(); onBack() },
                 onClose = vm::dismissVictory,
             )

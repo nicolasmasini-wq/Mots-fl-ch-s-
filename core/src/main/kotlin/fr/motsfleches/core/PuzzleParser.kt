@@ -25,6 +25,8 @@ data class PuzzleDto(
     val grid: List<String>,
     val clues: List<ClueDto>,
     val mystery: MysteryDto? = null,
+    /** Nom du thème ([Theme]), ou null pour une grille sans thème. */
+    val theme: String? = null,
 )
 
 /** Mot mystère : `cells` = positions [ligne, colonne] de chaque lettre, dans l'ordre du mot. */
@@ -96,7 +98,8 @@ object PuzzleParser {
             }
             Mystery(word, m.hint, positions)
         }
-        val puzzle = Puzzle(dto.id, dto.title, dto.difficulty, width, height, cells, clues, mystery)
+        val theme = dto.theme?.let { name -> Theme.entries.firstOrNull { it.name == name } }
+        val puzzle = Puzzle(dto.id, dto.title, dto.difficulty, width, height, cells, clues, mystery, theme)
         puzzle.letterPositions.firstOrNull { puzzle.cluesAt(it).isEmpty() }?.let {
             throw PuzzleFormatException("La case (${it.row}, ${it.col}) n'appartient à aucun mot")
         }

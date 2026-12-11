@@ -34,10 +34,10 @@ class MainActivity : ComponentActivity() {
                     composable("game/{puzzleId}") {
                         GameScreen(
                             onBack = { nav.popBackStack() },
-                            onNewPuzzle = { level ->
-                                // Enchaîner : nouvelle grille du même niveau, à la place de celle-ci.
+                            onNewPuzzle = { level, theme ->
+                                // Enchaîner : nouvelle grille du même niveau et du même thème.
                                 scope.launch {
-                                    runCatching { app.repository.generate(level) }.onSuccess { id ->
+                                    runCatching { app.repository.generate(level, theme) }.onSuccess { id ->
                                         nav.navigate("game/$id") { popUpTo("list") }
                                     }
                                 }

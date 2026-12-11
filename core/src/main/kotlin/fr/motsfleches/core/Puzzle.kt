@@ -45,6 +45,8 @@ class Puzzle(
     val clues: List<Clue>,
     /** Mot mystère facultatif : ses lettres sont cachées dans les cases [Mystery.cells]. */
     val mystery: Mystery? = null,
+    /** Thème de la grille, ou null (sans thème). */
+    val theme: Theme? = null,
 ) {
     /** Numéro (à partir de 1) de la lettre du mot mystère portée par la case, ou null. */
     fun mysteryNumber(pos: Pos): Int? = mystery?.cells?.indexOf(pos)?.takeIf { it >= 0 }?.plus(1)

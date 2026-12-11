@@ -8,6 +8,7 @@ import fr.motsfleches.core.PuzzleGenerator
 import fr.motsfleches.core.Puzzle
 import fr.motsfleches.core.PuzzleParser
 import fr.motsfleches.core.Scoring
+import fr.motsfleches.core.Theme
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -39,10 +40,12 @@ class PuzzleRepository(
      * Génère une grille aléatoire du niveau demandé, entièrement hors ligne, l'enregistre
      * et renvoie son identifiant.
      */
-    suspend fun generate(level: Int): String {
+    suspend fun generate(level: Int, theme: Theme? = null): String {
         val now = System.currentTimeMillis()
+        val number = now % 100_000
+        val title = if (theme == null) "Grille aléatoire n° $number" else "${theme.emoji} ${theme.label} n° $number"
         val dto = withContext(Dispatchers.Default) {
-            generator.generateDto(level, id = "gen-$level-$now", title = "Grille aléatoire n° ${now % 100_000}")
+            generator.generateDto(level, id = "gen-$level-$now", title = title, theme = theme)
         }
         withContext(Dispatchers.IO) {
             puzzleDao.insertAll(listOf(PuzzleEntity(dto.id, dto.title, level, PuzzleParser.toJson(dto), "generated", now)))

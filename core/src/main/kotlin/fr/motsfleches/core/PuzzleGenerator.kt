@@ -44,25 +44,49 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
         private const val NODE_LIMIT = 1_200
     }
 
-    fun generate(level: Int, id: String = "gen-$level-${random.nextInt(1_000_000)}", title: String? = null): Puzzle =
-        PuzzleParser.fromDto(generateDto(level, id, title))
+    fun generate(
+        level: Int,
+        id: String = "gen-$level-${random.nextInt(1_000_000)}",
+        title: String? = null,
+        theme: Theme? = null,
+    ): Puzzle = PuzzleParser.fromDto(generateDto(level, id, title, theme))
 
-    /** Comme [generate], mais renvoie la grille au format JSON-able (pour la stocker). */
-    fun generateDto(level: Int, id: String = "gen-$level-${random.nextInt(1_000_000)}", title: String? = null): PuzzleDto =
-        generate(configFor(level), level, id, title ?: "Grille aléatoire · niveau $level")
+    /**
+     * Comme [generate], mais renvoie la grille au format JSON-able (pour la stocker).
+     * Avec un [theme], les mots du thème passent en priorité (avec leur définition « thème »),
+     * et le mot mystère est pris dans le thème. Les autres mots servent à compléter la grille.
+     */
+    fun generateDto(
+        level: Int,
+        id: String = "gen-$level-${random.nextInt(1_000_000)}",
+        title: String? = null,
+        theme: Theme? = null,
+    ): PuzzleDto = generate(configFor(level), level, id, title ?: "Grille aléatoire · niveau $level", theme)
 
-    private fun generate(config: LevelConfig, level: Int, id: String, title: String): PuzzleDto {
+    private fun generate(config: LevelConfig, level: Int, id: String, title: String, theme: Theme?): PuzzleDto {
+        // Les mots du thème sont admis un niveau au-dessus de celui de la grille, pour en avoir assez.
         val words = dictionary.entries.filter {
-            it.level in config.wordLevels && it.word.length <= config.maxWordLength && it.clues.isNotEmpty()
+            val maxLevel = if (it.inTheme(theme)) config.wordLevels.last + 1 else config.wordLevels.last
+            it.level in config.wordLevels.first..maxLevel &&
+                it.word.length <= config.maxWordLength &&
+                it.cluesFor(theme).isNotEmpty()
         }
-        val index = WordIndex(words)
-        repeat(MAX_ATTEMPTS) {
+        val index = WordIndex(words, theme)
+        repeat(MAX_ATTEMPTS) { attempt ->
+            // Avec un thème, on vise d'abord ~40 % de mots du thème, puis moins si la grille résiste.
+            val themedShare = when {
+                theme == null -> 0.0
+                attempt < 200 -> 0.3
+                attempt < 500 -> 0.15
+                else -> 0.0
+            }
             val pattern = randomPattern(config) ?: return@repeat
             val slots = slotsOf(pattern)
             if (slots.any { index.countOfLength(it.cells.size) == 0 }) return@repeat
             if (slots.count { it.cells.size == 2 } > slots.size * config.maxShortShare) return@repeat
-            val filled = Filler(pattern, slots, index, preferredLevel = config.wordLevels.last).fill() ?: return@repeat
-            return build(pattern, slots, filled, level, id, title)
+            val filled = Filler(pattern, slots, index, config.wordLevels.last, theme, themedShare).fill()
+                ?: return@repeat
+            return build(pattern, slots, filled, level, id, title, theme)
         }
         throw GenerationException("Impossible de générer une grille de niveau $level avec ce dictionnaire")
     }
@@ -144,7 +168,7 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
     // ---------------------------------------------------------------- remplissage
 
     /** Index des mots par longueur et par (position, lettre), sous forme de BitSet. */
-    private class WordIndex(words: List<WordEntry>) {
+    private class WordIndex(words: List<WordEntry>, theme: Theme?) {
         val byLength: Map<Int, List<WordEntry>> = words.groupBy { it.word.length }
         private val masks: Map<Int, Array<Array<BitSet>>> = byLength.mapValues { (len, list) ->
             Array(len) { i ->
@@ -152,6 +176,11 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
                     BitSet(list.size).also { bs -> list.forEachIndexed { k, e -> if (e.word[i] - 'A' == letter) bs.set(k) } }
                 }
             }
+        }
+
+        /** Mots du thème, par longueur. */
+        val themed: Map<Int, BitSet> = byLength.mapValues { (_, list) ->
+            BitSet(list.size).also { bs -> list.forEachIndexed { k, e -> if (e.inTheme(theme)) bs.set(k) } }
         }
 
         fun countOfLength(len: Int) = byLength[len]?.size ?: 0
@@ -172,11 +201,17 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
         private val index: WordIndex,
         /** Les mots de ce niveau (ou du niveau juste en dessous) sont essayés en priorité. */
         private val preferredLevel: Int,
+        /** Les mots de ce thème sont essayés en tout premier. */
+        private val theme: Theme?,
+        themedShare: Double,
     ) {
         private val letters = Array(clue.size) { CharArray(clue[0].size) { ' ' } }
         private val assigned = arrayOfNulls<WordEntry>(slots.size)
         private val used = HashSet<String>()
         private var nodes = 0
+        /** Nombre de mots du thème que l'on cherche à placer en priorité. */
+        private val themedTarget = (slots.size * themedShare).toInt()
+        private var themedPlaced = 0
 
         fun fill(): List<WordEntry>? = if (solve()) assigned.map { it!! } else null
 
@@ -187,6 +222,9 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
             // Emplacement le plus contraint d'abord.
             var best = -1
             var bestCandidates: BitSet? = null
+            // Emplacement le plus contraint parmi ceux qui peuvent recevoir un mot du thème.
+            var bestThemed = -1
+            var bestThemedCandidates: BitSet? = null
             for (i in slots.indices) {
                 if (assigned[i] != null) continue
                 val cands = index.candidates(patternOf(slots[i]))
@@ -194,16 +232,31 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
                 var k = cands.nextSetBit(0)
                 while (k >= 0) { if (list[k].word in used) cands.clear(k); k = cands.nextSetBit(k + 1) }
                 if (cands.isEmpty) return false
-                if (bestCandidates == null || cands.cardinality() < bestCandidates.cardinality()) {
+                val n = cands.cardinality()
+                if (bestCandidates == null || n < bestCandidates.cardinality()) {
                     best = i; bestCandidates = cands
+                }
+                if (themedPlaced < themedTarget && cands.intersects(index.themed.getValue(slots[i].cells.size)) &&
+                    (bestThemedCandidates == null || n < bestThemedCandidates.cardinality())
+                ) {
+                    bestThemed = i; bestThemedCandidates = cands
                 }
             }
             if (best == -1) return true
+            // Un emplacement à une seule possibilité passe d'abord ; sinon on place un mot du thème.
+            if (bestThemed != -1 && bestCandidates!!.cardinality() > 1) {
+                best = bestThemed; bestCandidates = bestThemedCandidates
+            }
 
             val slot = slots[best]
             val list = index.byLength.getValue(slot.cells.size)
             val order = buildList { var k = bestCandidates!!.nextSetBit(0); while (k >= 0) { add(k); k = bestCandidates.nextSetBit(k + 1) } }
-                .map { it to random.nextDouble() - if (list[it].level >= preferredLevel - 1) 0.5 else 0.0 }
+                .map {
+                    val e = list[it]
+                    it to random.nextDouble() -
+                        (if (e.level >= preferredLevel - 1) 0.5 else 0.0) -
+                        (if (e.inTheme(theme)) 1.5 else 0.0)
+                }
                 .sortedBy { it.second }
                 .map { it.first }
             for (k in order) {
@@ -212,7 +265,10 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
                 slot.cells.forEachIndexed { i, p -> letters[p.row][p.col] = entry.word[i] }
                 assigned[best] = entry
                 used.add(entry.word)
+                val themedWord = entry.inTheme(theme)
+                if (themedWord) themedPlaced++
                 if (solve()) return true
+                if (themedWord) themedPlaced--
                 used.remove(entry.word)
                 assigned[best] = null
                 slot.cells.forEachIndexed { i, p -> letters[p.row][p.col] = previous[i] }
@@ -228,34 +284,47 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
      * Choisit un mot mystère dont toutes les lettres se trouvent dans des cases différentes
      * de la grille (hors mots déjà placés), et tire au hasard une case pour chaque lettre.
      */
-    private fun pickMystery(grid: List<StringBuilder>, placed: List<WordEntry>, level: Int): MysteryDto? {
+    private fun pickMystery(grid: List<StringBuilder>, placed: List<WordEntry>, level: Int, theme: Theme?): MysteryDto? {
         val byLetter = HashMap<Char, MutableList<Pos>>()
         grid.forEachIndexed { r, line -> line.forEachIndexed { c, ch -> if (ch != '#') byLetter.getOrPut(ch) { mutableListOf() }.add(Pos(r, c)) } }
         val inGrid = placed.map { it.word }.toSet()
         val maxLen = (4 + level).coerceAtMost(8)
         val candidates = dictionary.entries
-            .filter { it.word.length in 5..maxLen && it.level <= level && it.word !in inGrid && it.clues.isNotEmpty() }
+            .filter { it.word.length in 5..maxLen && it.word !in inGrid && it.cluesFor(theme).isNotEmpty() }
+            .filter { if (it.inTheme(theme)) it.level <= level + 1 else it.level <= level }
             .shuffled(random)
+            // Mot mystère du thème en priorité.
+            .sortedByDescending { it.inTheme(theme) }
         for (entry in candidates) {
             val needed = entry.word.groupingBy { it }.eachCount()
             if (needed.any { (ch, n) -> (byLetter[ch]?.size ?: 0) < n }) continue
             val pools = byLetter.mapValues { it.value.shuffled(random).toMutableList() }
             val cells = entry.word.map { ch -> pools.getValue(ch).removeAt(0) }
-            return MysteryDto(entry.word, entry.clues.random(random), cells.map { listOf(it.row, it.col) })
+            return MysteryDto(entry.word, entry.cluesFor(theme).random(random), cells.map { listOf(it.row, it.col) })
         }
         return null
     }
 
     // ---------------------------------------------------------------- assemblage
 
-    private fun build(clue: Array<BooleanArray>, slots: List<Slot>, words: List<WordEntry>, level: Int, id: String, title: String): PuzzleDto {
+    private fun build(
+        clue: Array<BooleanArray>,
+        slots: List<Slot>,
+        words: List<WordEntry>,
+        level: Int,
+        id: String,
+        title: String,
+        theme: Theme?,
+    ): PuzzleDto {
         val grid = clue.indices.map { r -> CharArray(clue[0].size) { '#' }.concatToString() }.map { StringBuilder(it) }
         val clues = slots.mapIndexed { i, slot ->
             val entry = words[i]
             slot.cells.forEachIndexed { k, p -> grid[p.row].setCharAt(p.col, entry.word[k]) }
-            ClueDto(slot.clueCell.row, slot.clueCell.col, slot.direction, entry.clues.random(random))
+            ClueDto(slot.clueCell.row, slot.clueCell.col, slot.direction, entry.cluesFor(theme).random(random))
         }
-        val dto = PuzzleDto(id, title, level, grid.map { it.toString() }, clues, pickMystery(grid, words, level))
+        val dto = PuzzleDto(
+            id, title, level, grid.map { it.toString() }, clues, pickMystery(grid, words, level, theme), theme?.name,
+        )
         PuzzleParser.fromDto(dto) // vérifie la grille produite
         return dto
     }

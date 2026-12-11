@@ -120,3 +120,36 @@ class MysteryAndScoringTest {
         assertEquals(s.entries, back.entries)
     }
 }
+
+class ThemeTest {
+    private val dictionary = Dictionary.loadDefault()
+
+    @Test fun `les ligatures sont dépliées`() {
+        assertEquals("COEUR", Dictionary.normalizeWord("cœur"))
+        val words = dictionary.entries.map { it.word }.toSet()
+        assertTrue("OEUF" in words && "COEUR" in words && "SOEUR" in words)
+        assertTrue("UF" !in words && "CUR" !in words)
+    }
+
+    @Test fun `chaque thème a des mots et donne des grilles thématiques`() {
+        for (theme in Theme.entries) {
+            assertTrue("Trop peu de mots pour $theme", dictionary.themeSize(theme) >= 60)
+            for (level in Puzzle.DIFFICULTY_LEVELS) {
+                val gen = PuzzleGenerator(dictionary, Random(theme.ordinal * 10L + level))
+                val t0 = System.nanoTime()
+                val dto = gen.generateDto(level, "t", "t", theme)
+                val ms = (System.nanoTime() - t0) / 1_000_000
+                val p = PuzzleParser.fromDto(dto)
+                val known = dictionary.entries.associateBy { it.word }
+                val themed = p.clues.count { known.getValue(it.answer).inTheme(theme) }
+                println("THEME ${theme.label} niveau $level ($ms ms) : $themed mots du thème sur ${p.clues.size}, mystère ${p.mystery?.word} (${p.mystery?.hint})")
+                assertEquals(theme.name, dto.theme)
+                assertTrue("Aucun mot du thème $theme au niveau $level", themed >= 2)
+                // Un mot du thème porte sa définition « thème ».
+                p.clues.filter { known.getValue(it.answer).inTheme(theme) }.forEach {
+                    assertTrue(it.text in known.getValue(it.answer).cluesFor(theme))
+                }
+            }
+        }
+    }
+}

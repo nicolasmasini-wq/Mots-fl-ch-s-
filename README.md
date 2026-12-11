@@ -65,6 +65,14 @@ Le dictionnaire est `core/src/main/resources/fr/motsfleches/core/dictionnaire.ts
 (une ligne par mot : `MOT<TAB>niveau<TAB>définition 1|définition 2`, accents permis).
 Il contient environ 1 760 mots. Plus il est riche, plus les grilles sont variées.
 
+## Thèmes
+
+« Nouvelle grille » propose un niveau puis un thème : 🎬 Cinéma, ⚽ Sport, 🌍 Géographie, 🍳 Cuisine,
+🎓 Culture générale, ou 🎲 Sans thème. Les mots du thème (fichier
+`core/src/main/resources/fr/motsfleches/core/themes.tsv`, environ 140 à 170 par thème) sont placés en
+priorité avec une définition propre au thème, et le mot mystère est pris dans le thème. Le reste de la
+grille est complété avec le dictionnaire général.
+
 ## Mot mystère, chrono et score
 
 - Chaque grille générée cache un **mot mystère** : ses lettres sont numérotées dans la grille
