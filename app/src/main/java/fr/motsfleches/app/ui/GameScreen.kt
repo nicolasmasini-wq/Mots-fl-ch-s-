@@ -363,6 +363,7 @@ private fun VictoryDialog(
                 }
             }
         },
+    )
 }
 
 @Composable
