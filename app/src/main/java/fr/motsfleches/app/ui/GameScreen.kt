@@ -32,6 +32,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -132,6 +134,7 @@ fun GameScreen(
                 result = result,
                 mystery = game.puzzle.mystery?.word,
                 onNewPuzzle = { vm.dismissVictory(); onNewPuzzle(level) },
+                onBackToList = { vm.dismissVictory(); onBack() },
                 onClose = vm::dismissVictory,
             )
         }
@@ -312,9 +315,22 @@ private fun ClueBar(clue: Clue?, solved: Boolean) {
 }
 
 @Composable
-private fun VictoryDialog(result: Scoring.Result, mystery: String?, onNewPuzzle: () -> Unit, onClose: () -> Unit) {
+private fun VictoryDialog(
+    result: Scoring.Result,
+    mystery: String?,
+    onNewPuzzle: () -> Unit,
+    onBackToList: () -> Unit,
+    onClose: () -> Unit,
+) {
+    // Les boutons ne réagissent qu'après 1,5 s : un doigt encore en train de taper sur le
+    // clavier ne doit pas lancer une nouvelle grille par accident.
+    var armed by remember { mutableStateOf(false) }
+    LaunchedEffect(Unit) {
+        delay(1_500)
+        armed = true
+    }
     AlertDialog(
-        onDismissRequest = onClose,
+        onDismissRequest = { if (armed) onClose() },
         title = { Text("Grille terminée !", style = MaterialTheme.typography.headlineSmall) },
         text = {
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxWidth()) {
@@ -333,9 +349,20 @@ private fun VictoryDialog(result: Scoring.Result, mystery: String?, onNewPuzzle:
                 }
             }
         },
-        confirmButton = { Button(onClick = onNewPuzzle) { Text("Nouvelle grille") } },
-        dismissButton = { TextButton(onClick = onClose) { Text("Fermer") } },
-    )
+        // Le joueur choisit la suite : rien ne démarre tout seul.
+        confirmButton = {
+            Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Button(onClick = onClose, enabled = armed, modifier = Modifier.fillMaxWidth()) {
+                    Text("Voir ma grille")
+                }
+                OutlinedButton(onClick = onBackToList, enabled = armed, modifier = Modifier.fillMaxWidth()) {
+                    Text("Retour aux grilles")
+                }
+                TextButton(onClick = onNewPuzzle, enabled = armed, modifier = Modifier.fillMaxWidth()) {
+                    Text("Nouvelle grille du même niveau")
+                }
+            }
+        },
 }
 
 @Composable
