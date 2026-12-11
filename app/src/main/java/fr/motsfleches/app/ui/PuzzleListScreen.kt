@@ -53,6 +53,7 @@ import fr.motsfleches.core.Puzzle
 fun PuzzleListScreen(
     onOpen: (String) -> Unit,
     onRecords: () -> Unit,
+    onSettings: () -> Unit,
     vm: PuzzleListViewModel = viewModel(factory = PuzzleListViewModel.Factory),
 ) {
     val puzzles by vm.puzzles.collectAsStateWithLifecycle()
@@ -80,9 +81,12 @@ fun PuzzleListScreen(
         topBar = {
             TopAppBar(
                 title = { Text("Mots fléchés", style = MaterialTheme.typography.headlineSmall) },
-                actions = { TextButton(onClick = onRecords) { Text("🏆 Records", color = Color.White) } },
+                actions = {
+                    TextButton(onClick = onRecords) { Text("🏆 Records", color = Color.White) }
+                    TextButton(onClick = onSettings) { Text("⚙", color = Color.White, fontSize = 20.sp) }
+                },
                 colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = Palette.Ink,
+                    containerColor = Palette.topBar,
                     titleContentColor = Color.White,
                 ),
             )
@@ -94,7 +98,7 @@ fun PuzzleListScreen(
                     val lvl = level
                     if (lvl != null) vm.generate(lvl, onOpen) else askLevel = true
                 },
-                containerColor = Palette.Mystery,
+                containerColor = Palette.mystery,
                 contentColor = Color.White,
                 icon = {
                     if (generating) CircularProgressIndicator(Modifier.size(20.dp), color = Color.White, strokeWidth = 2.dp)
@@ -184,7 +188,7 @@ private fun PuzzleList(list: List<PuzzleSummary>, onOpen: (String) -> Unit) {
         items(list, key = { it.id }) { p ->
             Card(
                 onClick = { onOpen(p.id) },
-                colors = CardDefaults.cardColors(containerColor = Color.White),
+                colors = CardDefaults.cardColors(containerColor = Palette.card),
                 elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
                 modifier = Modifier.fillMaxWidth(),
             ) {
@@ -192,7 +196,7 @@ private fun PuzzleList(list: List<PuzzleSummary>, onOpen: (String) -> Unit) {
                     LevelBadge(p.difficulty)
                     Spacer(Modifier.width(14.dp))
                     Column(Modifier.weight(1f)) {
-                        Text(p.title, style = MaterialTheme.typography.titleMedium, color = Palette.Ink)
+                        Text(p.title, style = MaterialTheme.typography.titleMedium, color = Palette.ink)
                         Text(
                             LEVEL_NAMES.getValue(p.difficulty),
                             style = MaterialTheme.typography.bodyMedium,
@@ -202,11 +206,11 @@ private fun PuzzleList(list: List<PuzzleSummary>, onOpen: (String) -> Unit) {
                     when {
                         p.solved -> Text(
                             "★".repeat(p.stars) + "☆".repeat(3 - p.stars),
-                            color = Palette.Gold,
+                            color = Palette.gold,
                             fontSize = 22.sp,
                         )
-                        p.started -> Text("En cours", color = Palette.InkLight, fontWeight = FontWeight.SemiBold)
-                        else -> Text("Nouvelle", color = Palette.Mystery, fontWeight = FontWeight.SemiBold)
+                        p.started -> Text("En cours", color = Palette.inkLight, fontWeight = FontWeight.SemiBold)
+                        else -> Text("Nouvelle", color = Palette.mystery, fontWeight = FontWeight.SemiBold)
                     }
                 }
             }

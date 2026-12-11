@@ -71,6 +71,9 @@ Plus il est riche, plus les grilles sont variées et moins elles contiennent de 
   et apparaissent en haut de l'écran au fur et à mesure qu'on les trouve.
 - **Compte à rebours** : temps cible de 4, 7, 10 ou 14 minutes selon le niveau ; ensuite le chrono continue.
 - **Score** (`core/.../Scoring.kt`) : 1 000 × niveau, + 2 × niveau par seconde d'avance, − 100 par lettre révélée.
+- **Sanction du retard** : − 2 × niveau par seconde de dépassement (plancher 100 × niveau), note limitée à 2 étoiles.
+- **Lettre fausse** : la case passe au rouge pendant 2 secondes.
+- **Réglages** (⚙) : couleur des cases (5 choix), mode nuit (système / clair / sombre), son on/off.
 - **Étoiles** : 3 sans aide et dans le temps, 2 avec au plus 2 aides ou dans 1,5 × le temps, 1 sinon.
 - **Records** : les 10 meilleurs scores par niveau, gardés sur le téléphone. Le classement mondial
   passera par Google Play Jeux au moment de la publication.

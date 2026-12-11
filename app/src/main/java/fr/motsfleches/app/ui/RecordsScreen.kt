@@ -50,7 +50,7 @@ fun RecordsScreen(onBack: () -> Unit, vm: RecordsViewModel = viewModel(factory =
             TopAppBar(
                 title = { Text("🏆 Records", style = MaterialTheme.typography.headlineSmall) },
                 navigationIcon = { TextButton(onClick = onBack) { Text("‹ Grilles", color = Color.White) } },
-                colors = TopAppBarDefaults.topAppBarColors(containerColor = Palette.Ink, titleContentColor = Color.White),
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = Palette.topBar, titleContentColor = Color.White),
             )
         },
     ) { padding ->
@@ -69,7 +69,7 @@ fun RecordsScreen(onBack: () -> Unit, vm: RecordsViewModel = viewModel(factory =
             }
             LazyColumn(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 itemsIndexed(scores, key = { _, s -> s.id }) { i, s ->
-                    Card(colors = CardDefaults.cardColors(containerColor = Color.White), modifier = Modifier.fillMaxWidth()) {
+                    Card(colors = CardDefaults.cardColors(containerColor = Palette.card), modifier = Modifier.fillMaxWidth()) {
                         Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
                             Text(
                                 when (i) { 0 -> "🥇"; 1 -> "🥈"; 2 -> "🥉"; else -> "${i + 1}." },
@@ -77,14 +77,14 @@ fun RecordsScreen(onBack: () -> Unit, vm: RecordsViewModel = viewModel(factory =
                                 modifier = Modifier.width(40.dp),
                             )
                             Column(Modifier.weight(1f)) {
-                                Text("${s.score} points", fontWeight = FontWeight.Bold, color = Palette.Ink, fontSize = 18.sp)
+                                Text("${s.score} points", fontWeight = FontWeight.Bold, color = Palette.ink, fontSize = 18.sp)
                                 Text(
                                     "⏱ ${formatTime(s.seconds)} · 💡 ${s.revealed}",
                                     style = MaterialTheme.typography.bodySmall,
                                 )
                             }
                             Spacer(Modifier.width(8.dp))
-                            Text("★".repeat(s.stars) + "☆".repeat(3 - s.stars), color = Palette.Gold, fontSize = 20.sp)
+                            Text("★".repeat(s.stars) + "☆".repeat(3 - s.stars), color = Palette.gold, fontSize = 20.sp)
                         }
                     }
                 }

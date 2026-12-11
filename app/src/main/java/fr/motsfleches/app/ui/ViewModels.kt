@@ -13,6 +13,11 @@ import fr.motsfleches.app.data.PuzzleSummary
 import fr.motsfleches.core.GameState
 import fr.motsfleches.core.GenerationException
 import fr.motsfleches.core.Pos
+import fr.motsfleches.core.Cell
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableSharedFlow
+import kotlinx.coroutines.flow.SharedFlow
+import kotlinx.coroutines.flow.asSharedFlow
 import fr.motsfleches.core.Scoring
 import fr.motsfleches.app.data.ScoreEntity
 import kotlinx.coroutines.flow.Flow
@@ -83,13 +88,21 @@ data class GameUi(
     val showErrors: Boolean = false,
     /** Résultat affiché à la fin de la grille (écran de victoire). */
     val victory: Scoring.Result? = null,
+    /** Cases où une lettre fausse vient d'être tapée : en rouge pendant 2 secondes. */
+    val flashing: Set<Pos> = emptySet(),
 )
+
+/** Les sons joués pendant la partie (si le son est activé dans les réglages). */
+enum class GameSound { KEY, ERROR, WORD, WIN }
 
 @OptIn(FlowPreview::class)
 class GameViewModel(private val repo: PuzzleRepository, handle: SavedStateHandle) : ViewModel() {
     private val puzzleId: String = checkNotNull(handle["puzzleId"])
     private val _ui = MutableStateFlow<GameUi?>(null)
     val ui: StateFlow<GameUi?> = _ui.asStateFlow()
+
+    private val _sounds = MutableSharedFlow<GameSound>(extraBufferCapacity = 8)
+    val sounds: SharedFlow<GameSound> = _sounds.asSharedFlow()
 
     init {
         viewModelScope.launch {
@@ -114,7 +127,33 @@ class GameViewModel(private val repo: PuzzleRepository, handle: SavedStateHandle
     }
 
     fun tap(pos: Pos) = play { it.tap(pos) }
-    fun type(letter: Char) = play { it.type(letter) }
+    fun type(letter: Char) {
+        val before = _ui.value ?: return
+        if (before.game.isSolved) return
+        val pos = before.game.cursor
+        _ui.value = before.copy(flashing = before.flashing - pos)
+        play { it.type(letter) }
+        val after = _ui.value ?: return
+        val typed = after.game.entries[pos] ?: return
+        val puzzle = after.game.puzzle
+        val solution = (puzzle[pos] as Cell.LetterCell).solution
+        when {
+            typed != solution -> {
+                // Lettre fausse : la case passe au rouge pendant 2 secondes.
+                _ui.update { it?.copy(flashing = it.flashing + pos) }
+                viewModelScope.launch {
+                    delay(2_000)
+                    _ui.update { it?.copy(flashing = it.flashing - pos) }
+                }
+                _sounds.tryEmit(GameSound.ERROR)
+            }
+            after.victory != null -> _sounds.tryEmit(GameSound.WIN)
+            puzzle.cluesAt(pos).any { clue ->
+                clue.cells.all { after.game.entries[it] == (puzzle[it] as Cell.LetterCell).solution }
+            } -> _sounds.tryEmit(GameSound.WORD)
+            else -> _sounds.tryEmit(GameSound.KEY)
+        }
+    }
     fun backspace() = play { it.backspace() }
     fun reveal() = play { it.revealCurrent() }
     fun check() = _ui.update { it?.copy(showErrors = true) }

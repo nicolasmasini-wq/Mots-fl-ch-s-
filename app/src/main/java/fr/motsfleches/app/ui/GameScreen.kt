@@ -29,7 +29,10 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -58,9 +61,19 @@ import kotlinx.coroutines.delay
 fun GameScreen(
     onBack: () -> Unit,
     onNewPuzzle: (level: Int) -> Unit,
+    onSettings: () -> Unit,
+    soundEnabled: Boolean,
     vm: GameViewModel = viewModel(factory = GameViewModel.Factory),
 ) {
     val ui by vm.ui.collectAsStateWithLifecycle()
+
+    // Sons du jeu, si activés dans les réglages.
+    val player = remember { SoundPlayer() }
+    DisposableEffect(player) { onDispose { player.release() } }
+    val currentSoundEnabled by rememberUpdatedState(soundEnabled)
+    LaunchedEffect(vm) {
+        vm.sounds.collect { if (currentSoundEnabled) player.play(it) }
+    }
 
     // Chrono : avance d'une seconde tant que l'écran est au premier plan.
     val lifecycleOwner = LocalLifecycleOwner.current
@@ -85,7 +98,10 @@ fun GameScreen(
                     }
                 },
                 navigationIcon = { TextButton(onClick = onBack) { Text("‹ Grilles", color = Color.White) } },
-                actions = { if (current != null) TimerChip(current.game) },
+                actions = {
+                    if (current != null) TimerChip(current.game)
+                    TextButton(onClick = onSettings) { Text("⚙", color = Color.White, fontSize = 20.sp) }
+                },
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = Palette.level(level),
                     titleContentColor = Color.White,
@@ -103,7 +119,7 @@ fun GameScreen(
         val errors = if (current.showErrors) game.errors() else emptySet()
         Column(Modifier.fillMaxSize().padding(padding).padding(horizontal = 8.dp, vertical = 6.dp)) {
             MysteryBar(game)
-            PuzzleGrid(game, errors, onTap = vm::tap, modifier = Modifier.weight(1f).padding(vertical = 6.dp))
+            PuzzleGrid(game, errors + current.flashing, current.flashing, onTap = vm::tap, modifier = Modifier.weight(1f).padding(vertical = 6.dp))
             ClueBar(game.currentClue, solved = game.isSolved)
             Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedButton(onClick = vm::check, modifier = Modifier.weight(1f)) { Text("✔ Vérifier") }
@@ -129,10 +145,15 @@ private fun TimerChip(game: GameState) {
     val text = when {
         game.isSolved -> "⏱ ${formatTime(game.elapsedSeconds)}"
         remaining > 0 -> "⏳ ${formatTime(remaining)}"
-        else -> "⏱ +${formatTime(game.elapsedSeconds - Scoring.targetSeconds(game.puzzle.difficulty))}"
+        else -> "⚠ +${formatTime(Scoring.overtimeSeconds(game))}"
     }
     Surface(
-        color = if (remaining in 1..30 && !game.isSolved) Palette.Mystery else Color.White.copy(alpha = 0.2f),
+        color = when {
+            game.isSolved -> Color.White.copy(alpha = 0.2f)
+            remaining == 0 -> Palette.error // en retard : chaque seconde coûte des points
+            remaining <= 30 -> Palette.mystery
+            else -> Color.White.copy(alpha = 0.2f)
+        },
         shape = RoundedCornerShape(50),
         modifier = Modifier.padding(end = 12.dp),
     ) {
@@ -150,7 +171,7 @@ private fun MysteryBar(game: GameState) {
             Text(
                 "Mot mystère · ${mystery.hint}",
                 style = MaterialTheme.typography.labelLarge,
-                color = Palette.Ink,
+                color = Palette.ink,
             )
             Spacer(Modifier.height(6.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -159,13 +180,13 @@ private fun MysteryBar(game: GameState) {
                         Box(
                             Modifier
                                 .size(30.dp)
-                                .background(if (ch != null) Palette.Mystery else Color.White, RoundedCornerShape(6.dp))
-                                .border(1.5.dp, Palette.Mystery, RoundedCornerShape(6.dp)),
+                                .background(if (ch != null) Palette.mystery else Palette.cell, RoundedCornerShape(6.dp))
+                                .border(1.5.dp, Palette.mystery, RoundedCornerShape(6.dp)),
                             contentAlignment = Alignment.Center,
                         ) {
                             Text(ch?.toString() ?: "", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 18.sp)
                         }
-                        Text("${i + 1}", fontSize = 10.sp, color = Palette.Mystery, fontWeight = FontWeight.Bold)
+                        Text("${i + 1}", fontSize = 10.sp, color = Palette.mystery, fontWeight = FontWeight.Bold)
                     }
                 }
             }
@@ -174,30 +195,38 @@ private fun MysteryBar(game: GameState) {
 }
 
 @Composable
-private fun PuzzleGrid(game: GameState, errors: Set<Pos>, onTap: (Pos) -> Unit, modifier: Modifier = Modifier) {
+private fun PuzzleGrid(
+    game: GameState,
+    errors: Set<Pos>,
+    flashing: Set<Pos>,
+    onTap: (Pos) -> Unit,
+    modifier: Modifier = Modifier,
+) {
     val puzzle = game.puzzle
     val word = game.currentClue?.cells.orEmpty().toSet()
     BoxWithConstraints(modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
         val cell: Dp = minOf(maxWidth / puzzle.width, maxHeight / puzzle.height)
-        Column(Modifier.border(2.dp, Palette.Ink)) {
+        Column(Modifier.border(2.dp, Palette.ink)) {
             for (r in 0 until puzzle.height) Row {
                 for (c in 0 until puzzle.width) {
                     val pos = Pos(r, c)
-                    val m = Modifier.size(cell).border(0.5.dp, Palette.Ink.copy(alpha = 0.35f)).clickable { onTap(pos) }
+                    val m = Modifier.size(cell).border(0.5.dp, Palette.gridLine).clickable { onTap(pos) }
                     when (val data = puzzle[pos]) {
                         is Cell.ClueCell -> ClueCellView(data, m)
                         is Cell.LetterCell -> LetterCellView(
                             letter = game.entries[pos],
                             number = puzzle.mysteryNumber(pos),
                             background = when (pos) {
-                                game.cursor -> Palette.Cursor
-                                in word -> Palette.Highlight
-                                else -> Color.White
+                                in flashing -> Palette.errorCell
+                                game.cursor -> Palette.cursor
+                                in word -> Palette.highlight
+                                else -> Palette.cell
                             },
                             color = when (pos) {
-                                in errors -> Palette.Error
-                                in game.revealed -> Palette.Revealed
-                                else -> Palette.Ink
+                                in errors -> Palette.error
+                                in game.revealed -> Palette.revealed
+                                game.cursor -> Palette.onCursor
+                                else -> Palette.ink
                             },
                             size = cell,
                             modifier = m,
@@ -217,7 +246,7 @@ private fun LetterCellView(letter: Char?, number: Int?, background: Color, color
             // Numéro de la lettre du mot mystère, dans un coin rond.
             Box(
                 Modifier.align(Alignment.TopStart).padding(1.dp).size(size * 0.36f)
-                    .background(Palette.Mystery, RoundedCornerShape(50)),
+                    .background(Palette.mystery, RoundedCornerShape(50)),
                 contentAlignment = Alignment.Center,
             ) {
                 Text("$number", color = Color.White, fontSize = (size.value * 0.2f).sp, fontWeight = FontWeight.Bold)
@@ -237,16 +266,16 @@ private fun LetterCellView(letter: Char?, number: Int?, background: Color, color
 /** Case de définition : une ou deux définitions empilées, avec la flèche du sens du mot. */
 @Composable
 private fun ClueCellView(cell: Cell.ClueCell, modifier: Modifier) {
-    Column(modifier.background(if (cell.clues.isEmpty()) Palette.Ink else Palette.ClueCell)) {
+    Column(modifier.background(if (cell.clues.isEmpty()) Palette.blackCell else Palette.clueCell)) {
         cell.clues.forEachIndexed { i, clue ->
-            if (i > 0) Box(Modifier.fillMaxWidth().height(0.5.dp).background(Palette.Ink.copy(alpha = 0.4f)))
+            if (i > 0) Box(Modifier.fillMaxWidth().height(0.5.dp).background(Palette.ink.copy(alpha = 0.4f)))
             Box(Modifier.weight(1f).fillMaxWidth().padding(1.dp), contentAlignment = Alignment.Center) {
                 Text(
                     text = clue.text + " " + arrow(clue),
                     fontSize = 7.sp,
                     lineHeight = 8.sp,
                     textAlign = TextAlign.Center,
-                    color = Palette.ClueText,
+                    color = Palette.clueText,
                 )
             }
         }
@@ -264,7 +293,7 @@ private fun arrow(clue: Clue): String {
 @Composable
 private fun ClueBar(clue: Clue?, solved: Boolean) {
     Surface(
-        color = if (solved) Color(0xFFC8E6C9) else MaterialTheme.colorScheme.primaryContainer,
+        color = if (solved) Palette.success else MaterialTheme.colorScheme.primaryContainer,
         shape = RoundedCornerShape(12.dp),
         modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
     ) {
@@ -277,7 +306,7 @@ private fun ClueBar(clue: Clue?, solved: Boolean) {
             modifier = Modifier.padding(12.dp),
             style = MaterialTheme.typography.bodyLarge,
             fontWeight = FontWeight.Medium,
-            color = Palette.Ink,
+            color = Palette.ink,
         )
     }
 }
@@ -292,15 +321,15 @@ private fun VictoryDialog(result: Scoring.Result, mystery: String?, onNewPuzzle:
                 Text(
                     "★".repeat(result.stars) + "☆".repeat(3 - result.stars),
                     fontSize = 40.sp,
-                    color = Palette.Gold,
+                    color = Palette.gold,
                 )
-                Text("${result.score} points", style = MaterialTheme.typography.headlineSmall, color = Palette.Ink)
+                Text("${result.score} points", style = MaterialTheme.typography.headlineSmall, color = Palette.ink)
                 Spacer(Modifier.height(8.dp))
                 Text("Temps : ${formatTime(result.seconds)}")
                 Text("Lettres révélées : ${result.revealed}")
                 if (mystery != null) {
                     Spacer(Modifier.height(8.dp))
-                    Text("Mot mystère : $mystery", fontWeight = FontWeight.Bold, color = Palette.Mystery)
+                    Text("Mot mystère : $mystery", fontWeight = FontWeight.Bold, color = Palette.mystery)
                 }
             }
         },
@@ -328,11 +357,11 @@ private fun Key(label: String, modifier: Modifier, onClick: () -> Unit) {
     Surface(
         modifier = modifier.height(46.dp).clickable(onClick = onClick),
         shape = RoundedCornerShape(8.dp),
-        color = Color.White,
+        color = Palette.key,
         shadowElevation = 2.dp,
     ) {
         Box(contentAlignment = Alignment.Center) {
-            Text(label, fontSize = 19.sp, fontWeight = FontWeight.SemiBold, color = Palette.Ink)
+            Text(label, fontSize = 19.sp, fontWeight = FontWeight.SemiBold, color = Palette.ink)
         }
     }
 }

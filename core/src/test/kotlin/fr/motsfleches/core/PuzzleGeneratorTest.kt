@@ -85,8 +85,12 @@ class MysteryAndScoringTest {
         assertEquals(2000 + (Scoring.targetSeconds(2) - 60) * 4, Scoring.result(fast).score)
         assertEquals(3, Scoring.result(fast).stars)
         val slowWithHelp = solved.copy(elapsedSeconds = 10_000, revealed = p.letterPositions.take(5).toSet())
-        assertEquals(1500, Scoring.result(slowWithHelp).score)
+        assertEquals(200, Scoring.result(slowWithHelp).score) // plancher : 100 × niveau
         assertEquals(1, Scoring.result(slowWithHelp).stars)
+        // Sanction : 30 s de retard sans aide → 2000 − 30 × 4 points, et 2 étoiles au plus.
+        val late = solved.copy(elapsedSeconds = Scoring.targetSeconds(2) + 30)
+        assertEquals(2000 - 30 * 4, Scoring.result(late).score)
+        assertEquals(2, Scoring.result(late).stars)
         // Le chrono s'arrête une fois la grille résolue.
         assertEquals(60, fast.tick().elapsedSeconds)
     }
