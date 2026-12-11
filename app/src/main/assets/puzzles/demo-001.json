@@ -1,0 +1,20 @@
+{
+  "id": "demo-001",
+  "title": "Pour commencer",
+  "difficulty": 1,
+  "grid": [
+    "#####",
+    "#SOLE",
+    "#ETES",
+    "#LEST"
+  ],
+  "clues": [
+    { "row": 0, "col": 1, "dir": "DOWN", "text": "Assaisonne les plats" },
+    { "row": 0, "col": 2, "dir": "DOWN", "text": "Retire" },
+    { "row": 0, "col": 3, "dir": "DOWN", "text": "Article pluriel" },
+    { "row": 0, "col": 4, "dir": "DOWN", "text": "Point cardinal" },
+    { "row": 1, "col": 0, "dir": "ACROSS", "text": "Poisson plat" },
+    { "row": 2, "col": 0, "dir": "ACROSS", "text": "Saisons chaudes" },
+    { "row": 3, "col": 0, "dir": "ACROSS", "text": "Charge d'une montgolfière" }
+  ]
+}

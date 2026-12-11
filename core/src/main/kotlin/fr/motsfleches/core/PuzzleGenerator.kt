@@ -1,0 +1,235 @@
+package fr.motsfleches.core
+
+import java.util.BitSet
+import kotlin.random.Random
+
+class GenerationException(message: String) : RuntimeException(message)
+
+/**
+ * Génère des grilles de mots fléchés aléatoires, entièrement hors ligne.
+ *
+ * 1. On tire un motif : la première ligne et la première colonne sont des cases de définitions,
+ *    puis on place au hasard d'autres cases de définitions à l'intérieur, en veillant à ce que
+ *    chaque lettre appartienne à au moins un mot et qu'aucun mot ne dépasse la longueur maximale.
+ * 2. On remplit le motif avec des mots du dictionnaire par retour arrière (backtracking) :
+ *    à chaque étape on remplit l'emplacement qui a le moins de mots possibles.
+ * 3. Si le remplissage échoue, on recommence avec un nouveau motif.
+ */
+class PuzzleGenerator(private val dictionary: Dictionary, private val random: Random = Random.Default) {
+
+    /** Réglages d'un niveau de difficulté. */
+    data class LevelConfig(
+        val width: Int,
+        val height: Int,
+        /** Longueur maximale d'un mot. */
+        val maxWordLength: Int,
+        /** Probabilité initiale qu'une case intérieure soit une case de définition. */
+        val clueDensity: Double,
+        /** Niveaux de mots autorisés (1 = très courants). */
+        val wordLevels: IntRange,
+    )
+
+    companion object {
+        fun configFor(level: Int): LevelConfig = when (level) {
+            1 -> LevelConfig(width = 7, height = 8, maxWordLength = 5, clueDensity = 0.16, wordLevels = 1..1)
+            2 -> LevelConfig(width = 8, height = 10, maxWordLength = 6, clueDensity = 0.14, wordLevels = 1..2)
+            3 -> LevelConfig(width = 9, height = 11, maxWordLength = 6, clueDensity = 0.13, wordLevels = 1..3)
+            4 -> LevelConfig(width = 10, height = 12, maxWordLength = 6, clueDensity = 0.12, wordLevels = 1..4)
+            else -> throw IllegalArgumentException("Niveau $level hors de 1 à 4")
+        }
+
+        private const val MAX_ATTEMPTS = 400
+        private const val NODE_LIMIT = 4_000
+    }
+
+    fun generate(level: Int, id: String = "gen-$level-${random.nextInt(1_000_000)}", title: String? = null): Puzzle =
+        PuzzleParser.fromDto(generateDto(level, id, title))
+
+    /** Comme [generate], mais renvoie la grille au format JSON-able (pour la stocker). */
+    fun generateDto(level: Int, id: String = "gen-$level-${random.nextInt(1_000_000)}", title: String? = null): PuzzleDto =
+        generate(configFor(level), level, id, title ?: "Grille aléatoire · niveau $level")
+
+    private fun generate(config: LevelConfig, level: Int, id: String, title: String): PuzzleDto {
+        val words = dictionary.entries.filter {
+            it.level in config.wordLevels && it.word.length <= config.maxWordLength && it.clues.isNotEmpty()
+        }
+        val index = WordIndex(words)
+        repeat(MAX_ATTEMPTS) {
+            val pattern = randomPattern(config) ?: return@repeat
+            val slots = slotsOf(pattern)
+            if (slots.any { index.countOfLength(it.cells.size) == 0 }) return@repeat
+            val filled = Filler(pattern, slots, index, preferredLevel = config.wordLevels.last).fill() ?: return@repeat
+            return build(pattern, slots, filled, level, id, title)
+        }
+        throw GenerationException("Impossible de générer une grille de niveau $level avec ce dictionnaire")
+    }
+
+    // ---------------------------------------------------------------- motif
+
+    private class Slot(val clueCell: Pos, val direction: Direction, val cells: List<Pos>)
+
+    private fun randomPattern(cfg: LevelConfig): Array<BooleanArray>? {
+        val w = cfg.width
+        val h = cfg.height
+        val clue = Array(h) { r -> BooleanArray(w) { c -> r == 0 || c == 0 || random.nextDouble() < cfg.clueDensity } }
+
+        fun runs(horizontal: Boolean): List<List<Pos>> {
+            val result = mutableListOf<List<Pos>>()
+            val outer = if (horizontal) h else w
+            val inner = if (horizontal) w else h
+            for (a in 0 until outer) {
+                var current = mutableListOf<Pos>()
+                for (b in 0..inner) {
+                    val p = if (horizontal) Pos(a, b) else Pos(b, a)
+                    if (b < inner && !clue[p.row][p.col]) current.add(p)
+                    else { if (current.isNotEmpty()) result.add(current); current = mutableListOf() }
+                }
+            }
+            return result
+        }
+
+        repeat(60) {
+            var changed = false
+            // Coupe les mots trop longs.
+            for (run in runs(true) + runs(false)) {
+                if (run.size > cfg.maxWordLength) {
+                    val cut = run[random.nextInt(2, run.size - 2)]
+                    if (!clue[cut.row][cut.col]) { clue[cut.row][cut.col] = true; changed = true }
+                }
+            }
+            // Une lettre isolée dans les deux sens devient une case de définition.
+            val single = runs(true).filter { it.size == 1 }.flatten().toSet()
+            for (run in runs(false)) if (run.size == 1 && run[0] in single) {
+                clue[run[0].row][run[0].col] = true; changed = true
+            }
+            // Une case de définition intérieure inutile (aucun mot à droite ni en dessous)
+            // redevient une lettre.
+            for (r in 1 until h) for (c in 1 until w) {
+                if (!clue[r][c]) continue
+                val right = c + 2 < w && !clue[r][c + 1] && !clue[r][c + 2]
+                val down = r + 2 < h && !clue[r + 1][c] && !clue[r + 2][c]
+                if (!right && !down && random.nextDouble() < 0.7) { clue[r][c] = false; changed = true }
+            }
+            if (!changed) {
+                val letters = (0 until h).sumOf { r -> (0 until w).count { c -> !clue[r][c] } }
+                // Peu de cases de définitions vides (cases noires) : comme dans une vraie grille.
+                val emptyClues = slotsOf(clue).map { it.clueCell }.toSet()
+                    .let { used -> (0 until h).sumOf { r -> (0 until w).count { c -> clue[r][c] && Pos(r, c) !in used } } } - 1
+                val ok = letters >= (w - 1) * (h - 1) * 0.6 && emptyClues <= (w + h) / 4
+                return if (ok) clue else null
+            }
+        }
+        return null
+    }
+
+    private fun slotsOf(clue: Array<BooleanArray>): List<Slot> {
+        val h = clue.size
+        val w = clue[0].size
+        val slots = mutableListOf<Slot>()
+        for (r in 0 until h) for (c in 0 until w) {
+            if (!clue[r][c]) continue
+            for (dir in Direction.entries) {
+                val cells = mutableListOf<Pos>()
+                var p = Pos(r, c).next(dir)
+                while (p.row < h && p.col < w && !clue[p.row][p.col]) { cells.add(p); p = p.next(dir) }
+                if (cells.size >= 2) slots.add(Slot(Pos(r, c), dir, cells))
+            }
+        }
+        return slots
+    }
+
+    // ---------------------------------------------------------------- remplissage
+
+    /** Index des mots par longueur et par (position, lettre), sous forme de BitSet. */
+    private class WordIndex(words: List<WordEntry>) {
+        val byLength: Map<Int, List<WordEntry>> = words.groupBy { it.word.length }
+        private val masks: Map<Int, Array<Array<BitSet>>> = byLength.mapValues { (len, list) ->
+            Array(len) { i ->
+                Array(26) { letter ->
+                    BitSet(list.size).also { bs -> list.forEachIndexed { k, e -> if (e.word[i] - 'A' == letter) bs.set(k) } }
+                }
+            }
+        }
+
+        fun countOfLength(len: Int) = byLength[len]?.size ?: 0
+
+        /** Les indices des mots de longueur [pattern].size compatibles avec les lettres déjà posées. */
+        fun candidates(pattern: CharArray): BitSet {
+            val n = countOfLength(pattern.size)
+            val bs = BitSet(n).apply { set(0, n) }
+            val m = masks[pattern.size] ?: return BitSet()
+            pattern.forEachIndexed { i, ch -> if (ch != ' ') bs.and(m[i][ch - 'A']) }
+            return bs
+        }
+    }
+
+    private inner class Filler(
+        clue: Array<BooleanArray>,
+        private val slots: List<Slot>,
+        private val index: WordIndex,
+        /** Les mots de ce niveau (ou du niveau juste en dessous) sont essayés en priorité. */
+        private val preferredLevel: Int,
+    ) {
+        private val letters = Array(clue.size) { CharArray(clue[0].size) { ' ' } }
+        private val assigned = arrayOfNulls<WordEntry>(slots.size)
+        private val used = HashSet<String>()
+        private var nodes = 0
+
+        fun fill(): List<WordEntry>? = if (solve()) assigned.map { it!! } else null
+
+        private fun patternOf(slot: Slot) = CharArray(slot.cells.size) { letters[slot.cells[it].row][slot.cells[it].col] }
+
+        private fun solve(): Boolean {
+            if (++nodes > NODE_LIMIT) return false
+            // Emplacement le plus contraint d'abord.
+            var best = -1
+            var bestCandidates: BitSet? = null
+            for (i in slots.indices) {
+                if (assigned[i] != null) continue
+                val cands = index.candidates(patternOf(slots[i]))
+                val list = index.byLength.getValue(slots[i].cells.size)
+                var k = cands.nextSetBit(0)
+                while (k >= 0) { if (list[k].word in used) cands.clear(k); k = cands.nextSetBit(k + 1) }
+                if (cands.isEmpty) return false
+                if (bestCandidates == null || cands.cardinality() < bestCandidates.cardinality()) {
+                    best = i; bestCandidates = cands
+                }
+            }
+            if (best == -1) return true
+
+            val slot = slots[best]
+            val list = index.byLength.getValue(slot.cells.size)
+            val order = buildList { var k = bestCandidates!!.nextSetBit(0); while (k >= 0) { add(k); k = bestCandidates.nextSetBit(k + 1) } }
+                .map { it to random.nextDouble() - if (list[it].level >= preferredLevel - 1) 0.5 else 0.0 }
+                .sortedBy { it.second }
+                .map { it.first }
+            for (k in order) {
+                val entry = list[k]
+                val previous = patternOf(slot)
+                slot.cells.forEachIndexed { i, p -> letters[p.row][p.col] = entry.word[i] }
+                assigned[best] = entry
+                used.add(entry.word)
+                if (solve()) return true
+                used.remove(entry.word)
+                assigned[best] = null
+                slot.cells.forEachIndexed { i, p -> letters[p.row][p.col] = previous[i] }
+                if (nodes > NODE_LIMIT) return false
+            }
+            return false
+        }
+    }
+
+    // ---------------------------------------------------------------- assemblage
+
+    private fun build(clue: Array<BooleanArray>, slots: List<Slot>, words: List<WordEntry>, level: Int, id: String, title: String): PuzzleDto {
+        val grid = clue.indices.map { r -> CharArray(clue[0].size) { '#' }.concatToString() }.map { StringBuilder(it) }
+        val clues = slots.mapIndexed { i, slot ->
+            val entry = words[i]
+            slot.cells.forEachIndexed { k, p -> grid[p.row].setCharAt(p.col, entry.word[k]) }
+            ClueDto(slot.clueCell.row, slot.clueCell.col, slot.direction, entry.clues.random(random))
+        }
+        val dto = PuzzleDto(id, title, level, grid.map { it.toString() }, clues)
+        PuzzleParser.fromDto(dto) // vérifie la grille produite
+        return dto
+    }
+}

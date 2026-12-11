@@ -1,0 +1,77 @@
+# Mots fléchés — application Android
+
+Application Android (Kotlin + Jetpack Compose) de mots fléchés, **hors ligne d'abord** :
+on joue toujours depuis la base locale, et le réseau sert seulement à récupérer de nouvelles grilles.
+
+## Ouvrir le projet
+
+1. Ouvrir ce dossier dans Android Studio (version récente).
+2. Laisser Gradle se synchroniser (Android Studio proposera peut-être de mettre à jour les versions : accepter).
+3. Lancer la configuration `app` sur un émulateur ou un téléphone.
+
+Tester la logique du jeu (sans Android) : `./gradlew :core:test`
+
+## Architecture
+
+```
+core/   Kotlin pur, testé : modèle de grille, lecture du JSON, règles du jeu
+app/    Android : écrans Compose, base Room, synchro WorkManager
+```
+
+- **Hors ligne** : les grilles de `app/src/main/assets/puzzles/` sont copiées dans la base Room
+  au premier lancement. La progression est sauvegardée automatiquement en base à chaque lettre.
+- **En ligne** : `SyncWorker` (WorkManager) tourne au démarrage puis une fois par jour, seulement
+  quand une connexion est disponible. Il lit `<serveur>/index.json` et télécharge les grilles absentes.
+  Le serveur est de simples fichiers statiques. Adresse à régler dans `app/build.gradle.kts`
+  (`PUZZLE_SERVER_URL`, vide = 100 % hors ligne).
+
+## Format d'une grille
+
+```json
+{
+  "id": "demo-001", "title": "Pour commencer", "difficulty": 1,
+  "grid": ["#####", "#SOLE", "#ETES", "#LEST"],
+  "clues": [
+    { "row": 0, "col": 1, "dir": "DOWN",   "text": "Assaisonne les plats" },
+    { "row": 1, "col": 0, "dir": "ACROSS", "text": "Poisson plat" }
+  ]
+}
+```
+
+- `#` = case de définition (une case peut porter deux définitions).
+- Le mot commence à la case voisine dans son sens. Pour une flèche coudée, ajouter `startRow`/`startCol`.
+- Le mot s'arrête à la prochaine case `#` ou au bord. Les lettres sont sans accents.
+- Le parseur refuse une grille dont une lettre n'appartient à aucun mot.
+
+## Générateur de grilles aléatoires
+
+Le bouton « Nouvelle grille » génère une grille sur le téléphone, sans réseau
+(`core/.../PuzzleGenerator.kt`) :
+
+1. tirage d'un motif : première ligne et première colonne en cases de définitions, puis des cases
+   de définitions placées au hasard, sans mot trop long ni lettre orpheline ;
+2. remplissage par retour arrière (backtracking) avec le dictionnaire, en commençant toujours par
+   l'emplacement qui a le moins de mots possibles ; chaque mot n'apparaît qu'une fois ;
+3. en cas d'échec, nouveau motif.
+
+| Niveau | Taille | Mots autorisés |
+|---|---|---|
+| 1 Facile | 7 × 8 | niveau 1 (très courants), 5 lettres max |
+| 2 Moyen | 8 × 10 | niveaux 1–2, 6 lettres max |
+| 3 Difficile | 9 × 11 | niveaux 1–3, 6 lettres max |
+| 4 Expert | 10 × 12 | niveaux 1–4, 6 lettres max ; les mots rares passent en priorité |
+
+Le dictionnaire est `core/src/main/resources/fr/motsfleches/core/dictionnaire.tsv`
+(une ligne par mot : `MOT<TAB>niveau<TAB>définition 1|définition 2`, accents permis).
+Plus il est riche, plus les grilles sont variées et moins elles contiennent de mots de 2 lettres.
+
+## Niveaux de difficulté
+
+Chaque grille porte un champ `difficulty` de 1 à 4 (1 Facile, 2 Moyen, 3 Difficile, 4 Expert) ;
+le parseur refuse toute autre valeur. L'écran d'accueil propose un filtre « Tous / 1 / 2 / 3 / 4 ».
+La grille d'exemple est de niveau 1 : il faudra des grilles des niveaux 2 à 4.
+
+## Jouer
+
+Toucher une case la sélectionne, la toucher à nouveau change de sens. Toucher une définition
+sélectionne son mot. Clavier AZERTY intégré, boutons « Vérifier » et « Révéler la lettre ».

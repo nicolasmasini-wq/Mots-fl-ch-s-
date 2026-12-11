@@ -1,0 +1,102 @@
+package fr.motsfleches.app.data
+
+import android.content.Context
+import fr.motsfleches.app.sync.RemoteCatalog
+import fr.motsfleches.core.Dictionary
+import fr.motsfleches.core.GameState
+import fr.motsfleches.core.PuzzleGenerator
+import fr.motsfleches.core.Puzzle
+import fr.motsfleches.core.PuzzleParser
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
+
+/**
+ * Point d'accès unique aux grilles. L'interface ne lit jamais le réseau : elle lit la base Room,
+ * que l'on remplit depuis les assets (hors ligne) et depuis le serveur (en ligne).
+ */
+class PuzzleRepository(
+    private val context: Context,
+    private val puzzleDao: PuzzleDao,
+    private val progressDao: ProgressDao,
+    private val remote: RemoteCatalog,
+) {
+    private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    private val seedMutex = Mutex()
+    private var seeded = false
+
+    /** Dictionnaire du générateur, chargé une seule fois (à la première génération). */
+    private val generator by lazy { PuzzleGenerator(Dictionary.loadDefault()) }
+
+    /**
+     * Génère une grille aléatoire du niveau demandé, entièrement hors ligne, l'enregistre
+     * et renvoie son identifiant.
+     */
+    suspend fun generate(level: Int): String {
+        val now = System.currentTimeMillis()
+        val dto = withContext(Dispatchers.Default) {
+            generator.generateDto(level, id = "gen-$level-$now", title = "Grille aléatoire n° ${now % 100_000}")
+        }
+        withContext(Dispatchers.IO) {
+            puzzleDao.insertAll(listOf(PuzzleEntity(dto.id, dto.title, level, PuzzleParser.toJson(dto), "generated", now)))
+        }
+        return dto.id
+    }
+
+    fun observeSummaries(): Flow<List<PuzzleSummary>> = puzzleDao.observeSummaries()
+
+    /** Copie en base les grilles de assets/puzzles (sans écraser celles déjà présentes). */
+    suspend fun seedFromAssets() = seedMutex.withLock {
+        if (seeded) return@withLock
+        withContext(Dispatchers.IO) {
+            val files = context.assets.list("puzzles").orEmpty().filter { it.endsWith(".json") }.sorted()
+            val now = System.currentTimeMillis()
+            val entities = files.mapIndexed { i, name ->
+                val json = context.assets.open("puzzles/$name").bufferedReader().use { it.readText() }
+                val p = PuzzleParser.parse(json)
+                PuzzleEntity(p.id, p.title, p.difficulty, json, "asset", now + i)
+            }
+            puzzleDao.insertAll(entities)
+        }
+        seeded = true
+    }
+
+    /** Télécharge les grilles du serveur absentes en local. Renvoie le nombre de grilles ajoutées. */
+    suspend fun syncFromServer(): Int = withContext(Dispatchers.IO) {
+        if (!remote.isConfigured) return@withContext 0
+        seedFromAssets()
+        val known = puzzleDao.allIds().toSet()
+        val missing = remote.fetchIndex().filter { it.id !in known }
+        val now = System.currentTimeMillis()
+        val downloaded = missing.mapIndexedNotNull { i, entry ->
+            val json = remote.download(entry)
+            // Une grille invalide est ignorée plutôt que de casser la synchro.
+            val p = runCatching { PuzzleParser.parse(json) }.getOrNull() ?: return@mapIndexedNotNull null
+            PuzzleEntity(p.id, p.title, p.difficulty, json, "remote", now + i)
+        }
+        puzzleDao.insertAll(downloaded)
+        downloaded.size
+    }
+
+    suspend fun loadGame(id: String): GameState? = withContext(Dispatchers.IO) {
+        val entity = puzzleDao.get(id) ?: return@withContext null
+        val puzzle: Puzzle = PuzzleParser.parse(entity.json)
+        GameState.restore(puzzle, progressDao.get(id)?.entries)
+    }
+
+    suspend fun saveProgress(state: GameState) = withContext(Dispatchers.IO) {
+        progressDao.save(
+            ProgressEntity(state.puzzle.id, state.encodeEntries(), state.isSolved, System.currentTimeMillis()),
+        )
+    }
+
+    /** Sauvegarde qui survit à la fermeture de l'écran (appelée depuis onCleared). */
+    fun saveInBackground(state: GameState) {
+        appScope.launch { saveProgress(state) }
+    }
+}

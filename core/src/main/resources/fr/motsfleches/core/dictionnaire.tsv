@@ -1,0 +1,555 @@
+# Mot	niveau (1 courant à 4 rare)	définitions séparées par |
+AH	1	Exclamation de surprise
+AÏ	3	Paresseux d'Amérique
+AN	1	Douze mois
+AS	1	Carte maîtresse|Champion
+AU	1	Article contracté
+BU	1	Avalé, en parlant d'un liquide
+ÇA	1	Cela, familièrement
+CE	1	Démonstratif
+CI	2	Ici, en abrégé
+DÉ	1	Petit cube à jouer|Protège le doigt de la couturière
+DO	1	Première note de la gamme
+DU	1	Article partitif|Ce qui est dû
+EH	2	Interjection d'appel
+EN	1	Préposition de lieu
+ET	1	Conjonction de coordination
+EU	1	Possédé
+IL	1	Pronom masculin
+IN	2	À la mode, en anglais
+JE	1	Moi qui parle
+LA	1	Note de musique|Article féminin
+LE	1	Article masculin
+LU	1	Parcouru des yeux
+MA	1	Possessif féminin
+ME	1	Pronom personnel
+MI	1	Note de musique|Moitié
+MU	3	Lettre grecque
+NÉ	1	Venu au monde
+NI	1	Conjonction négative
+NU	1	Sans vêtement
+ON	1	Pronom indéfini
+OR	1	Métal précieux|Pourtant
+OS	1	Pièce du squelette
+OU	1	Conjonction d'alternative
+PI	2	Lettre grecque de 3,14
+PU	1	A été capable
+RE	1	Note de musique
+RI	1	S'est esclaffé
+SA	1	Possessif féminin
+SE	1	Pronom réfléchi
+SI	1	Note de musique|Condition
+SU	1	Connu
+TA	1	Possessif féminin
+TÉ	2	Règle de dessinateur
+TU	1	Pronom de la deuxième personne|Passé sous silence
+UN	1	Premier nombre
+VA	1	Se rend
+VU	1	Aperçu
+XI	3	Lettre grecque
+OH	1	Exclamation d'étonnement
+OC	3	Langue du Sud
+RA	3	Coup de baguette sur le tambour
+UT	3	Ancien nom du do
+IF	2	Conifère des haies
+GO	2	Jeu de stratégie japonais
+NO	4	Théâtre japonais
+OÙ	1	En quel lieu
+ÂGE	1	Nombre d'années
+AIL	1	Condiment à gousses
+AIR	1	On le respire|Mélodie
+AMI	1	Copain
+ÂNE	1	Baudet
+ART	1	Peinture ou sculpture
+BAL	1	Soirée dansante
+BAS	1	Pas haut|Chaussette fine
+BEC	1	Bouche d'oiseau
+BLÉ	1	Céréale du pain
+BOL	1	Récipient du petit déjeuner
+BON	1	Savoureux
+BUT	1	Objectif|Il fait gagner au football
+CAR	1	Autocar|Conjonction de cause
+CEP	3	Pied de vigne|Champignon bolet
+CRI	1	Hurlement
+CRU	1	Pas cuit
+DOS	1	Partie du corps opposée au ventre
+DIX	1	Nombre des doigts
+DUR	1	Pas mou
+EAU	1	Boisson de la source
+ÉLU	1	Choisi par le vote
+ÉTÉ	1	Saison chaude
+EST	1	Point cardinal
+ÉPI	2	Tête de blé
+FER	1	Métal|Outil à repasser
+FEU	1	Flamme
+FIL	1	Brin à coudre
+FIN	1	Terme|Mince
+FOU	1	Pièce d'échecs|Dément
+GEL	1	Glace|Produit coiffant
+ICI	1	En ce lieu
+ÎLE	1	Terre entourée d'eau
+LAC	1	Étendue d'eau douce
+LIT	1	Meuble pour dormir|Parcourt un livre
+LOI	1	Règle votée
+LOT	1	Gain de tombola|Rivière du Sud-Ouest
+LUI	1	Pronom masculin
+MAI	1	Mois du muguet
+MAL	1	Douleur
+MER	1	Grande étendue salée
+MIE	1	Intérieur du pain
+MOI	1	Je
+MOT	1	Ensemble de lettres
+MUR	1	Cloison
+MÛR	2	Prêt à être cueilli
+NEZ	1	Organe de l'odorat
+NID	1	Maison d'oiseau
+NOM	1	Appellation
+NUL	1	Sans valeur
+OIE	1	Volaille de la ferme
+OUI	1	Mot d'accord
+PAS	1	Enjambée|Négation
+PEU	1	Pas beaucoup
+PIE	1	Oiseau voleur
+PIN	1	Conifère des Landes
+POT	1	Récipient
+PRÉ	1	Champ d'herbe
+RAT	1	Rongeur
+RIZ	1	Céréale asiatique
+ROI	1	Souverain|Pièce d'échecs
+RUE	1	Voie urbaine
+SAC	1	Contenant à anses
+SEL	1	Assaisonne les plats
+SEC	1	Sans eau
+SOL	1	Plancher|Note de musique
+SUD	1	Point cardinal
+SUR	1	Au-dessus de|Acide
+SÛR	2	Certain
+TAS	1	Pile
+THÉ	1	Infusion
+TOI	1	Pronom
+TÔT	1	De bonne heure
+TRI	2	Classement
+UNE	1	Première page du journal
+VER	1	Animal de terre
+VIE	1	Existence
+VIN	1	Boisson de raisin
+VOL	1	Larcin|Trajet d'avion
+ÔTE	2	Retire
+LES	1	Article pluriel
+SES	1	Possessif pluriel
+CES	1	Démonstratif pluriel
+MES	1	Possessif pluriel
+TES	1	Possessif pluriel
+NOS	1	Possessif pluriel
+VOS	1	Possessif pluriel
+DES	1	Article indéfini pluriel
+UNS	2	Quelques-___
+AÏE	1	Cri de douleur
+ÈRE	2	Époque
+ROC	2	Rocher
+RAS	2	Coupé très court
+RIS	3	Thymus de veau
+ROT	2	Renvoi d'air
+RUT	3	Période d'accouplement du cerf
+SUC	3	Jus|Liquide gastrique
+TIC	2	Manie
+TOC	2	Imitation sans valeur
+TEL	2	Pareil
+TER	3	Pour la troisième fois|Train régional
+USÉ	2	Abîmé
+UNI	2	Sans motif
+IRE	3	Colère
+NIE	2	Conteste
+NUE	2	Sans habit
+OSÉ	2	Audacieux
+ÂME	1	Esprit
+ARE	3	Unité de surface agraire
+ARA	3	Perroquet
+ANS	1	Années
+AVE	3	Prière à Marie
+AXE	1	Ligne centrale
+BEL	2	Beau, devant une voyelle
+BIO	2	Sans pesticide
+BOA	2	Serpent constricteur
+BUS	1	Transport en commun
+CAP	1	Pointe de terre|Objectif
+COL	1	Passage en montagne|Encolure
+COU	1	Relie la tête au tronc
+DIT	1	Prononcé
+DUO	1	Morceau à deux
+ÉCU	3	Ancienne monnaie
+EGO	2	Le moi
+ÉMU	2	Touché, attendri|Grand oiseau australien
+ÊTA	3	Lettre grecque
+FÉE	1	Magicienne des contes
+GAI	1	Joyeux
+GRÉ	2	Volonté
+GUÉ	2	Passage à pied dans la rivière
+HUE	3	Cri du charretier
+JEU	1	Divertissement
+JUS	1	Boisson de fruits
+LAS	2	Fatigué
+LEU	4	Monnaie roumaine
+LIE	2	Dépôt du vin|Attache
+LIS	2	Fleur royale
+LUE	2	Parcourue des yeux
+MAT	2	Échec et ___|Sans éclat
+MIS	1	Posé
+MOU	1	Pas dur
+MUE	2	Changement de peau
+NÉE	2	Venue au monde
+NET	2	Propre|Sans ambiguïté
+NUS	2	Sans vêtements
+OUT	3	Hors du terrain, au tennis
+PAN	2	Partie de mur|Dieu des bergers
+PAR	1	Préposition
+PIS	2	Mamelle de vache|Plus mal
+PLI	1	Marque sur le tissu
+POU	1	Parasite des cheveux
+PUR	1	Sans mélange
+RAI	4	Rayon de roue
+RIT	1	S'amuse
+SAS	2	Petite pièce d'isolement
+SOU	2	Ancienne pièce
+SOT	2	Idiot
+TOP	2	Signal de départ
+TUE	2	Abat
+VAS	2	Tu te rends
+VIS	1	Pièce à tourner
+VUE	1	Sens visuel|Panorama
+ZOO	1	Parc animalier
+CLÉ	1	Elle ouvre la porte
+CIL	2	Poil de paupière
+DON	1	Cadeau|Talent
+ÉTÉS	2	Saisons chaudes
+GÎT	3	Ci-___
+HIC	3	Difficulté, familièrement
+LOS	4	Louange
+MAS	3	Ferme provençale
+NEF	3	Partie de l'église
+OPE	4	Ouverture dans un mur
+ORE	4	Monnaie scandinave
+OST	4	Armée féodale
+PÔLE	2	Extrémité de l'axe terrestre
+SEP	4	Pièce de charrue
+SIC	3	Ainsi dans le texte
+SPA	2	Bain à remous
+TAN	4	Écorce de chêne
+TAU	3	Lettre grecque
+ULM	3	Petit avion
+URE	4	Aurochs
+ÉTAI	3	Pièce de soutien
+AIDE	1	Assistance
+AILE	1	Membre de l'oiseau
+AIME	1	Adore
+AÎNÉ	2	Premier-né
+AINE	3	Pli de la cuisse
+AIRE	2	Surface|Nid d'aigle
+AMER	1	Au goût âcre
+AMIE	1	Copine
+AMIS	1	Copains
+ANGE	1	Être céleste
+ANSE	2	Poignée de tasse|Petite baie
+ARME	1	Fusil ou épée
+ARTS	2	Beaux-___
+ASIE	1	Continent
+ÂTRE	2	Foyer de cheminée
+AUBE	1	Lever du jour
+AVEU	2	Confession
+AVIS	1	Opinion
+BAIE	1	Petite crique|Petit fruit
+BAIN	1	Trempette
+BANC	1	Siège public
+BEAU	1	Joli
+BÊTE	1	Animal|Idiot
+BIEN	1	Correctement
+BLEU	1	Couleur du ciel
+BOIS	1	Forêt|Matière des arbres
+BOUE	1	Terre mouillée
+BRAS	1	Membre supérieur
+CAFÉ	1	Boisson noire
+CAGE	1	Prison d'oiseau
+CAVE	1	Sous-sol
+CIEL	1	Voûte bleue
+CLOU	1	Pointe à marteler
+COIN	1	Angle
+CORS	2	Instruments à vent
+CUBE	1	Solide à six faces
+DAME	1	Pièce d'échecs|Femme
+DENT	1	Elle mord
+DIRE	1	Exprimer
+DOUX	1	Tendre
+EAUX	2	Pluriel de l'eau
+ÉCHO	2	Son répété
+ÉLAN	2	Grand cerf|Impulsion
+ELLE	1	Pronom féminin
+ÉPÉE	2	Arme blanche
+ÉTAT	2	Nation|Situation
+ÊTRE	1	Exister
+EURO	1	Monnaie européenne
+FACE	1	Visage
+FAIM	1	Envie de manger
+FÊTE	1	Célébration
+FILS	1	Garçon de ses parents
+FINE	2	Mince
+FLOT	2	Vague
+FOIN	1	Herbe séchée
+FOIS	1	Occasion
+GARE	1	Station de train
+GÊNE	2	Embarras
+GOÛT	1	Saveur
+GRIS	1	Couleur de souris
+HIER	1	Le jour d'avant
+IDÉE	1	Pensée
+ÎLES	2	Archipel
+IRIS	2	Fleur|Partie de l'œil
+ISBA	3	Maison russe en bois
+JOIE	1	Bonheur
+JOUR	1	Il s'oppose à la nuit
+LAIT	1	Boisson blanche
+LAME	1	Partie coupante
+LENT	1	Pas rapide
+LEST	2	Charge d'une montgolfière
+LIEU	1	Endroit
+LION	1	Roi des animaux
+LIRE	1	Parcourir un texte
+LOIN	1	À grande distance
+LOUP	1	Il hurle à la lune
+LUNE	1	Astre de la nuit
+MAIN	1	Elle a cinq doigts
+MAIS	1	Conjonction d'opposition
+MAÏS	1	Céréale à épis jaunes
+MÈRE	1	Maman
+MIEL	1	Produit de l'abeille
+MINE	1	Cœur du crayon|Air du visage
+MODE	1	Tendance
+MONT	1	Montagne
+MORT	1	Décès
+MUSE	2	Inspiratrice
+NAIN	1	Compagnon de Blanche-Neige
+NAGE	1	Crawl ou brasse
+NOËL	1	Fête de décembre
+NOIR	1	Couleur sombre
+NOTE	1	Évaluation|Son musical
+NUIT	1	Période sombre
+ŒUF	1	Pondu par la poule
+OISE	3	Rivière et département
+ONDE	2	Vague|Signal radio
+ORAL	2	Examen parlé
+OURS	1	Plantigrade
+PAIN	1	Baguette
+PAIX	1	Contraire de guerre
+PARC	1	Jardin public
+PÈRE	1	Papa
+PEAU	1	Enveloppe du corps
+PIED	1	Au bout de la jambe
+PILE	1	Batterie|Côté de la pièce
+PIRE	2	Plus mauvais
+PLAT	1	Mets|Sans relief
+PNEU	1	Il chausse la roue
+POIS	1	Petit légume vert
+PONT	1	Passage sur la rivière
+PORT	1	Abri des bateaux
+POTE	2	Copain
+PRÈS	1	À côté
+PRIX	1	Coût|Récompense
+PUCE	1	Insecte sauteur|Composant électronique
+RAME	2	Aviron|Train de métro
+RANG	2	Rangée
+RARE	1	Peu courant
+RIRE	1	S'esclaffer
+RIVE	1	Bord de rivière
+ROBE	1	Vêtement féminin
+ROSE	1	Fleur à épines
+ROUE	1	Elle tourne sous la voiture
+RUSE	2	Astuce
+SAGE	1	Obéissant
+SAIN	2	En bonne santé
+SALE	1	Pas propre
+SEIN	2	Poitrine
+SOIE	2	Tissu précieux
+SOIR	1	Fin de journée
+SOLE	1	Poisson plat
+SORT	2	Destin
+SOUS	1	En dessous de
+TARD	1	Après l'heure
+TAXI	1	Voiture avec chauffeur
+TÊTE	1	Elle porte le chapeau
+TIGE	2	Partie de la fleur
+TOIT	1	Couverture de maison
+TOUR	1	Édifice élevé|Pièce d'échecs
+TROU	1	Ouverture
+TUBE	2	Chanson à succès
+UNIR	2	Rassembler
+URNE	2	Boîte de vote
+USER	2	Abîmer
+VASE	1	Récipient à fleurs|Boue
+VENT	1	Air en mouvement
+VERT	1	Couleur de l'herbe
+VIDE	1	Sans contenu
+VOIE	2	Chemin
+VOIX	1	Elle sert à chanter
+YEUX	1	Organes de la vue
+ZÉRO	1	Rien
+ARIA	3	Air d'opéra
+ORNE	3	Décore|Rivière normande
+OSER	2	Avoir l'audace
+ÔTER	2	Retirer
+RATE	2	Organe près de l'estomac
+RATÉ	2	Manqué
+TIRE	2	Exerce une traction
+LIER	2	Attacher
+NIER	2	Contester
+RIEN	1	Néant
+SIEN	3	Le ___, possessif
+TIEN	3	Le ___, possessif
+ERRE	3	Vagabonde
+SERA	2	Futur d'être
+ÎLOT	2	Petite île
+ORES	4	D'___ et déjà
+RÔTI	2	Viande cuite au four
+SERT	2	Est utile
+TAIE	2	Enveloppe d'oreiller
+TAPE	2	Petit coup
+TÉLÉ	1	Petit écran
+SAUT	1	Bond
+SEUL	1	Solitaire
+SOIT	3	Ainsi ___-il
+SUER	2	Transpirer
+TENU	2	Gardé
+VERS	1	En direction de|Ligne de poème
+ALTO	3	Voix grave de femme
+ANIS	3	Plante à liqueur
+AURA	3	Halo
+RÊVE	1	Songe
+SEAU	1	Récipient à anse
+SITE	2	Lieu|Page web
+TRÈS	1	Fortement
+ÉTUI	2	Boîte à lunettes
+CHAT	1	Il miaule
+VÉLO	1	Bicyclette
+REPAS	1	Déjeuner ou dîner
+LAPIN	1	Animal aux longues oreilles
+ARBRE	1	Chêne ou hêtre
+AVION	1	Il vole avec des passagers
+BALLE	1	Petite boule de jeu
+BÂTON	1	Morceau de bois
+BLANC	1	Couleur de la neige
+CHIEN	1	Il aboie
+CORPS	1	Tête, tronc et membres
+DANSE	1	Valse ou tango
+DOUZE	1	Une douzaine
+ÉCOLE	1	Lieu d'apprentissage
+FLEUR	1	Elle s'épanouit au jardin
+FORÊT	1	Grand bois
+FRÈRE	1	Membre de la fratrie
+FROID	1	Pas chaud
+FRUIT	1	Pomme ou poire
+GLACE	1	Eau gelée|Miroir
+HERBE	1	Gazon
+HIVER	1	Saison froide
+HÔTEL	1	On y dort en voyage
+IMAGE	1	Illustration
+JAUNE	1	Couleur du citron
+LIVRE	1	On le lit|Ancienne monnaie
+MONDE	1	Terre entière
+NEIGE	1	Flocons blancs
+OCÉAN	1	Vaste mer
+ODEUR	1	Senteur
+ORAGE	1	Tempête avec éclairs
+PERLE	2	Bijou de l'huître
+PLAGE	1	Étendue de sable
+PLUIE	1	Elle mouille
+POIRE	1	Fruit à pépins
+POMME	1	Fruit défendu
+PORTE	1	On l'ouvre pour entrer
+RADIO	1	Poste d'écoute
+REINE	1	Pièce d'échecs|Souveraine
+ROUGE	1	Couleur du sang
+SABLE	1	Il fait la plage
+SALON	1	Pièce de réception
+SAUCE	1	Accompagne les plats
+SINGE	1	Primate
+SUCRE	1	Il adoucit le café
+TABLE	1	Meuble à pieds
+TEMPS	1	Durée|Météo
+TERRE	1	Planète bleue
+TIGRE	1	Félin rayé
+TRAIN	1	Il roule sur des rails
+VACHE	1	Elle donne du lait
+VERRE	1	On y boit
+VILLE	1	Cité
+ZÈBRE	1	Équidé rayé
+ANNÉE	1	Douze mois
+AIMER	1	Chérir
+ALLER	1	Se rendre
+ARÈNE	2	Lieu de corrida
+ASTRE	2	Corps céleste
+ATOUT	2	Carte maîtresse
+AVARE	2	Grippe-sou
+BALAI	1	Il sert à nettoyer le sol
+CANOT	2	Petit bateau
+CARTE	1	Plan|Elle se joue
+CIRER	2	Faire briller
+CRAIE	2	Sert à écrire au tableau
+DÉSIR	2	Envie
+ÉLÈVE	1	Écolier
+ENTRE	1	Parmi
+ESSAI	2	Tentative
+ÉTAPE	2	Phase
+ÉTAGE	1	Niveau d'immeuble
+FILET	2	Morceau de viande|Mailles
+GRAIN	2	Petite graine
+LASER	3	Rayon lumineux
+LITRE	1	Unité de volume
+MÈTRE	1	Unité de longueur
+NAPPE	1	Elle couvre la table
+NOTER	2	Écrire
+OASIS	2	Point d'eau du désert
+OPÉRA	2	Spectacle lyrique
+OSIER	3	Bois de vannerie
+OTAGE	2	Personne retenue
+PÂTES	1	Spaghettis
+RESTE	2	Reliquat
+RIVET	3	Clou d'assemblage
+RÔTIR	2	Cuire au four
+SALLE	1	Pièce
+SERRE	2	Abri vitré
+SIROP	1	Boisson sucrée
+SOLDE	2	Rabais
+TAPIS	1	Il couvre le sol
+TASSE	1	Récipient à anse
+TENIR	2	Garder en main
+TIRER	2	Tracter
+USINE	1	Fabrique
+ALÈNE	4	Poinçon de cordonnier
+ORTIE	2	Plante qui pique
+ENFANT	1	Bambin
+ÉTOILE	1	Astre brillant
+MAISON	1	Habitation
+OISEAU	1	Animal à plumes
+CHAISE	1	Siège à dossier
+JARDIN	1	Coin de verdure
+CERISE	1	Fruit rouge à noyau
+ORANGE	1	Agrume
+SOLEIL	1	Astre du jour
+PAPIER	1	Feuille
+CRAYON	1	Il sert à dessiner
+MARINE	2	Flotte
+SAISON	1	Printemps ou automne
+TRÉSOR	2	Butin caché
+SALADE	1	Laitue
+RENARD	1	Animal rusé
+CANARD	1	Il fait coin-coin
+CHEVAL	1	Monture
+MOUTON	1	Il donne la laine
+PARENT	1	Père ou mère
+AUTEUR	2	Écrivain
+ANIMAL	1	Bête
+RETARD	2	Délai
+TENNIS	1	Sport de raquette
+NATURE	1	Environnement
+SENTIR	2	Humer
+ORTEIL	1	Doigt de pied
+ARTISTE	2	Créateur
+DESSERT	1	Fin du repas
