@@ -19,6 +19,22 @@ class PuzzleGeneratorTest {
         assertTrue(dictionary.entries.all { e -> e.word.all { it in 'A'..'Z' } && e.clues.isNotEmpty() })
     }
 
+    @Test fun `statistiques du générateur`() {
+        for (level in Puzzle.DIFFICULTY_LEVELS) {
+            val gen = PuzzleGenerator(dictionary, Random(100L + level))
+            var words = 0; var short = 0; var ms = 0L; var maxMs = 0L
+            val n = 15
+            repeat(n) {
+                val t0 = System.nanoTime()
+                val p = gen.generate(level)
+                val t = (System.nanoTime() - t0) / 1_000_000
+                ms += t; maxMs = maxOf(maxMs, t)
+                words += p.clues.size; short += p.clues.count { it.answer.length == 2 }
+            }
+            println("STAT niveau $level : ${words / n} mots/grille, ${100 * short / words} % de mots de 2 lettres, ${ms / n} ms en moyenne, max $maxMs ms")
+        }
+    }
+
     @Test fun `chaque niveau produit des grilles valides`() {
         for (level in Puzzle.DIFFICULTY_LEVELS) {
             val gen = PuzzleGenerator(dictionary, Random(level * 7L))

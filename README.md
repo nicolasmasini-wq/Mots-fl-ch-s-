@@ -54,16 +54,16 @@ Le bouton « Nouvelle grille » génère une grille sur le téléphone, sans ré
    l'emplacement qui a le moins de mots possibles ; chaque mot n'apparaît qu'une fois ;
 3. en cas d'échec, nouveau motif.
 
-| Niveau | Taille | Mots autorisés |
-|---|---|---|
-| 1 Facile | 7 × 8 | niveau 1 (très courants), 5 lettres max |
-| 2 Moyen | 8 × 10 | niveaux 1–2, 6 lettres max |
-| 3 Difficile | 9 × 11 | niveaux 1–3, 6 lettres max |
-| 4 Expert | 10 × 12 | niveaux 1–4, 6 lettres max ; les mots rares passent en priorité |
+| Niveau | Taille | Mots autorisés | Mots de 2 lettres |
+|---|---|---|---|
+| 1 Facile | 7 × 8 | niveau 1 (très courants), 6 lettres max | ≤ 30 % |
+| 2 Moyen | 8 × 10 | niveaux 1–2, 6 lettres max | ≤ 25 % |
+| 3 Difficile | 9 × 11 | niveaux 1–3, 7 lettres max | ≤ 22 % |
+| 4 Expert | 10 × 12 | niveaux 1–4, 7 lettres max ; mots rares en priorité | ≤ 22 % |
 
 Le dictionnaire est `core/src/main/resources/fr/motsfleches/core/dictionnaire.tsv`
 (une ligne par mot : `MOT<TAB>niveau<TAB>définition 1|définition 2`, accents permis).
-Plus il est riche, plus les grilles sont variées et moins elles contiennent de mots de 2 lettres.
+Il contient environ 1 760 mots. Plus il est riche, plus les grilles sont variées.
 
 ## Mot mystère, chrono et score
 

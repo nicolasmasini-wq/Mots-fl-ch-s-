@@ -27,19 +27,21 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
         val clueDensity: Double,
         /** Niveaux de mots autorisés (1 = très courants). */
         val wordLevels: IntRange,
+        /** Part maximale de mots de 2 lettres (les grilles en contiennent forcément quelques-uns). */
+        val maxShortShare: Double,
     )
 
     companion object {
         fun configFor(level: Int): LevelConfig = when (level) {
-            1 -> LevelConfig(width = 7, height = 8, maxWordLength = 5, clueDensity = 0.16, wordLevels = 1..1)
-            2 -> LevelConfig(width = 8, height = 10, maxWordLength = 6, clueDensity = 0.14, wordLevels = 1..2)
-            3 -> LevelConfig(width = 9, height = 11, maxWordLength = 6, clueDensity = 0.13, wordLevels = 1..3)
-            4 -> LevelConfig(width = 10, height = 12, maxWordLength = 6, clueDensity = 0.12, wordLevels = 1..4)
+            1 -> LevelConfig(7, 8, maxWordLength = 6, clueDensity = 0.12, wordLevels = 1..1, maxShortShare = 0.30)
+            2 -> LevelConfig(8, 10, maxWordLength = 6, clueDensity = 0.12, wordLevels = 1..2, maxShortShare = 0.25)
+            3 -> LevelConfig(9, 11, maxWordLength = 7, clueDensity = 0.10, wordLevels = 1..3, maxShortShare = 0.22)
+            4 -> LevelConfig(10, 12, maxWordLength = 7, clueDensity = 0.11, wordLevels = 1..4, maxShortShare = 0.22)
             else -> throw IllegalArgumentException("Niveau $level hors de 1 à 4")
         }
 
-        private const val MAX_ATTEMPTS = 400
-        private const val NODE_LIMIT = 4_000
+        private const val MAX_ATTEMPTS = 2_000
+        private const val NODE_LIMIT = 1_200
     }
 
     fun generate(level: Int, id: String = "gen-$level-${random.nextInt(1_000_000)}", title: String? = null): Puzzle =
@@ -58,6 +60,7 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
             val pattern = randomPattern(config) ?: return@repeat
             val slots = slotsOf(pattern)
             if (slots.any { index.countOfLength(it.cells.size) == 0 }) return@repeat
+            if (slots.count { it.cells.size == 2 } > slots.size * config.maxShortShare) return@repeat
             val filled = Filler(pattern, slots, index, preferredLevel = config.wordLevels.last).fill() ?: return@repeat
             return build(pattern, slots, filled, level, id, title)
         }
