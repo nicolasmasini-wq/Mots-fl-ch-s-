@@ -50,3 +50,53 @@ class PuzzleGeneratorTest {
         assertEquals(2, p.difficulty)
     }
 }
+
+class MysteryAndScoringTest {
+    private val dictionary = Dictionary.loadDefault()
+
+    @Test fun `chaque grille générée a un mot mystère cohérent`() {
+        for (level in Puzzle.DIFFICULTY_LEVELS) {
+            val dto = PuzzleGenerator(dictionary, Random(level.toLong())).generateDto(level, "x", "t")
+            val p = PuzzleParser.fromDto(dto)
+            val m = p.mystery ?: error("Pas de mot mystère au niveau $level")
+            println("Niveau $level : mot mystère ${m.word} (« ${m.hint} »)")
+            assertTrue(m.word.length >= 5)
+            m.cells.forEachIndexed { i, pos ->
+                assertEquals(m.word[i], (p[pos] as Cell.LetterCell).solution)
+                assertEquals(i + 1, p.mysteryNumber(pos))
+            }
+            // Le mot mystère apparaît au fur et à mesure.
+            var s = GameState(p)
+            assertTrue(s.mysteryLetters.all { it == null })
+            s = s.tap(m.cells[0]).revealCurrent()
+            assertEquals(m.word[0], s.mysteryLetters[0])
+            // Et il survit à la sauvegarde JSON.
+            assertEquals(m, PuzzleParser.parse(PuzzleParser.toJson(dto)).mystery)
+        }
+    }
+
+    @Test fun `score, étoiles et compte à rebours`() {
+        val p = PuzzleGenerator(dictionary, Random(3)).generate(2)
+        val solved = p.letterPositions.fold(GameState(p)) { s, pos ->
+            s.copy(entries = s.entries + (pos to (p[pos] as Cell.LetterCell).solution))
+        }
+        val fast = solved.copy(elapsedSeconds = 60)
+        assertEquals(Scoring.targetSeconds(2) - 60, Scoring.remainingSeconds(fast))
+        assertEquals(2000 + (Scoring.targetSeconds(2) - 60) * 4, Scoring.result(fast).score)
+        assertEquals(3, Scoring.result(fast).stars)
+        val slowWithHelp = solved.copy(elapsedSeconds = 10_000, revealed = p.letterPositions.take(5).toSet())
+        assertEquals(1500, Scoring.result(slowWithHelp).score)
+        assertEquals(1, Scoring.result(slowWithHelp).stars)
+        // Le chrono s'arrête une fois la grille résolue.
+        assertEquals(60, fast.tick().elapsedSeconds)
+    }
+
+    @Test fun `la progression garde le chrono et les aides`() {
+        val p = PuzzleGenerator(dictionary, Random(4)).generate(1)
+        val s = GameState(p).revealCurrent().tick().tick()
+        val back = GameState.restore(p, s.encodeEntries(), s.elapsedSeconds, GameState.encodePositions(s.revealed))
+        assertEquals(2, back.elapsedSeconds)
+        assertEquals(s.revealed, back.revealed)
+        assertEquals(s.entries, back.entries)
+    }
+}

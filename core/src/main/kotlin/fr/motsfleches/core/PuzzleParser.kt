@@ -24,7 +24,12 @@ data class PuzzleDto(
     val difficulty: Int = 1,
     val grid: List<String>,
     val clues: List<ClueDto>,
+    val mystery: MysteryDto? = null,
 )
+
+/** Mot mystère : `cells` = positions [ligne, colonne] de chaque lettre, dans l'ordre du mot. */
+@Serializable
+data class MysteryDto(val word: String, val hint: String, val cells: List<List<Int>>)
 
 @Serializable
 data class ClueDto(
@@ -78,7 +83,20 @@ object PuzzleParser {
                 else Cell.LetterCell(ch)
             }
         }
-        val puzzle = Puzzle(dto.id, dto.title, dto.difficulty, width, height, cells, clues)
+        val mystery = dto.mystery?.let { m ->
+            val word = m.word.uppercase()
+            val positions = m.cells.map { Pos(it[0], it[1]) }
+            if (positions.size != word.length || positions.toSet().size != positions.size) {
+                throw PuzzleFormatException("Mot mystère mal décrit")
+            }
+            positions.forEachIndexed { i, p ->
+                if (!isLetter(p) || grid[p.row][p.col] != word[i]) {
+                    throw PuzzleFormatException("La lettre ${i + 1} du mot mystère ne correspond pas à la grille")
+                }
+            }
+            Mystery(word, m.hint, positions)
+        }
+        val puzzle = Puzzle(dto.id, dto.title, dto.difficulty, width, height, cells, clues, mystery)
         puzzle.letterPositions.firstOrNull { puzzle.cluesAt(it).isEmpty() }?.let {
             throw PuzzleFormatException("La case (${it.row}, ${it.col}) n'appartient à aucun mot")
         }

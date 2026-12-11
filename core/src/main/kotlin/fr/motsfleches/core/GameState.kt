@@ -10,7 +10,18 @@ data class GameState(
     val cursor: Pos = puzzle.letterPositions.first(),
     val direction: Direction = Direction.ACROSS,
     val revealed: Set<Pos> = emptySet(),
+    /** Temps de jeu en secondes (le chrono s'arrête quand la grille est résolue). */
+    val elapsedSeconds: Int = 0,
 ) {
+    /** Lettres du mot mystère trouvées jusqu'ici (null = case encore vide ou fausse). */
+    val mysteryLetters: List<Char?>
+        get() = puzzle.mystery?.cells?.map { p ->
+            entries[p]?.takeIf { it == (puzzle[p] as Cell.LetterCell).solution }
+        }.orEmpty()
+
+    /** Une seconde de plus au chrono. */
+    fun tick(): GameState = if (isSolved) this else copy(elapsedSeconds = elapsedSeconds + 1)
+
     val currentClue: Clue?
         get() = puzzle.clueAt(cursor, direction) ?: puzzle.cluesAt(cursor).firstOrNull()
 
@@ -70,15 +81,29 @@ data class GameState(
     }
 
     companion object {
-        fun restore(puzzle: Puzzle, encoded: String?): GameState {
+        fun restore(
+            puzzle: Puzzle,
+            encoded: String?,
+            elapsedSeconds: Int = 0,
+            revealed: String? = null,
+        ): GameState {
             if (encoded == null || encoded.length != puzzle.width * puzzle.height) return GameState(puzzle)
+            val revealedSet = decodePositions(revealed).filter(puzzle::isLetter).toSet()
             val entries = buildMap {
                 encoded.forEachIndexed { i, ch ->
                     val p = Pos(i / puzzle.width, i % puzzle.width)
                     if (ch.isLetter() && puzzle.isLetter(p)) put(p, ch)
                 }
             }
-            return GameState(puzzle, entries)
+            return GameState(puzzle, entries, revealed = revealedSet, elapsedSeconds = elapsedSeconds)
+        }
+
+        /** "r,c;r,c;…" ⇄ positions (pour sauvegarder les lettres révélées). */
+        fun encodePositions(positions: Set<Pos>): String = positions.joinToString(";") { "${it.row},${it.col}" }
+
+        fun decodePositions(text: String?): List<Pos> = text.orEmpty().split(';').mapNotNull { part ->
+            val (r, c) = part.split(',').mapNotNull { it.toIntOrNull() }.takeIf { it.size == 2 } ?: return@mapNotNull null
+            Pos(r, c)
         }
 
         /** Majuscule sans accent : É → E, Ç → C… (les mots fléchés s'écrivent sans accents). */

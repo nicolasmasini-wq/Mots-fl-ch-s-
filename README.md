@@ -65,6 +65,16 @@ Le dictionnaire est `core/src/main/resources/fr/motsfleches/core/dictionnaire.ts
 (une ligne par mot : `MOT<TAB>niveau<TAB>définition 1|définition 2`, accents permis).
 Plus il est riche, plus les grilles sont variées et moins elles contiennent de mots de 2 lettres.
 
+## Mot mystère, chrono et score
+
+- Chaque grille générée cache un **mot mystère** : ses lettres sont numérotées dans la grille
+  et apparaissent en haut de l'écran au fur et à mesure qu'on les trouve.
+- **Compte à rebours** : temps cible de 4, 7, 10 ou 14 minutes selon le niveau ; ensuite le chrono continue.
+- **Score** (`core/.../Scoring.kt`) : 1 000 × niveau, + 2 × niveau par seconde d'avance, − 100 par lettre révélée.
+- **Étoiles** : 3 sans aide et dans le temps, 2 avec au plus 2 aides ou dans 1,5 × le temps, 1 sinon.
+- **Records** : les 10 meilleurs scores par niveau, gardés sur le téléphone. Le classement mondial
+  passera par Google Play Jeux au moment de la publication.
+
 ## Niveaux de difficulté
 
 Chaque grille porte un champ `difficulty` de 1 à 4 (1 Facile, 2 Moyen, 3 Difficile, 4 Expert) ;

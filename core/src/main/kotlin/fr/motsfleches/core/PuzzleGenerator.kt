@@ -219,6 +219,30 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
         }
     }
 
+    // ---------------------------------------------------------------- mot mystère
+
+    /**
+     * Choisit un mot mystère dont toutes les lettres se trouvent dans des cases différentes
+     * de la grille (hors mots déjà placés), et tire au hasard une case pour chaque lettre.
+     */
+    private fun pickMystery(grid: List<StringBuilder>, placed: List<WordEntry>, level: Int): MysteryDto? {
+        val byLetter = HashMap<Char, MutableList<Pos>>()
+        grid.forEachIndexed { r, line -> line.forEachIndexed { c, ch -> if (ch != '#') byLetter.getOrPut(ch) { mutableListOf() }.add(Pos(r, c)) } }
+        val inGrid = placed.map { it.word }.toSet()
+        val maxLen = (4 + level).coerceAtMost(8)
+        val candidates = dictionary.entries
+            .filter { it.word.length in 5..maxLen && it.level <= level && it.word !in inGrid && it.clues.isNotEmpty() }
+            .shuffled(random)
+        for (entry in candidates) {
+            val needed = entry.word.groupingBy { it }.eachCount()
+            if (needed.any { (ch, n) -> (byLetter[ch]?.size ?: 0) < n }) continue
+            val pools = byLetter.mapValues { it.value.shuffled(random).toMutableList() }
+            val cells = entry.word.map { ch -> pools.getValue(ch).removeAt(0) }
+            return MysteryDto(entry.word, entry.clues.random(random), cells.map { listOf(it.row, it.col) })
+        }
+        return null
+    }
+
     // ---------------------------------------------------------------- assemblage
 
     private fun build(clue: Array<BooleanArray>, slots: List<Slot>, words: List<WordEntry>, level: Int, id: String, title: String): PuzzleDto {
@@ -228,7 +252,7 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
             slot.cells.forEachIndexed { k, p -> grid[p.row].setCharAt(p.col, entry.word[k]) }
             ClueDto(slot.clueCell.row, slot.clueCell.col, slot.direction, entry.clues.random(random))
         }
-        val dto = PuzzleDto(id, title, level, grid.map { it.toString() }, clues)
+        val dto = PuzzleDto(id, title, level, grid.map { it.toString() }, clues, pickMystery(grid, words, level))
         PuzzleParser.fromDto(dto) // vérifie la grille produite
         return dto
     }

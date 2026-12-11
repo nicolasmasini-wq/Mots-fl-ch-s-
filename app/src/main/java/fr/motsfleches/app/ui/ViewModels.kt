@@ -13,6 +13,9 @@ import fr.motsfleches.app.data.PuzzleSummary
 import fr.motsfleches.core.GameState
 import fr.motsfleches.core.GenerationException
 import fr.motsfleches.core.Pos
+import fr.motsfleches.core.Scoring
+import fr.motsfleches.app.data.ScoreEntity
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.FlowPreview
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -75,7 +78,12 @@ class PuzzleListViewModel(private val repo: PuzzleRepository, private val handle
     }
 }
 
-data class GameUi(val game: GameState, val showErrors: Boolean = false)
+data class GameUi(
+    val game: GameState,
+    val showErrors: Boolean = false,
+    /** Résultat affiché à la fin de la grille (écran de victoire). */
+    val victory: Scoring.Result? = null,
+)
 
 @OptIn(FlowPreview::class)
 class GameViewModel(private val repo: PuzzleRepository, handle: SavedStateHandle) : ViewModel() {
@@ -87,18 +95,33 @@ class GameViewModel(private val repo: PuzzleRepository, handle: SavedStateHandle
         viewModelScope.launch {
             _ui.value = repo.loadGame(puzzleId)?.let { GameUi(it) }
             // Sauvegarde automatique, hors ligne, à chaque modification.
-            _ui.filterNotNull().drop(1).debounce(300).collect { repo.saveProgress(it.game) }
+            _ui.filterNotNull().drop(1).debounce(500).collect { repo.saveProgress(it.game) }
         }
     }
 
-    private fun play(action: (GameState) -> GameState) =
-        _ui.update { it?.copy(game = action(it.game), showErrors = false) }
+    private fun play(action: (GameState) -> GameState) {
+        val before = _ui.value ?: return
+        if (before.game.isSolved) return
+        val after = action(before.game)
+        if (after.isSolved) {
+            // Grille terminée : score, note et record.
+            val result = Scoring.result(after)
+            _ui.value = before.copy(game = after, showErrors = false, victory = result)
+            viewModelScope.launch { repo.recordScore(after, result) }
+        } else {
+            _ui.value = before.copy(game = after, showErrors = false)
+        }
+    }
 
     fun tap(pos: Pos) = play { it.tap(pos) }
     fun type(letter: Char) = play { it.type(letter) }
     fun backspace() = play { it.backspace() }
     fun reveal() = play { it.revealCurrent() }
     fun check() = _ui.update { it?.copy(showErrors = true) }
+    fun dismissVictory() = _ui.update { it?.copy(victory = null) }
+
+    /** Appelé chaque seconde tant que l'écran de jeu est visible. */
+    fun tick() = _ui.update { ui -> if (ui == null || ui.game.isSolved) ui else ui.copy(game = ui.game.tick()) }
 
     override fun onCleared() {
         // Dernière sauvegarde (le debounce a pu ne pas se déclencher).
@@ -110,6 +133,16 @@ class GameViewModel(private val repo: PuzzleRepository, handle: SavedStateHandle
             initializer {
                 GameViewModel((this[APPLICATION_KEY] as MotsFlechesApp).repository, createSavedStateHandle())
             }
+        }
+    }
+}
+
+class RecordsViewModel(private val repo: PuzzleRepository) : ViewModel() {
+    fun top(level: Int): Flow<List<ScoreEntity>> = repo.observeTopScores(level)
+
+    companion object {
+        val Factory = viewModelFactory {
+            initializer { RecordsViewModel((this[APPLICATION_KEY] as MotsFlechesApp).repository) }
         }
     }
 }

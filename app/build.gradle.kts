@@ -12,12 +12,23 @@ android {
 
     defaultConfig {
         applicationId = "fr.motsfleches.app"
-        minSdk = 24
+        minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.2.0"
         // Adresse du serveur de grilles. Vide = mode 100 % hors ligne (grilles embarquées seulement).
         buildConfigField("String", "PUZZLE_SERVER_URL", "\"\"")
+    }
+
+    signingConfigs {
+        // Clé de test commune (non secrète) : chaque APK compilé par GitHub peut s'installer
+        // par-dessus le précédent sans désinstaller. La clé de publication Play Store sera à part.
+        getByName("debug") {
+            storeFile = file("debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
     }
 
     buildTypes {

@@ -7,6 +7,7 @@ import fr.motsfleches.core.GameState
 import fr.motsfleches.core.PuzzleGenerator
 import fr.motsfleches.core.Puzzle
 import fr.motsfleches.core.PuzzleParser
+import fr.motsfleches.core.Scoring
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -24,6 +25,7 @@ class PuzzleRepository(
     private val context: Context,
     private val puzzleDao: PuzzleDao,
     private val progressDao: ProgressDao,
+    private val scoreDao: ScoreDao,
     private val remote: RemoteCatalog,
 ) {
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
@@ -86,12 +88,39 @@ class PuzzleRepository(
     suspend fun loadGame(id: String): GameState? = withContext(Dispatchers.IO) {
         val entity = puzzleDao.get(id) ?: return@withContext null
         val puzzle: Puzzle = PuzzleParser.parse(entity.json)
-        GameState.restore(puzzle, progressDao.get(id)?.entries)
+        val progress = progressDao.get(id)
+        GameState.restore(puzzle, progress?.entries, progress?.elapsedSeconds ?: 0, progress?.revealed)
+    }
+
+    fun observeTopScores(level: Int): Flow<List<ScoreEntity>> = scoreDao.observeTop(level, 10)
+
+    /** Enregistre le score d'une grille qui vient d'être terminée. */
+    suspend fun recordScore(state: GameState, result: Scoring.Result) = withContext(Dispatchers.IO) {
+        scoreDao.insert(
+            ScoreEntity(
+                puzzleId = state.puzzle.id,
+                puzzleTitle = state.puzzle.title,
+                level = state.puzzle.difficulty,
+                score = result.score,
+                stars = result.stars,
+                seconds = result.seconds,
+                revealed = result.revealed,
+                finishedAt = System.currentTimeMillis(),
+            ),
+        )
     }
 
     suspend fun saveProgress(state: GameState) = withContext(Dispatchers.IO) {
         progressDao.save(
-            ProgressEntity(state.puzzle.id, state.encodeEntries(), state.isSolved, System.currentTimeMillis()),
+            ProgressEntity(
+                puzzleId = state.puzzle.id,
+                entries = state.encodeEntries(),
+                solved = state.isSolved,
+                updatedAt = System.currentTimeMillis(),
+                elapsedSeconds = state.elapsedSeconds,
+                revealed = GameState.encodePositions(state.revealed),
+                stars = if (state.isSolved) Scoring.result(state).stars else 0,
+            ),
         )
     }
 

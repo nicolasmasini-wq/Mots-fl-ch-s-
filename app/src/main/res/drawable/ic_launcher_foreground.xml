@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône : une mini-grille 3×3 avec une case de définition fléchée et une case du mot mystère. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- fond de grille (zone sûre : 33 à 75) -->
+    <path android:fillColor="#FBF7EF" android:pathData="M30,30h48v48h-48z" />
+    <!-- case de définition -->
+    <path android:fillColor="#DCE6F2" android:pathData="M30,30h16v16h-16z" />
+    <!-- flèche vers la droite -->
+    <path android:fillColor="#1F3A5F" android:pathData="M34,36.5h6v-2.5l4,4l-4,4v-2.5h-6z" />
+    <!-- case surlignée -->
+    <path android:fillColor="#FFC83D" android:pathData="M46,46h16v16h-16z" />
+    <!-- case du mot mystère -->
+    <path android:fillColor="#E85D3A" android:pathData="M62,62h16v16h-16z" />
+    <!-- quadrillage -->
+    <path android:fillColor="#1F3A5F" android:pathData="M30,30h48v2h-48z M30,76h48v2h-48z M30,30h2v48h-2z M76,30h2v48h-2z M45,30h2v48h-2z M61,30h2v48h-2z M30,45h48v2h-48z M30,61h48v2h-48z" />
+    <!-- lettre « A » stylisée dans la case surlignée -->
+    <path android:fillColor="#1F3A5F" android:pathData="M51,59l3,-10h2l3,10h-2l-0.8,-2.6h-2.4l-0.8,2.6z M53.7,55.6h1.6l-0.8,-2.8z" />
+</vector>

@@ -24,6 +24,9 @@ data class Clue(
     val cells: List<Pos> get() = answer.indices.map { start.next(direction, it) }
 }
 
+/** Mot mystère : la lettre n° i du mot se trouve dans la case cells[i]. */
+data class Mystery(val word: String, val hint: String, val cells: List<Pos>)
+
 sealed interface Cell {
     /** Case de définitions (une ou deux définitions, ou case noire si vide). */
     data class ClueCell(val clues: List<Clue>) : Cell
@@ -40,7 +43,12 @@ class Puzzle(
     val height: Int,
     private val cells: List<List<Cell>>,
     val clues: List<Clue>,
+    /** Mot mystère facultatif : ses lettres sont cachées dans les cases [Mystery.cells]. */
+    val mystery: Mystery? = null,
 ) {
+    /** Numéro (à partir de 1) de la lettre du mot mystère portée par la case, ou null. */
+    fun mysteryNumber(pos: Pos): Int? = mystery?.cells?.indexOf(pos)?.takeIf { it >= 0 }?.plus(1)
+
     operator fun get(pos: Pos): Cell? = cells.getOrNull(pos.row)?.getOrNull(pos.col)
     fun isLetter(pos: Pos) = get(pos) is Cell.LetterCell
 

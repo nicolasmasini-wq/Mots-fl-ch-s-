@@ -17,6 +17,7 @@ class MotsFlechesApp : Application() {
             context = this,
             puzzleDao = db.puzzleDao(),
             progressDao = db.progressDao(),
+            scoreDao = db.scoreDao(),
             remote = RemoteCatalog(BuildConfig.PUZZLE_SERVER_URL),
         )
         // Hors ligne d'abord : les grilles embarquées sont copiées en base au premier lancement,
