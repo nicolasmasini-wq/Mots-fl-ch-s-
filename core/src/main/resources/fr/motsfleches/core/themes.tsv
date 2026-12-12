@@ -1,196 +1,196 @@
 # Thème (CINEMA, SPORT, GEO, CUISINE, CULTURE)	mot	niveau	définitions dans ce thème, séparées par |
-CINEMA	FILM	1	Il passe sur grand écran
+CINEMA	FILM	1	Il passe sur grand écran|Il passe au cinéma
 CINEMA	ACTEUR	1	Il joue un rôle
 CINEMA	ACTRICE	1	Elle joue un rôle
-CINEMA	RÔLE	1	Personnage interprété
+CINEMA	RÔLE	1	Personnage interprété|Personnage joué
 CINEMA	STAR	1	Vedette de l'écran
 CINEMA	OSCAR	1	Statuette d'Hollywood
-CINEMA	CÉSAR	2	Récompense du cinéma français
-CINEMA	ÉCRAN	1	Toile du cinéma
-CINEMA	SALLE	1	Elle est obscure au cinéma
-CINEMA	PLAN	2	Prise de vue
-CINEMA	CADRE	2	Ce que voit la caméra
+CINEMA	CÉSAR	2	Récompense du cinéma français|Récompense française du cinéma
+CINEMA	ÉCRAN	1	Toile du cinéma|Grand ___ du cinéma
+CINEMA	SALLE	1	Elle est obscure au cinéma|On y projette les films
+CINEMA	PLAN	2	Prise de vue|Prise continue
+CINEMA	CADRE	2	Ce que voit la caméra|Limites de l'image
 CINEMA	MONTAGE	2	Assemblage des plans
-CINEMA	ZOOM	2	Gros plan progressif
+CINEMA	ZOOM	2	Gros plan progressif|Rapprochement de l'image
 CINEMA	CASTING	1	Choix des acteurs
-CINEMA	STUDIO	1	Lieu de tournage
-CINEMA	DÉCOR	1	Cadre de la scène tournée
+CINEMA	STUDIO	1	Lieu de tournage|Lieu de tournage fermé
+CINEMA	DÉCOR	1	Cadre de la scène tournée|Il plante le cadre
 CINEMA	NAVET	1	Film raté
-CINEMA	CANNES	1	Ville de la Palme d'or
-CINEMA	PALME	1	___ d'or
+CINEMA	CANNES	1	Ville de la Palme d'or|Festival de la Croisette
+CINEMA	PALME	1	___ d'or|Récompense de Cannes
 CINEMA	OURS	2	Récompense de Berlin
 CINEMA	LION	2	Récompense de Venise
 CINEMA	WESTERN	1	Film de cow-boys
 CINEMA	POLAR	1	Film policier
-CINEMA	DRAME	1	Genre larmoyant
-CINEMA	COMÉDIE	1	Film pour rire
+CINEMA	DRAME	1	Genre larmoyant|Genre sérieux
+CINEMA	COMÉDIE	1	Film pour rire|Genre qui fait rire
 CINEMA	GAG	1	Effet comique
-CINEMA	TOURNAGE	1	Il se fait sur le plateau
+CINEMA	TOURNAGE	1	Il se fait sur le plateau|Prise de vues
 CINEMA	CLAP	1	Il annonce la prise
-CINEMA	MOTEUR	1	Cri avant la prise
-CINEMA	PRISE	2	Scène filmée en une fois
+CINEMA	MOTEUR	1	Cri avant la prise|Ordre de démarrage
+CINEMA	PRISE	2	Scène filmée en une fois|Essai de tournage
 CINEMA	BOBINE	2	Rouleau de film
 CINEMA	AFFICHE	1	Elle annonce le film
 CINEMA	TITRE	1	Nom du film
-CINEMA	GÉNÉRIQUE	2	Liste de fin de film
-CINEMA	MUET	1	Cinéma d'avant le parlant
-CINEMA	NOIR	2	Film ___ américain
-CINEMA	IDOLE	2	Star adorée
+CINEMA	GÉNÉRIQUE	2	Liste de fin de film|Liste des noms
+CINEMA	MUET	1	Cinéma d'avant le parlant|Cinéma sans paroles
+CINEMA	NOIR	2	Film ___ américain|Film ... (genre)
+CINEMA	IDOLE	2	Star adorée|Star adulée
 CINEMA	FAN	1	Admirateur
-CINEMA	VEDETTE	1	Tête d'affiche
+CINEMA	VEDETTE	1	Tête d'affiche|Star
 CINEMA	CAMÉRA	1	Elle filme
-CINEMA	SCÈNE	1	Séquence du film
+CINEMA	SCÈNE	1	Séquence du film|Partie d'un film
 CINEMA	SÉRIE	1	Fiction en épisodes
-CINEMA	SUITE	2	Deuxième volet
-CINEMA	GABIN	3	Jean, acteur du Quai des brumes
-CINEMA	DELON	2	Alain, le Samouraï
-CINEMA	TATI	3	Monsieur Hulot
-CINEMA	ALIEN	2	Le huitième passager
-CINEMA	BOND	1	Agent 007
+CINEMA	SUITE	2	Deuxième volet|Deuxième épisode
+CINEMA	GABIN	3	Jean, acteur du Quai des brumes|Jean du cinéma français
+CINEMA	DELON	2	Alain, le Samouraï|Alain, le samouraï
+CINEMA	TATI	3	Monsieur Hulot|Créateur de M. Hulot
+CINEMA	ALIEN	2	Le huitième passager|Extraterrestre
+CINEMA	BOND	1	Agent 007|James ...
 CINEMA	ZORRO	1	Justicier masqué
 CINEMA	TARZAN	1	Roi de la jungle
-CINEMA	ROCKY	2	Boxeur de Stallone
+CINEMA	ROCKY	2	Boxeur de Stallone|Balboa
 CINEMA	ET	2	Extraterrestre de Spielberg
 CINEMA	RÉEL	3	Le cinéma ___, documentaire
 CINEMA	DUO	2	Couple d'acteurs
-CINEMA	RIRE	1	Effet de la comédie
-CINEMA	PEUR	1	Effet du film d'horreur
+CINEMA	RIRE	1	Effet de la comédie|Effet d'une comédie
+CINEMA	PEUR	1	Effet du film d'horreur|Émotion du film d'horreur
 CINEMA	DIVA	2	Star capricieuse
-CINEMA	SAGA	2	Longue suite de films
-CINEMA	ÉPOPÉE	3	Film de grande aventure
-CINEMA	PITCH	3	Résumé du scénario
+CINEMA	SAGA	2	Longue suite de films|Longue série de films
+CINEMA	ÉPOPÉE	3	Film de grande aventure|Grande aventure
+CINEMA	PITCH	3	Résumé du scénario|Résumé accrocheur
 CINEMA	RUSH	4	Prise brute
 CINEMA	DOUBLE	2	Il remplace l'acteur
-CINEMA	CASCADE	2	Scène dangereuse
+CINEMA	CASCADE	2	Scène dangereuse|Acrobatie de film
 CINEMA	OEIL	3	Objectif de la caméra
-CINEMA	SON	1	Bande-___
-CINEMA	TOILE	2	Se faire une ___
-CINEMA	CINÉ	1	Salle obscure, familièrement
+CINEMA	SON	1	Bande-___|Bruits et paroles
+CINEMA	TOILE	2	Se faire une ___|Se faire une ...
+CINEMA	CINÉ	1	Salle obscure, familièrement|Cinéma familier
 CINEMA	ARTS	3	Le septième des ___
-CINEMA	NANAR	3	Film si mauvais qu'il en devient drôle
-CINEMA	MÉLIÈS	3	Pionnier du Voyage dans la Lune
-CINEMA	LUMIÈRE	2	Frères inventeurs du cinéma
-CINEMA	PATHÉ	3	Grande maison de production
-CINEMA	GAUMONT	3	Maison de production au logo marguerite
+CINEMA	NANAR	3	Film si mauvais qu'il en devient drôle|Navet sympathique
+CINEMA	MÉLIÈS	3	Pionnier du Voyage dans la Lune|Pionnier des trucages
+CINEMA	LUMIÈRE	2	Frères inventeurs du cinéma|Éclairage de plateau
+CINEMA	PATHÉ	3	Grande maison de production|Frères pionniers du cinéma
+CINEMA	GAUMONT	3	Maison de production au logo marguerite|Pionnier du cinéma
 SPORT	BUT	1	Il fait trembler les filets
-SPORT	BALLE	1	Elle passe au-dessus du filet
-SPORT	BALLON	1	Il est rond au football
+SPORT	BALLE	1	Elle passe au-dessus du filet|Petite sphère de jeu
+SPORT	BALLON	1	Il est rond au football|Objet rond du foot
 SPORT	MATCH	1	Rencontre sportive
-SPORT	SET	1	Manche au tennis
-SPORT	JEU	1	Partie d'un set
+SPORT	SET	1	Manche au tennis|Manche de tennis
+SPORT	JEU	1	Partie d'un set|Partie de set
 SPORT	ACE	2	Service gagnant
-SPORT	FILET	1	Il sépare les terrains au tennis
-SPORT	RAQUETTE	1	Arme du tennisman
-SPORT	TENNIS	1	Sport de Roland-Garros
-SPORT	GOLF	1	Sport du green
+SPORT	FILET	1	Il sépare les terrains au tennis|Il retient le ballon
+SPORT	RAQUETTE	1	Arme du tennisman|Pour frapper la balle
+SPORT	TENNIS	1	Sport de Roland-Garros|Sport de raquette|Sport de Nadal
+SPORT	GOLF	1	Sport du green|Sport des greens|Swing sur le green
 SPORT	PUTT	3	Coup roulé au golf
-SPORT	TROU	2	Dix-huit au golf
-SPORT	PAR	3	Nombre de coups idéal au golf
-SPORT	GREEN	2	Gazon autour du trou
-SPORT	RUGBY	1	Sport du ballon ovale
-SPORT	ESSAI	1	Il vaut cinq points au rugby
-SPORT	MÊLÉE	2	Regroupement au rugby
-SPORT	SKI	1	Sport de glisse
-SPORT	SLALOM	2	Descente entre les portes
-SPORT	PISTE	1	Elle est noire pour les experts
-SPORT	LUGE	2	Petit traîneau de course
-SPORT	BOB	2	Engin de glisse à équipage
+SPORT	TROU	2	Dix-huit au golf|Cible du golfeur
+SPORT	PAR	3	Nombre de coups idéal au golf|Score de référence au golf
+SPORT	GREEN	2	Gazon autour du trou|Pelouse du golf
+SPORT	RUGBY	1	Sport du ballon ovale|Sport à ballon ovale
+SPORT	ESSAI	1	Il vaut cinq points au rugby|Points au rugby
+SPORT	MÊLÉE	2	Regroupement au rugby|Phase de rugby
+SPORT	SKI	1	Sport de glisse|Glisse sur la neige
+SPORT	SLALOM	2	Descente entre les portes|Course entre piquets
+SPORT	PISTE	1	Elle est noire pour les experts|Pour courir ou skier|Lieu de l'escrime
+SPORT	LUGE	2	Petit traîneau de course|Petit traîneau
+SPORT	BOB	2	Engin de glisse à équipage|Bobsleigh
 SPORT	JUDO	1	Art martial japonais
-SPORT	KARATÉ	1	Art martial aux coups de pied
-SPORT	KIMONO	2	Tenue du judoka
-SPORT	RING	1	Arène du boxeur
-SPORT	BOXE	1	Sport de combat aux poings
-SPORT	GANT	1	Il protège le poing du boxeur
-SPORT	KO	2	Hors de combat
-SPORT	ARBITRE	1	Il siffle les fautes
-SPORT	SIFFLET	1	Instrument de l'arbitre
-SPORT	CARTON	1	Il peut être rouge ou jaune
+SPORT	KARATÉ	1	Art martial aux coups de pied|Art martial à mains nues
+SPORT	KIMONO	2	Tenue du judoka|Tenue de judo
+SPORT	RING	1	Arène du boxeur|Arène de boxe
+SPORT	BOXE	1	Sport de combat aux poings|Sport de combat
+SPORT	GANT	1	Il protège le poing du boxeur|De boxe ou de gardien
+SPORT	KO	2	Hors de combat|Mis hors de combat
+SPORT	ARBITRE	1	Il siffle les fautes|Juge du match|Il siffle
+SPORT	SIFFLET	1	Instrument de l'arbitre|Outil de l'arbitre
+SPORT	CARTON	1	Il peut être rouge ou jaune|Jaune ou rouge
 SPORT	PENALTY	1	Tir au but
 SPORT	CORNER	1	Coup de pied de coin
-SPORT	STADE	1	Il accueille les matchs
-SPORT	PODIUM	1	Marches des vainqueurs
-SPORT	MÉDAILLE	1	Récompense olympique
-SPORT	OR	1	Médaille du vainqueur
+SPORT	STADE	1	Il accueille les matchs|Lieu de match
+SPORT	PODIUM	1	Marches des vainqueurs|Les trois premiers|Champagne au bout
+SPORT	MÉDAILLE	1	Récompense olympique|Or, argent ou bronze
+SPORT	OR	1	Médaille du vainqueur|Médaille du premier
 SPORT	BRONZE	1	Médaille du troisième
 SPORT	RECORD	1	Meilleure performance
 SPORT	COURSE	1	Épreuve de vitesse
-SPORT	SPRINT	1	Course courte
-SPORT	RELAIS	1	Course avec témoin
+SPORT	SPRINT	1	Course courte|Final rapide
+SPORT	RELAIS	1	Course avec témoin|Course à témoin
 SPORT	TÉMOIN	2	Bâton du relais
-SPORT	MARATHON	1	Course de 42 kilomètres
-SPORT	TOUR	1	Course cycliste de juillet
-SPORT	MAILLOT	1	Il est jaune pour le leader
-SPORT	ÉTAPE	1	Partie du Tour de France
-SPORT	COL	2	Montée du cycliste
-SPORT	PELOTON	2	Groupe de cyclistes
+SPORT	MARATHON	1	Course de 42 kilomètres|42,195 km
+SPORT	TOUR	1	Course cycliste de juillet|... de France|Boucle de piste
+SPORT	MAILLOT	1	Il est jaune pour le leader|Tenue de joueur|... jaune
+SPORT	ÉTAPE	1	Partie du Tour de France|Partie du Tour
+SPORT	COL	2	Montée du cycliste|Passage en montagne
+SPORT	PELOTON	2	Groupe de cyclistes|Groupe de coureurs
 SPORT	NAGE	1	Crawl ou brasse
 SPORT	CRAWL	1	Nage rapide
-SPORT	BRASSE	1	Nage de la grenouille
-SPORT	PLONGEON	1	Saut dans la piscine
+SPORT	BRASSE	1	Nage de la grenouille|Nage de grenouille
+SPORT	PLONGEON	1	Saut dans la piscine|Saut dans l'eau
 SPORT	AVIRON	2	Sport de rameurs
-SPORT	VOILE	1	Sport des régates
+SPORT	VOILE	1	Sport des régates|Sport des marins
 SPORT	SURF	1	Glisse sur les vagues
-SPORT	ÉQUIPE	1	Onze au football
-SPORT	CLUB	1	Association sportive
+SPORT	ÉQUIPE	1	Onze au football|Groupe de joueurs
+SPORT	CLUB	1	Association sportive|Bâton de golf
 SPORT	COACH	1	Entraîneur
 SPORT	FAN	1	Supporter
-SPORT	TIR	1	Frappe au but
-SPORT	DRIBBLE	2	Feinte avec le ballon
-SPORT	PASSE	1	Ballon donné à un coéquipier
-SPORT	TACLE	2	Glissade pour prendre le ballon
+SPORT	TIR	1	Frappe au but|Sport de précision
+SPORT	DRIBBLE	2	Feinte avec le ballon|Feinte balle au pied|Rebond du ballon
+SPORT	PASSE	1	Ballon donné à un coéquipier|Transmission du ballon
+SPORT	TACLE	2	Glissade pour prendre le ballon|Glissade pour récupérer
 SPORT	LIGUE	2	Championnat
 SPORT	COUPE	1	Trophée|Compétition à élimination
 SPORT	FINALE	1	Dernier match
 SPORT	DERBY	2	Match entre voisins
 SPORT	ÉPÉE	2	Arme d'escrime
-SPORT	FLEURET	3	Arme d'escrimeur
-SPORT	JUDOKA	2	Il porte un kimono
+SPORT	FLEURET	3	Arme d'escrimeur|Arme d'escrime
+SPORT	JUDOKA	2	Il porte un kimono|Pratiquant de judo
 SPORT	DOPAGE	2	Tricherie chimique
-SPORT	ATHLÈTE	1	Sportif de haut niveau
-SPORT	SAUT	1	Épreuve d'athlétisme
-SPORT	PERCHE	2	Elle aide à sauter haut
-SPORT	HAIE	2	Obstacle de course
-SPORT	DISQUE	2	Il se lance au stade
-SPORT	JAVELOT	2	Il se lance loin
-SPORT	POIDS	2	Il se lance d'un bras
-SPORT	BASKET	1	Sport du panier
-SPORT	PANIER	1	But au basket
+SPORT	ATHLÈTE	1	Sportif de haut niveau|Sportif
+SPORT	SAUT	1	Épreuve d'athlétisme|Bond|... à l'élastique
+SPORT	PERCHE	2	Elle aide à sauter haut|Saut à la ...
+SPORT	HAIE	2	Obstacle de course|Obstacle d'athlétisme
+SPORT	DISQUE	2	Il se lance au stade|Engin de lancer|Poids sur une barre
+SPORT	JAVELOT	2	Il se lance loin|Lance d'athlète
+SPORT	POIDS	2	Il se lance d'un bras|Boule de lancer
+SPORT	BASKET	1	Sport du panier|Chaussure de sport
+SPORT	PANIER	1	But au basket|Cercle du basket
 SPORT	DUNK	3	Smash au basket
-SPORT	SMASH	2	Coup puissant
-SPORT	VOLLEY	1	Sport de filet et de manchette
-SPORT	ARÈNE	3	Lieu de combat
-SPORT	LUTTE	2	Sport de combat au corps à corps
+SPORT	SMASH	2	Coup puissant|Coup écrasé|Coup du volley
+SPORT	VOLLEY	1	Sport de filet et de manchette|... -ball|Sport au filet
+SPORT	ARÈNE	3	Lieu de combat|Grande salle de sport
+SPORT	LUTTE	2	Sport de combat au corps à corps|Combat au corps à corps
 SPORT	ROLLER	1	Patin à roulettes
 SPORT	YOGA	1	Discipline de souplesse
 SPORT	ÉLAN	2	Course avant le saut
-GEO	ÎLE	1	Terre au milieu de l'eau
-GEO	CAP	1	Pointe de terre
+GEO	ÎLE	1	Terre au milieu de l'eau|Terre entourée d'eau
+GEO	CAP	1	Pointe de terre|Le ___, ville d'Afrique du Sud|Pointe dans la mer
 GEO	LAC	1	Étendue d'eau douce
 GEO	MER	1	Étendue salée
 GEO	OCÉAN	1	Atlantique ou Pacifique
-GEO	GOLFE	1	Grande échancrure de côte
-GEO	BAIE	1	Petite échancrure de côte
+GEO	GOLFE	1	Grande échancrure de côte|Grande baie
+GEO	BAIE	1	Petite échancrure de côte|Échancrure de côte
 GEO	DELTA	2	Embouchure en éventail
 GEO	FLEUVE	1	Il se jette dans la mer
 GEO	SEINE	1	Fleuve de Paris
 GEO	LOIRE	1	Fleuve des châteaux
 GEO	RHÔNE	1	Fleuve de Lyon
 GEO	RHIN	1	Fleuve de Strasbourg
-GEO	NIL	1	Fleuve d'Égypte
+GEO	NIL	1	Fleuve d'Égypte|Fleuve du Caire
 GEO	PÔ	2	Fleuve italien
-GEO	OISE	2	Affluent de la Seine
-GEO	ORNE	2	Fleuve de Caen
+GEO	OISE	2	Affluent de la Seine|Département de Beauvais
+GEO	ORNE	2	Fleuve de Caen|Département d'Alençon
 GEO	AIN	2	Département de Bourg-en-Bresse
 GEO	LOT	2	Rivière de Cahors
 GEO	TARN	2	Rivière d'Albi
 GEO	ALPES	1	Massif du mont Blanc
 GEO	ANDES	2	Cordillère d'Amérique du Sud
-GEO	OURAL	2	Montagnes entre Europe et Asie
-GEO	ATLAS	2	Montagnes du Maroc
+GEO	OURAL	2	Montagnes entre Europe et Asie|Fleuve et montagnes de Russie
+GEO	ATLAS	2	Montagnes du Maroc|Livre de cartes|Montagnes du Maghreb
 GEO	ETNA	2	Volcan de Sicile
 GEO	SAHARA	1	Grand désert d'Afrique
 GEO	GOBI	3	Désert de Mongolie
-GEO	NIGER	2	Fleuve et pays d'Afrique
+GEO	NIGER	2	Fleuve et pays d'Afrique|Pays de Niamey
 GEO	CONGO	2	Fleuve d'Afrique centrale
 GEO	INDE	1	Pays du Gange
 GEO	CHINE	1	Pays de la Grande Muraille
@@ -201,7 +201,7 @@ GEO	IRAN	2	Pays de Téhéran
 GEO	OMAN	3	Sultanat d'Arabie
 GEO	MALI	2	Pays de Bamako
 GEO	TOGO	2	Pays de Lomé
-GEO	TCHAD	2	Pays de N'Djamena
+GEO	TCHAD	2	Pays de N'Djamena|Lac du Sahel
 GEO	GABON	2	Pays de Libreville
 GEO	MAROC	1	Pays de Rabat
 GEO	NÉPAL	2	Pays de l'Everest
@@ -216,42 +216,41 @@ GEO	ASIE	1	Plus grand continent
 GEO	EUROPE	1	Continent de la France
 GEO	AFRIQUE	1	Continent du Sahara
 GEO	ROME	1	Capitale italienne
-GEO	OSLO	2	Capitale norvégienne
-GEO	LIMA	2	Capitale péruvienne
+GEO	OSLO	2	Capitale norvégienne|Capitale de la Norvège
+GEO	LIMA	2	Capitale péruvienne|Capitale du Pérou
 GEO	LYON	1	Ville des Lumières
 GEO	NICE	1	Ville de la promenade des Anglais
 GEO	METZ	2	Ville de Lorraine
 GEO	NANTES	1	Ville des ducs de Bretagne
 GEO	BREST	1	Port du Finistère
 GEO	LILLE	1	Capitale des Flandres françaises
-GEO	RENNES	1	Capitale de la Bretagne
-GEO	ARLES	2	Ville des arènes en Camargue
+GEO	RENNES	1	Capitale de la Bretagne|Capitale bretonne
+GEO	ARLES	2	Ville des arènes en Camargue|Ville de Van Gogh
 GEO	PAU	2	Ville du Béarn
-GEO	AGEN	3	Ville des pruneaux
+GEO	AGEN	3	Ville des pruneaux|Ville du Lot-et-Garonne
 GEO	DAX	3	Ville thermale des Landes
 GEO	SÈTE	3	Port de l'Hérault
-GEO	MONT	1	Sommet
+GEO	MONT	1	Sommet|Montagne
 GEO	PIC	2	Sommet pointu
 GEO	VOLCAN	1	Il crache de la lave
 GEO	DÉSERT	1	Région aride
 GEO	ATOLL	2	Île en anneau
-GEO	ISTHME	3	Bande de terre entre deux mers
+GEO	ISTHME	3	Bande de terre entre deux mers|Langue de terre
 GEO	FJORD	2	Golfe norvégien
 GEO	STEPPE	2	Plaine herbeuse
-GEO	PÔLE	1	Extrémité du globe
-GEO	ÉQUATEUR	1	Ligne du milieu du globe|Pays de Quito
-GEO	TROPIQUE	2	Parallèle du Cancer
+GEO	PÔLE	1	Extrémité du globe|Nord ou Sud
+GEO	ÉQUATEUR	1	Ligne du milieu du globe|Pays de Quito|Ligne du milieu de la Terre
+GEO	TROPIQUE	2	Parallèle du Cancer|Ligne du Cancer ou du Capricorne
 GEO	CARTE	1	Représentation du territoire
-GEO	ATLAS	1	Livre de cartes
 GEO	CÔTE	1	Littoral
 GEO	PLAGE	1	Bord de mer sablonneux
-GEO	VALLÉE	1	Creux entre deux montagnes
+GEO	VALLÉE	1	Creux entre deux montagnes|Creux entre montagnes
 GEO	OASIS	1	Point d'eau du désert
 GEO	DUNE	1	Colline de sable
-GEO	ESTUAIRE	2	Large embouchure
-GEO	SOURCE	1	Début de la rivière
+GEO	ESTUAIRE	2	Large embouchure|Embouchure évasée
+GEO	SOURCE	1	Début de la rivière|Naissance d'un cours d'eau
 GEO	IRAK	2	Pays de Bagdad
-GEO	OSAKA	3	Grande ville japonaise
+GEO	OSAKA	3	Grande ville japonaise|Ville du Kansai
 GEO	TOKYO	1	Capitale japonaise
 GEO	LONDRES	1	Capitale anglaise
 GEO	BERLIN	1	Capitale allemande
@@ -263,328 +262,324 @@ GEO	TUNIS	2	Capitale de la Tunisie
 GEO	ALGER	2	Capitale de l'Algérie
 GEO	RABAT	2	Capitale du Maroc
 GEO	CORSE	1	Île de Beauté
-GEO	CRÈTE	2	Grande île grecque
-GEO	MALTE	2	Île de La Valette
-CUISINE	SEL	1	Il relève les plats
-CUISINE	POIVRE	1	Il pique la langue
-CUISINE	SUCRE	1	Il adoucit les desserts
+GEO	CRÈTE	2	Grande île grecque|Ligne de sommets
+GEO	MALTE	2	Île de La Valette|Île-État de La Valette
+CUISINE	SEL	1	Il relève les plats|Fleur de ___|Il assaisonne
+CUISINE	POIVRE	1	Il pique la langue|Il accompagne le sel
+CUISINE	SUCRE	1	Il adoucit les desserts|Il adoucit|Saveur douce
 CUISINE	ŒUF	1	Il se casse pour l'omelette
-CUISINE	LAIT	1	Il entre dans la béchamel
+CUISINE	LAIT	1	Il entre dans la béchamel|Boisson blanche|Riz au ...
 CUISINE	BEURRE	1	Il fond dans la poêle
-CUISINE	FARINE	1	Base de la pâte
-CUISINE	PÂTE	1	Elle lève ou se feuillette
-CUISINE	TARTE	1	Pâtisserie aux pommes
-CUISINE	CRÊPE	1	Elle se fait sauter
-CUISINE	GÂTEAU	1	Il souffle les bougies
-CUISINE	FOUR	1	Il rôtit et gratine
-CUISINE	POÊLE	1	Ustensile à frire
+CUISINE	FARINE	1	Base de la pâte|Poudre de blé
+CUISINE	PÂTE	1	Elle lève ou se feuillette|Terrine|... brisée
+CUISINE	TARTE	1	Pâtisserie aux pommes|Pâte garnie|... aux pommes
+CUISINE	CRÊPE	1	Elle se fait sauter|Fine galette de la Chandeleur
+CUISINE	GÂTEAU	1	Il souffle les bougies|Pâtisserie d'anniversaire
+CUISINE	FOUR	1	Il rôtit et gratine|Pour gratiner
+CUISINE	POÊLE	1	Ustensile à frire|Pour les crêpes
 CUISINE	WOK	2	Poêle asiatique
-CUISINE	RÔTI	1	Viande cuite au four
+CUISINE	RÔTI	1	Viande cuite au four|Viande au four
 CUISINE	STEAK	1	Tranche de bœuf
-CUISINE	FRITES	1	Bâtonnets de pomme de terre
-CUISINE	SAUCE	1	Elle nappe le plat
-CUISINE	AÏOLI	2	Mayonnaise à l'ail
-CUISINE	RIZ	1	Base du risotto
-CUISINE	PÂTES	1	Spaghettis ou coquillettes
+CUISINE	FRITES	1	Bâtonnets de pomme de terre|Bâtonnets dorés
+CUISINE	SAUCE	1	Elle nappe le plat|Elle accompagne
+CUISINE	AÏOLI	2	Mayonnaise à l'ail|Sauce à l'ail|Plat provençal
+CUISINE	RIZ	1	Base du risotto|Céréale asiatique|... au lait
+CUISINE	PÂTES	1	Spaghettis ou coquillettes|Spaghetti, penne...
 CUISINE	PURÉE	1	Pommes de terre écrasées
 CUISINE	SOUPE	1	Potage
-CUISINE	OMELETTE	1	Plat d'œufs battus
-CUISINE	QUICHE	1	Tarte lorraine
-CUISINE	FLAN	1	Dessert pâtissier
-CUISINE	MOUSSE	1	Dessert léger au chocolat
-CUISINE	GLACE	1	Dessert gelé
-CUISINE	SORBET	1	Glace sans lait
-CUISINE	MIEL	1	Il sucre la tisane
-CUISINE	CHEF	1	Patron des cuisines
+CUISINE	OMELETTE	1	Plat d'œufs battus|Œufs battus cuits
+CUISINE	QUICHE	1	Tarte lorraine|... lorraine
+CUISINE	FLAN	1	Dessert pâtissier|Dessert tremblotant
+CUISINE	MOUSSE	1	Dessert léger au chocolat|... au chocolat
+CUISINE	GLACE	1	Dessert gelé|Dessert glacé
+CUISINE	SORBET	1	Glace sans lait|Glace aux fruits
+CUISINE	MIEL	1	Il sucre la tisane|Produit des abeilles
+CUISINE	CHEF	1	Patron des cuisines|Patron des fourneaux
 CUISINE	MENU	1	Carte du jour
-CUISINE	PLAT	1	Il vient après l'entrée
+CUISINE	PLAT	1	Il vient après l'entrée|Il va au four|... principal
 CUISINE	ENTRÉE	1	Premier plat
-CUISINE	DESSERT	1	Fin du repas
+CUISINE	DESSERT	1	Fin du repas|Il clôt le repas
 CUISINE	RAGOÛT	2	Plat mijoté
-CUISINE	DAUBE	2	Bœuf mijoté au vin
-CUISINE	TAJINE	1	Plat marocain
+CUISINE	DAUBE	2	Bœuf mijoté au vin|Bœuf mijoté provençal
+CUISINE	TAJINE	1	Plat marocain|Plat mijoté marocain
 CUISINE	PAELLA	1	Plat espagnol au riz
-CUISINE	PIZZA	1	Spécialité de Naples
-CUISINE	RISOTTO	2	Riz crémeux italien
-CUISINE	CURRY	1	Mélange d'épices indien
-CUISINE	ÉPICE	1	Cannelle ou cumin
+CUISINE	PIZZA	1	Spécialité de Naples|Galette italienne
+CUISINE	RISOTTO	2	Riz crémeux italien|Riz crémeux
+CUISINE	CURRY	1	Mélange d'épices indien|Mélange d'épices|Plat indien épicé
+CUISINE	ÉPICE	1	Cannelle ou cumin|Relevé|Elle relève le plat
 CUISINE	THYM	1	Herbe de Provence
-CUISINE	AIL	1	Il parfume le gigot
-CUISINE	OIGNON	1	Il fait pleurer en cuisine
+CUISINE	AIL	1	Il parfume le gigot|Gousse parfumée
+CUISINE	OIGNON	1	Il fait pleurer en cuisine|Il fait pleurer
 CUISINE	ANETH	3	Herbe du saumon
-CUISINE	BASILIC	1	Herbe du pistou
-CUISINE	PERSIL	1	Herbe verte hachée
+CUISINE	BASILIC	1	Herbe du pistou|Herbe du pesto
+CUISINE	PERSIL	1	Herbe verte hachée|Herbe verte
 CUISINE	LAURIER	2	Feuille du bouquet garni
-CUISINE	ROMARIN	2	Herbe de l'agneau
-CUISINE	SAFRAN	2	Épice de la paella
+CUISINE	ROMARIN	2	Herbe de l'agneau|Herbe aromatique
+CUISINE	SAFRAN	2	Épice de la paella|Épice la plus chère
 CUISINE	CANNELLE	2	Épice en bâton
 CUISINE	VANILLE	1	Gousse parfumée
-CUISINE	CACAO	1	Base du chocolat
+CUISINE	CACAO	1	Base du chocolat|Fève du chocolat
 CUISINE	CIDRE	1	Boisson de pomme
-CUISINE	RHUM	2	Alcool du baba
+CUISINE	RHUM	2	Alcool du baba|Alcool de canne
 CUISINE	NAPPER	3	Couvrir de sauce
-CUISINE	RÂPER	2	Réduire le fromage en fils
-CUISINE	HACHER	2	Couper très fin
+CUISINE	RÂPER	2	Réduire le fromage en fils|Réduire en copeaux
+CUISINE	HACHER	2	Couper très fin|Couper finement
 CUISINE	PÉTRIR	2	Travailler la pâte
 CUISINE	MIJOTER	2	Cuire doucement
 CUISINE	FRIRE	2	Cuire dans l'huile
-CUISINE	DORER	2	Faire prendre couleur
-CUISINE	LOUCHE	1	Grande cuillère à soupe
-CUISINE	FOUET	1	Il monte les blancs
-CUISINE	TAMIS	2	Il passe la farine
-CUISINE	MOULE	1	Il donne sa forme au gâteau|Coquillage
-CUISINE	TOQUE	1	Chapeau du cuisinier
+CUISINE	DORER	2	Faire prendre couleur|Faire colorer
+CUISINE	LOUCHE	1	Grande cuillère à soupe|Pour servir la soupe
+CUISINE	FOUET	1	Il monte les blancs|Pour battre les œufs
+CUISINE	TAMIS	2	Il passe la farine|Pour la farine
+CUISINE	MOULE	1	Il donne sa forme au gâteau|Coquillage|Coquillage noir|... à gâteau
+CUISINE	TOQUE	1	Chapeau du cuisinier|Chapeau du chef
 CUISINE	TABLIER	1	Il protège la tenue
 CUISINE	BRIE	1	Fromage de Meaux
-CUISINE	FETA	2	Fromage grec
+CUISINE	FETA	2	Fromage grec|Fromage en dés
 CUISINE	COMTÉ	1	Fromage du Jura
 CUISINE	EDAM	2	Fromage hollandais
 CUISINE	GOUDA	2	Autre fromage hollandais
-CUISINE	HUILE	1	Elle assaisonne la salade
+CUISINE	HUILE	1	Elle assaisonne la salade|D'olive ou de tournesol
 CUISINE	ÉTAL	3	Table du marché
 CUISINE	ROUX	3	Base de la béchamel
-CUISINE	FOND	3	Bouillon concentré
-CUISINE	BAR	2	Poisson grillé au fenouil
-CUISINE	SOLE	1	Poisson meunière
+CUISINE	FOND	3	Bouillon concentré|... de veau
+CUISINE	BAR	2	Poisson grillé au fenouil|Loup de mer
+CUISINE	SOLE	1	Poisson meunière|Poisson plat
 CUISINE	THON	1	Poisson en boîte
-CUISINE	VEAU	1	Viande de la blanquette
-CUISINE	AGNEAU	1	Viande du gigot
-CUISINE	CANARD	1	Viande du confit
+CUISINE	VEAU	1	Viande de la blanquette|Viande du jeune bovin
+CUISINE	AGNEAU	1	Viande du gigot|Viande du mouton jeune
+CUISINE	CANARD	1	Viande du confit|Magret de ...
 CUISINE	GRATIN	1	Plat doré au four
-CUISINE	TERRINE	2	Pâté maison
-CUISINE	SALADE	1	Elle se tourne avec la vinaigrette
-CUISINE	ÉCLAIR	1	Pâtisserie au café
-CUISINE	BABA	2	Gâteau au rhum
-CUISINE	FRAISE	1	Fruit du fraisier
-CUISINE	POIRE	1	Fruit de la Belle-Hélène
+CUISINE	TERRINE	2	Pâté maison|Pâté en plat
+CUISINE	SALADE	1	Elle se tourne avec la vinaigrette|Laitue
+CUISINE	ÉCLAIR	1	Pâtisserie au café|Pâtisserie allongée
+CUISINE	BABA	2	Gâteau au rhum|... au rhum
+CUISINE	FRAISE	1	Fruit du fraisier|Fruit rouge du printemps
+CUISINE	POIRE	1	Fruit de la Belle-Hélène|Fruit à pépins
 CULTURE	ROI	1	Monarque
-CULTURE	REINE	1	Monarque au féminin
-CULTURE	CÉSAR	1	Empereur romain
-CULTURE	ROME	1	Ville aux sept collines
-CULTURE	GAULE	1	Pays d'Astérix
-CULTURE	ATOME	1	Plus petite particule d'un élément
-CULTURE	OR	1	Symbole Au
-CULTURE	FER	1	Symbole Fe
-CULTURE	PI	1	Environ 3,14
-CULTURE	ZÉRO	1	Chiffre inventé en Inde
-CULTURE	ODE	2	Poème lyrique
+CULTURE	REINE	1	Monarque au féminin|Épouse du roi
+CULTURE	CÉSAR	1	Empereur romain|Conquérant de la Gaule
+CULTURE	ROME	1	Ville aux sept collines|Ville éternelle
+CULTURE	GAULE	1	Pays d'Astérix|Ancienne France
+CULTURE	ATOME	1	Plus petite particule d'un élément|Particule de matière
+CULTURE	OR	1	Symbole Au|Métal du roi Midas|Métal précieux
+CULTURE	FER	1	Symbole Fe|Métal rouillant
+CULTURE	PI	1	Environ 3,14|3,14
+CULTURE	ZÉRO	1	Chiffre inventé en Inde|Rien
+CULTURE	ODE	2	Poème lyrique|Poème à la gloire
 CULTURE	POÈME	1	Texte en vers
 CULTURE	MUSE	2	Il y en a neuf dans la mythologie
-CULTURE	OPÉRA	1	Œuvre lyrique
-CULTURE	SONATE	2	Pièce pour piano
-CULTURE	PIANO	1	Instrument de Chopin
-CULTURE	VIOLON	1	Instrument de Paganini
+CULTURE	OPÉRA	1	Œuvre lyrique|Théâtre chanté
+CULTURE	SONATE	2	Pièce pour piano|Œuvre pour instrument
+CULTURE	PIANO	1	Instrument de Chopin|Instrument à touches
+CULTURE	VIOLON	1	Instrument de Paganini|Instrument à archet
 CULTURE	LOUVRE	1	Musée de la Joconde
 CULTURE	MONET	2	Peintre des Nymphéas
 CULTURE	MANET	2	Peintre de l'Olympia
 CULTURE	RODIN	2	Sculpteur du Penseur
-CULTURE	DALI	2	Peintre surréaliste à moustache
+CULTURE	DALI	2	Peintre surréaliste à moustache|Peintre surréaliste
 CULTURE	GOYA	3	Peintre espagnol
-CULTURE	HUGO	1	Auteur des Misérables
+CULTURE	HUGO	1	Auteur des Misérables|Victor des Misérables
 CULTURE	ZOLA	1	Auteur de Germinal
 CULTURE	SAND	2	George, romancière
 CULTURE	CAMUS	2	Auteur de L'Étranger
-CULTURE	RACINE	2	Auteur de Phèdre
-CULTURE	DANTE	2	Auteur de L'Enfer
+CULTURE	RACINE	2	Auteur de Phèdre|... carrée
+CULTURE	DANTE	2	Auteur de L'Enfer|Auteur de l'Enfer
 CULTURE	ÉDEN	2	Jardin d'Adam et Ève
 CULTURE	ARCHE	2	Bateau de Noé
 CULTURE	NOÉ	2	Il sauva les animaux du déluge
-CULTURE	ZEUS	1	Roi de l'Olympe
+CULTURE	ZEUS	1	Roi de l'Olympe|Roi des dieux grecs
 CULTURE	HÉRA	2	Épouse de Zeus
-CULTURE	MARS	1	Dieu de la guerre|Planète rouge
-CULTURE	VÉNUS	1	Déesse de l'amour
+CULTURE	MARS	1	Dieu de la guerre|Planète rouge|Dieu de la guerre romain
+CULTURE	VÉNUS	1	Déesse de l'amour|Déesse de l'amour romaine|Étoile du berger
 CULTURE	SATURNE	1	Planète aux anneaux
-CULTURE	CURIE	2	Marie, double prix Nobel
-CULTURE	VACCIN	1	Découverte de Pasteur
+CULTURE	CURIE	2	Marie, double prix Nobel|Marie, double Nobel
+CULTURE	VACCIN	1	Découverte de Pasteur|Il protège des maladies
 CULTURE	VIRUS	1	Agent infectieux
 CULTURE	CELLULE	1	Unité du vivant
 CULTURE	GÈNE	2	Unité de l'hérédité
-CULTURE	ÈRE	2	Grande période
+CULTURE	ÈRE	2	Grande période|Longue époque
 CULTURE	SIÈCLE	1	Cent ans
-CULTURE	EMPIRE	1	Règne de Napoléon
+CULTURE	EMPIRE	1	Règne de Napoléon|Règne d'un empereur
 CULTURE	PHARAON	1	Roi d'Égypte
-CULTURE	SPHINX	2	Gardien de Gizeh
-CULTURE	OLYMPE	2	Montagne des dieux grecs
+CULTURE	SPHINX	2	Gardien de Gizeh|Il pose des énigmes
+CULTURE	OLYMPE	2	Montagne des dieux grecs|Demeure des dieux
 CULTURE	ALPHA	2	Première lettre grecque
 CULTURE	OMÉGA	2	Dernière lettre grecque
-CULTURE	CHÂTEAU	1	Demeure fortifiée
-CULTURE	DONJON	1	Tour du château fort
-CULTURE	CROISADE	2	Expédition médiévale
-CULTURE	ÉPOPÉE	2	Récit héroïque
-CULTURE	MYTHE	1	Légende antique
+CULTURE	CHÂTEAU	1	Demeure fortifiée|Forteresse
+CULTURE	DONJON	1	Tour du château fort|Tour du château
+CULTURE	CROISADE	2	Expédition médiévale|Expédition en Terre sainte
+CULTURE	ÉPOPÉE	2	Récit héroïque|Long récit héroïque
+CULTURE	MYTHE	1	Légende antique|Récit légendaire
 CULTURE	ÉNIGME	1	Devinette
-CULTURE	NOBEL	1	Prix de Stockholm
-CULTURE	ARTS	1	Beaux-___
+CULTURE	NOBEL	1	Prix de Stockholm|Prix prestigieux
+CULTURE	ARTS	1	Beaux-___|Beaux-...
 CULTURE	JAZZ	1	Musique de La Nouvelle-Orléans
-CULTURE	ROCK	1	Musique d'Elvis
+CULTURE	ROCK	1	Musique d'Elvis|Musique électrique
 CULTURE	ÉLYSÉE	2	Palais présidentiel
-CULTURE	SÉNAT	2	Chambre du Luxembourg
-CULTURE	LOI	1	Elle est votée au Parlement
+CULTURE	SÉNAT	2	Chambre du Luxembourg|Assemblée romaine
+CULTURE	LOI	1	Elle est votée au Parlement|___ de la gravitation
 CULTURE	ÉTAT	2	Nation organisée
-CULTURE	ROMAN	1	Genre littéraire
-CULTURE	CONTE	1	Récit de Perrault
+CULTURE	ROMAN	1	Genre littéraire|Style d'église|Récit en prose
+CULTURE	CONTE	1	Récit de Perrault|Récit merveilleux
 CULTURE	FABLE	1	Récit de La Fontaine
-CULTURE	MORALE	2	Leçon de la fable
-CULTURE	PLATON	3	Philosophe grec
+CULTURE	MORALE	2	Leçon de la fable|Règles du bien
+CULTURE	PLATON	3	Philosophe grec|Disciple de Socrate
 CULTURE	IDÉE	1	Concept de Platon
-CULTURE	ÉTOILE	1	Le Soleil en est une
+CULTURE	ÉTOILE	1	Le Soleil en est une|Elle brille la nuit
 CULTURE	COMÈTE	2	Astre chevelu
-CULTURE	GALAXIE	2	Voie lactée
-CULTURE	ÉCLIPSE	2	Lune devant le Soleil
+CULTURE	GALAXIE	2	Voie lactée|Amas d'étoiles
+CULTURE	ÉCLIPSE	2	Lune devant le Soleil|Soleil caché
 CULTURE	OXYGÈNE	2	Gaz vital
 CULTURE	ADN	2	Molécule de l'hérédité
-CULTURE	ORGUE	2	Instrument de Bach
-CULTURE	BACH	2	Compositeur de la Toccata
+CULTURE	ORGUE	2	Instrument de Bach|Instrument d'église
+CULTURE	BACH	2	Compositeur de la Toccata|Compositeur des Brandebourgeois
 CULTURE	RAVEL	2	Compositeur du Boléro
 CULTURE	VERDI	2	Compositeur de La Traviata
 CULTURE	OPUS	3	Numéro d'œuvre musicale
-CULTURE	ATLAS	3	Titan qui porte le ciel
+CULTURE	ATLAS	3	Titan qui porte le ciel|Recueil de cartes
 CULTURE	ULYSSE	2	Héros de l'Odyssée
 CULTURE	TROIE	2	Ville du cheval de bois
-CINEMA	ÉCRAN	1	Grand ___ du cinéma
-CINEMA	RIRE	1	Effet d'une comédie
 CINEMA	BIS	3	Rappel après la projection
-CINEMA	CUT	3	Coupez !
+CINEMA	CUT	3	Coupez !|Coupe franche
 CINEMA	ACTE	2	Partie d'un scénario
-CINEMA	ART	1	Le septième ___
-CINEMA	ÉTOILE	1	Star de l'écran
-CINEMA	SALLES	2	Elles affichent complet
+CINEMA	ART	1	Le septième ___|Le cinéma est le septième
+CINEMA	ÉTOILE	1	Star de l'écran|Note d'un critique
+CINEMA	SALLES	2	Elles affichent complet|Obscures du cinéma
 CINEMA	TOURNER	1	Filmer
-CINEMA	FILMER	1	Tourner une scène
+CINEMA	FILMER	1	Tourner une scène|Tourner
 CINEMA	DOUBLER	2	Traduire les voix
-CINEMA	VOIX	2	Elle se double
+CINEMA	VOIX	2	Elle se double|Organe du doubleur
 CINEMA	OFF	3	Voix hors champ
 CINEMA	PLATEAU	1	Lieu du tournage
-CINEMA	RÉPLIQUE	2	Phrase culte
+CINEMA	RÉPLIQUE	2	Phrase culte|Phrase d'un acteur
 CINEMA	TEXTE	2	Le comédien l'apprend
 CINEMA	HÉROS	1	Personnage principal
-CINEMA	HÉROÏNE	1	Personnage principal féminin
+CINEMA	HÉROÏNE	1	Personnage principal féminin|Femme au premier rôle
 CINEMA	MÉCHANT	1	Il s'oppose au héros
 CINEMA	FIN	1	Mot du dernier plan
-CINEMA	HAPPY	3	___ end
+CINEMA	HAPPY	3	___ end|... end
 CINEMA	SCÉNARIO	1	Histoire écrite du film
 CINEMA	FICTION	2	Histoire inventée
 CINEMA	HORREUR	1	Genre qui fait peur
-CINEMA	ACTION	1	Moteur, ___ !
-CINEMA	ANIME	3	Dessin ___ japonais
-CINEMA	DESSIN	2	___ animé
+CINEMA	ACTION	1	Moteur, ___ !|Ordre du réalisateur|Genre explosif
+CINEMA	ANIME	3	Dessin ___ japonais|Dessin animé japonais
+CINEMA	DESSIN	2	___ animé|... animé
 CINEMA	PIXAR	2	Studio de Toy Story
-CINEMA	DISNEY	1	Studio du Roi lion
-CINEMA	NÉMO	2	Poisson-clown de Pixar
+CINEMA	DISNEY	1	Studio du Roi lion|Créateur de Mickey
+CINEMA	NÉMO	2	Poisson-clown de Pixar|Poisson-clown
 CINEMA	SHREK	1	Ogre vert
-CINEMA	SIMBA	1	Lionceau du Roi lion
-CINEMA	HULK	2	Géant vert de Marvel
-CINEMA	THOR	2	Dieu au marteau de Marvel
+CINEMA	SIMBA	1	Lionceau du Roi lion|Roi lion
+CINEMA	HULK	2	Géant vert de Marvel|Géant vert
+CINEMA	THOR	2	Dieu au marteau de Marvel|Dieu au marteau
 CINEMA	YODA	2	Maître Jedi
-CINEMA	JEDI	2	Chevalier de La Guerre des étoiles
+CINEMA	JEDI	2	Chevalier de La Guerre des étoiles|Chevalier au sabre laser
 CINEMA	DARK	3	___ Vador
-CINEMA	GODZILLA	3	Monstre japonais géant
-CINEMA	KONG	2	King ___
-CINEMA	AMÉLIE	2	Fabuleux destin de Jeunet
-CINEMA	BÉBEL	3	Surnom de Belmondo
-CINEMA	ADJANI	3	Isabelle, cinq fois césarisée
-CINEMA	BINOCHE	3	Juliette, oscarisée
-CINEMA	RENO	2	Jean, le Léon de Besson
-CINEMA	OMAR	2	Acteur d'Intouchables
-CINEMA	DANY	3	___ Boon, ch'ti
-CINEMA	BESSON	2	Luc, réalisateur du Grand Bleu
-CINEMA	TRUFFAUT	3	Réalisateur des 400 Coups
-CINEMA	RENOIR	3	Jean, réalisateur de La Règle du jeu
-CINEMA	LEONE	3	Sergio, roi du western spaghetti
+CINEMA	GODZILLA	3	Monstre japonais géant|Monstre japonais
+CINEMA	KONG	2	King ___|King ...
+CINEMA	AMÉLIE	2	Fabuleux destin de Jeunet|Poulain au cinéma
+CINEMA	BÉBEL	3	Surnom de Belmondo|Belmondo
+CINEMA	ADJANI	3	Isabelle, cinq fois césarisée|Isabelle aux cinq César
+CINEMA	BINOCHE	3	Juliette, oscarisée|Juliette oscarisée
+CINEMA	RENO	2	Jean, le Léon de Besson|Jean de Léon
+CINEMA	OMAR	2	Acteur d'Intouchables|Sy, d'Intouchables
+CINEMA	DANY	3	___ Boon, ch'ti|Boon, acteur
+CINEMA	BESSON	2	Luc, réalisateur du Grand Bleu|Luc, du Grand Bleu
+CINEMA	TRUFFAUT	3	Réalisateur des 400 Coups|François de la Nouvelle Vague
+CINEMA	RENOIR	3	Jean, réalisateur de La Règle du jeu|Jean, cinéaste
+CINEMA	LEONE	3	Sergio, roi du western spaghetti|Sergio du western spaghetti
 CINEMA	LYNCH	3	David, réalisateur de Mulholland Drive
 CINEMA	COEN	3	Frères de Fargo
 CINEMA	NOLAN	3	Réalisateur d'Inception
 CINEMA	PIAF	3	La Môme du biopic
 CINEMA	BIOPIC	2	Film biographique
-CINEMA	TEASER	3	Bande-annonce courte
+CINEMA	TEASER	3	Bande-annonce courte|Courte annonce avant la bande-annonce
 CINEMA	TRAILER	3	Bande-annonce en anglais
-CINEMA	SORTIE	2	Date de première projection
+CINEMA	SORTIE	2	Date de première projection|Arrivée en salle
 CINEMA	PREMIÈRE	2	Soirée de lancement
-CINEMA	TAPIS	2	Il est rouge à Cannes
-CINEMA	MARCHES	3	Les ___ de Cannes
+CINEMA	TAPIS	2	Il est rouge à Cannes|Rouge pour les stars
+CINEMA	MARCHES	3	Les ___ de Cannes|On les monte à Cannes
 CINEMA	CROISETTE	3	Promenade de Cannes
-CINEMA	JURY	2	Il décerne la Palme
-CINEMA	PRIX	1	Récompense de festival
-SPORT	SET	1	Manche de tennis
+CINEMA	JURY	2	Il décerne la Palme|Il attribue les prix
+CINEMA	PRIX	1	Récompense de festival|Récompense
 SPORT	NUL	1	Match sans vainqueur
 SPORT	GAIN	2	Victoire
 SPORT	ÉLITE	2	Plus haut niveau
-SPORT	PRO	2	Joueur payé
+SPORT	PRO	2	Joueur payé|Sportif professionnel
 SPORT	AS	2	Champion
 SPORT	OLÉ	2	Cri des tribunes
-SPORT	HOLA	2	Vague des tribunes
+SPORT	HOLA	2	Vague des tribunes|Vague du stade
 SPORT	LOGE	3	Place VIP du stade
-SPORT	BANC	2	Place des remplaçants
+SPORT	BANC	2	Place des remplaçants|... de muscu
 SPORT	MI	3	___-temps
-SPORT	TEMPS	1	Il est chronométré
-SPORT	CHRONO	1	Il mesure la course
-SPORT	PERF	3	Performance, en abrégé
+SPORT	TEMPS	1	Il est chronométré|Résultat chronométré
+SPORT	CHRONO	1	Il mesure la course|Course contre la montre|Temps mesuré
+SPORT	PERF	3	Performance, en abrégé|Performance familier
 SPORT	RIVAL	1	Adversaire
 SPORT	DUEL	1	Face-à-face
 SPORT	ROUND	2	Reprise de boxe
-SPORT	UPPERCUT	3	Coup de poing vers le haut
-SPORT	CROCHET	3	Coup de poing latéral
+SPORT	UPPERCUT	3	Coup de poing vers le haut|Coup vers le haut
+SPORT	CROCHET	3	Coup de poing latéral|Coup de poing
 SPORT	POULE	2	Groupe de qualification
-SPORT	QUART	2	___ de finale
-SPORT	DEMI	1	___-finale
+SPORT	QUART	2	___ de finale|...de finale
+SPORT	DEMI	1	___-finale|...-finale|... de mêlée
 SPORT	TITRE	1	Couronne de champion
 SPORT	CHAMPION	1	Vainqueur du titre
-SPORT	TROPHÉE	1	Coupe du vainqueur
-SPORT	PALET	2	Disque de hockey
-SPORT	HOCKEY	1	Sport de crosse et de palet
+SPORT	TROPHÉE	1	Coupe du vainqueur|Récompense du vainqueur
+SPORT	PALET	2	Disque de hockey|Disque du hockey
+SPORT	HOCKEY	1	Sport de crosse et de palet|Sport de crosse
 SPORT	CROSSE	2	Bâton de hockey
-SPORT	CURLING	3	Sport de balai sur glace
-SPORT	PATIN	1	Il glisse sur la glace
-SPORT	GLISSE	2	Ski ou surf
-SPORT	SNOW	2	Planche de neige
-SPORT	RAME	2	Elle propulse l'aviron
+SPORT	CURLING	3	Sport de balai sur glace|Balai sur la glace
+SPORT	PATIN	1	Il glisse sur la glace|Lame sous le pied
+SPORT	GLISSE	2	Ski ou surf|Sports de ...
+SPORT	SNOW	2	Planche de neige|Snowboard
+SPORT	RAME	2	Elle propulse l'aviron|Aviron
 SPORT	KAYAK	2	Canoë fermé
 SPORT	CANOË	2	Embarcation à pagaie
 SPORT	PAGAIE	2	Rame de canoë
-SPORT	ÉQUITATION	2	Sport des cavaliers
-SPORT	SELLE	2	Siège du cavalier
-SPORT	GALOP	2	Allure la plus rapide
-SPORT	POLO	2	Sport à cheval et maillet
+SPORT	ÉQUITATION	2	Sport des cavaliers|Sport à cheval
+SPORT	SELLE	2	Siège du cavalier|Siège du vélo
+SPORT	GALOP	2	Allure la plus rapide|Allure rapide
+SPORT	POLO	2	Sport à cheval et maillet|Hockey à cheval
 SPORT	TRAIL	2	Course en nature
-SPORT	FOOT	1	Ballon rond
-SPORT	FOOTING	1	Petite course d'entraînement
-SPORT	JOGGING	1	Course tranquille
-SPORT	GYM	1	Salle de sport
-SPORT	ABDOS	1	Muscles travaillés au sol
+SPORT	FOOT	1	Ballon rond|Football
+SPORT	FOOTING	1	Petite course d'entraînement|Petite course
+SPORT	JOGGING	1	Course tranquille|Survêtement|Footing
+SPORT	GYM	1	Salle de sport|Gymnastique
+SPORT	ABDOS	1	Muscles travaillés au sol|Muscles du ventre
 SPORT	MUSCLE	1	Il se gonfle à l'effort
-SPORT	SUEUR	2	Signe d'effort
-SPORT	EFFORT	1	Dépense d'énergie
-SPORT	ÉTIREMENT	2	Il assouplit le muscle
-SPORT	CRAMPE	2	Douleur musculaire
-SPORT	ARC	2	Il lance des flèches au tir
-SPORT	CIBLE	1	Objectif de l'archer
+SPORT	SUEUR	2	Signe d'effort|Elle coule à l'effort
+SPORT	EFFORT	1	Dépense d'énergie|Dépense physique
+SPORT	ÉTIREMENT	2	Il assouplit le muscle|Après l'effort
+SPORT	CRAMPE	2	Douleur musculaire|Muscle bloqué
+SPORT	ARC	2	Il lance des flèches au tir|Tir à l'...
+SPORT	CIBLE	1	Objectif de l'archer|Elle a un centre
 SPORT	MOUCHE	2	Centre de la cible
-SPORT	BILLARD	2	Jeu de queue et de billes
-SPORT	BOULE	2	Elle se pointe ou se tire
-SPORT	PÉTANQUE	1	Jeu de boules provençal
+SPORT	BILLARD	2	Jeu de queue et de billes|Jeu de queue
+SPORT	BOULE	2	Elle se pointe ou se tire|Objet de pétanque
+SPORT	PÉTANQUE	1	Jeu de boules provençal|Jeu de boules
 SPORT	COCHONNET	2	Petite boule de pétanque
 SPORT	DARD	3	Fléchette
-SPORT	ÉCHECS	2	Sport cérébral
-SPORT	MAT	2	Fin de partie d'échecs
+SPORT	ÉCHECS	2	Sport cérébral|Jeu des rois
+SPORT	MAT	2	Fin de partie d'échecs|Échec et ...
 SPORT	PION	2	Petite pièce d'échecs
-GEO	EST	1	Point cardinal du levant
-GEO	OUEST	1	Point cardinal du couchant
-GEO	NORD	1	Point cardinal du pôle
-GEO	SUD	1	Point cardinal du midi
+GEO	EST	1	Point cardinal du levant|Point cardinal
+GEO	OUEST	1	Point cardinal du couchant|Point cardinal
+GEO	NORD	1	Point cardinal du pôle|Mer ___|Point cardinal
+GEO	SUD	1	Point cardinal du midi|Point cardinal
 GEO	RIA	3	Vallée envahie par la mer
 GEO	ANSE	2	Petite baie
 GEO	RADE	3	Bassin naturel d'un port
 GEO	GUÉ	3	Passage à pied dans la rivière
 GEO	ÉTANG	1	Petit lac peu profond
-GEO	MARAIS	2	Zone humide
-GEO	LANDE	2	Terrain inculte
+GEO	MARAIS	2	Zone humide|Terre humide
+GEO	LANDE	2	Terrain inculte|Terre de bruyère
 GEO	BOIS	1	Petite forêt
 GEO	FORÊT	1	Amazonie ou Brocéliande
 GEO	ROC	2	Rocher
-GEO	CRÊTE	2	Ligne de sommets
-GEO	COL	1	Passage en montagne
+GEO	COL	1	Passage en montagne|Passage de montagne
 GEO	CIME	2	Sommet
-GEO	MASSIF	2	Ensemble montagneux
+GEO	MASSIF	2	Ensemble montagneux|Groupe de montagnes
 GEO	JURA	2	Massif de l'Est
 GEO	VOSGES	2	Massif de l'Est
 GEO	CAUSSES	3	Plateaux calcaires
@@ -594,18 +589,15 @@ GEO	EURE	2	Département d'Évreux
 GEO	VAR	2	Département de Toulon
 GEO	GARD	2	Département de Nîmes
 GEO	AUDE	2	Département de Carcassonne
-GEO	CHER	2	Département de Bourges
-GEO	INDRE	2	Département de Châteauroux
-GEO	ORNE	2	Département d'Alençon
-GEO	OISE	2	Département de Beauvais
+GEO	CHER	2	Département de Bourges|Affluent de la Loire
+GEO	INDRE	2	Département de Châteauroux|Affluent de la Loire
 GEO	SARTHE	2	Département du Mans
-GEO	SOMME	2	Département d'Amiens
+GEO	SOMME	2	Département d'Amiens|Fleuve d'Amiens
 GEO	ARIÈGE	3	Département de Foix
 GEO	DRÔME	2	Département de Valence
-GEO	ISÈRE	2	Département de Grenoble
+GEO	ISÈRE	2	Département de Grenoble|Affluent du Rhône
 GEO	NIÈVRE	3	Département de Nevers
 GEO	YONNE	2	Département d'Auxerre
-GEO	ÎLE	1	Terre entourée d'eau
 GEO	RÉ	2	Île de Saint-Martin
 GEO	YEU	3	Île vendéenne
 GEO	SEIN	3	Île bretonne
@@ -629,156 +621,150 @@ GEO	ÉGYPTE	1	Pays des pyramides
 GEO	BRÉSIL	1	Pays de Rio
 GEO	MEXIQUE	1	Pays des Mayas
 GEO	CORÉE	2	Pays de Séoul
-GEO	NIL	1	Fleuve du Caire
 GEO	GANGE	2	Fleuve sacré de l'Inde
 GEO	INDUS	3	Fleuve du Pakistan
 GEO	TAGE	3	Fleuve de Lisbonne
 GEO	ÈBRE	3	Fleuve espagnol
 GEO	ODER	3	Fleuve germano-polonais
-GEO	ELBE	3	Fleuve de Hambourg
+GEO	ELBE	3	Fleuve de Hambourg|Île de Napoléon
 GEO	VOLGA	2	Plus long fleuve d'Europe
 GEO	AMAZONE	1	Fleuve de la forêt tropicale
-CUISINE	SEL	1	Fleur de ___
-CUISINE	THÉ	1	Infusion de l'après-midi
-CUISINE	CAFÉ	1	Expresso
-CUISINE	VIN	1	Il accompagne le fromage
-CUISINE	EAU	1	Elle bout dans la casserole
-CUISINE	BOL	1	Récipient du petit déjeuner
+CUISINE	THÉ	1	Infusion de l'après-midi|Infusion de feuilles
+CUISINE	CAFÉ	1	Expresso|Boisson noire
+CUISINE	VIN	1	Il accompagne le fromage|Rouge, blanc ou rosé
+CUISINE	EAU	1	Elle bout dans la casserole|Boisson naturelle
+CUISINE	BOL	1	Récipient du petit déjeuner|Récipient rond
 CUISINE	POT	1	___-au-feu
 CUISINE	FEU	1	Cuisson à petit ___
 CUISINE	GRIL	2	Grille de cuisson
-CUISINE	NOIX	1	___ de coco
-CUISINE	NOISETTE	1	Beurre ___
-CUISINE	AMANDE	1	Base de la frangipane
-CUISINE	CITRON	1	Il relève le poisson
-CUISINE	ORANGE	1	Canard à l'___
-CUISINE	POMME	1	Base de la tarte Tatin
-CUISINE	ABRICOT	1	Fruit orangé
-CUISINE	CERISE	1	Fruit du clafoutis
-CUISINE	CLAFOUTIS	2	Dessert aux cerises
-CUISINE	KIWI	1	Fruit vert poilu
-CUISINE	FIGUE	2	Fruit séché
+CUISINE	NOIX	1	___ de coco|Fruit à coque|... de beurre
+CUISINE	NOISETTE	1	Beurre ___|Petit fruit à coque
+CUISINE	AMANDE	1	Base de la frangipane|Fruit à coque
+CUISINE	CITRON	1	Il relève le poisson|Agrume acide
+CUISINE	ORANGE	1	Canard à l'___|Agrume
+CUISINE	POMME	1	Base de la tarte Tatin|... de terre|Fruit d'Adam
+CUISINE	ABRICOT	1	Fruit orangé|Fruit orange
+CUISINE	CERISE	1	Fruit du clafoutis|Petit fruit rouge
+CUISINE	CLAFOUTIS	2	Dessert aux cerises|Gâteau aux cerises
+CUISINE	KIWI	1	Fruit vert poilu|Fruit poilu
+CUISINE	FIGUE	2	Fruit séché|Fruit du figuier
 CUISINE	DATTE	2	Fruit du palmier
-CUISINE	RAISIN	1	Il fait le vin
+CUISINE	RAISIN	1	Il fait le vin|Fruit de la vigne
 CUISINE	MELON	1	Fruit d'été
-CUISINE	POIS	1	Petits ___
-CUISINE	CHOU	1	___ à la crème
-CUISINE	POIREAU	1	Légume de la vichyssoise
-CUISINE	NAVET	2	Légume du pot-au-feu
-CUISINE	RADIS	1	Il se croque au beurre
+CUISINE	POIS	1	Petits ___|Petit ... vert
+CUISINE	CHOU	1	___ à la crème|Légume pommé|... à la crème
+CUISINE	POIREAU	1	Légume de la vichyssoise|Légume de la soupe
+CUISINE	NAVET	2	Légume du pot-au-feu|Légume blanc
+CUISINE	RADIS	1	Il se croque au beurre|Petit légume rose
 CUISINE	CAROTTE	1	Légume orange
-CUISINE	LENTILLE	1	Légumineuse du petit salé
-CUISINE	HARICOT	1	Légume vert
-CUISINE	TOMATE	1	Base de la sauce italienne
+CUISINE	LENTILLE	1	Légumineuse du petit salé|Légumineuse
+CUISINE	HARICOT	1	Légume vert|Vert ou blanc
+CUISINE	TOMATE	1	Base de la sauce italienne|Fruit rouge des salades
 CUISINE	COURGETTE	1	Légume de la ratatouille
-CUISINE	RATATOUILLE	1	Plat niçois de légumes
+CUISINE	RATATOUILLE	1	Plat niçois de légumes|Légumes provençaux
 CUISINE	POTAGE	1	Soupe
 CUISINE	ROUILLE	3	Sauce de la bouillabaisse
 CUISINE	PESTO	2	Sauce au basilic
-CUISINE	MAYO	2	Mayonnaise, en abrégé
+CUISINE	MAYO	2	Mayonnaise, en abrégé|Mayonnaise
 CUISINE	KETCHUP	1	Sauce tomate sucrée
 CUISINE	MOUTARDE	1	Condiment de Dijon
 CUISINE	CORNICHON	1	Petit concombre au vinaigre
 CUISINE	OLIVE	1	Fruit de l'huile
 CUISINE	TAPAS	2	Bouchées espagnoles
-CUISINE	SUSHI	1	Bouchée japonaise
+CUISINE	SUSHI	1	Bouchée japonaise|Riz et poisson cru
 CUISINE	NEM	2	Rouleau frit
 CUISINE	KEBAB	2	Viande à la broche
-CUISINE	BURGER	1	Sandwich au steak haché
+CUISINE	BURGER	1	Sandwich au steak haché|Hamburger
 CUISINE	HOT	3	___ dog
-CUISINE	CROQUE	2	___-monsieur
-CUISINE	PAIN	1	Baguette
+CUISINE	CROQUE	2	___-monsieur|...-monsieur
+CUISINE	PAIN	1	Baguette|Il sort du four du boulanger
 CUISINE	MIE	2	Intérieur du pain
 CUISINE	CROÛTE	2	Extérieur du pain
-CUISINE	LEVURE	2	Elle fait gonfler la pâte
-CUISINE	SABLÉ	2	Biscuit breton
+CUISINE	LEVURE	2	Elle fait gonfler la pâte|Elle fait lever
+CUISINE	SABLÉ	2	Biscuit breton|Biscuit friable
 CUISINE	MACARON	1	Petit gâteau coloré
-CUISINE	CHOUX	2	Pâte des éclairs
-CUISINE	CARAMEL	1	Sucre cuit
-CUISINE	CRÈME	1	___ brûlée
-CUISINE	CHANTILLY	1	Crème fouettée sucrée
-CUISINE	NOUGAT	2	Confiserie de Montélimar
-CUISINE	PRALINE	2	Amande caramélisée
-CUISINE	SIROP	1	Liquide sucré
-CUISINE	JUS	1	Il coule du rôti
+CUISINE	CHOUX	2	Pâte des éclairs|Bruxelles en a
+CUISINE	CARAMEL	1	Sucre cuit|Sucre fondu
+CUISINE	CRÈME	1	___ brûlée|... fraîche|... brûlée
+CUISINE	CHANTILLY	1	Crème fouettée sucrée|Crème fouettée
+CUISINE	NOUGAT	2	Confiserie de Montélimar|Spécialité de Montélimar
+CUISINE	PRALINE	2	Amande caramélisée|Bonbon rose de Lyon
+CUISINE	SIROP	1	Liquide sucré|Boisson sucrée concentrée
+CUISINE	JUS	1	Il coule du rôti|Sauce de viande|... d'orange
 CUISINE	FUMET	3	Bouillon de poisson
-CUISINE	BOUILLON	1	Liquide de cuisson
-CUISINE	ÉPICÉ	1	Relevé
-CUISINE	SALÉ	1	Pas sucré
-CUISINE	AMER	2	Goût du café noir
-CUISINE	ACIDE	2	Goût du citron
+CUISINE	BOUILLON	1	Liquide de cuisson|Eau de cuisson
+CUISINE	SALÉ	1	Pas sucré|Saveur de la mer
+CUISINE	AMER	2	Goût du café noir|Saveur du café
+CUISINE	ACIDE	2	Goût du citron|Saveur du citron
 CUISINE	FADE	2	Sans goût
-CUISINE	CRU	1	Tartare
+CUISINE	CRU	1	Tartare|Grand vin
 CUISINE	CUIT	1	À point
 CUISINE	SAIGNANT	1	Cuisson rouge
 CUISINE	GRILLÉ	2	Cuit sur la braise
-CULTURE	ART	1	Peinture ou musique
-CULTURE	ODE	2	Poème à la gloire
+CULTURE	ART	1	Peinture ou musique|Création esthétique
 CULTURE	LYRE	2	Instrument d'Orphée
-CULTURE	ORPHÉE	3	Il descendit aux Enfers
+CULTURE	ORPHÉE	3	Il descendit aux Enfers|Musicien des Enfers
 CULTURE	EROS	2	Dieu de l'amour grec
-CULTURE	ARÈS	2	Dieu grec de la guerre
+CULTURE	ARÈS	2	Dieu grec de la guerre|Dieu de la guerre grec
 CULTURE	APOLLON	2	Dieu du soleil
 CULTURE	ATHÉNA	2	Déesse de la sagesse
 CULTURE	THOR	2	Dieu nordique du tonnerre
 CULTURE	ODIN	3	Dieu suprême nordique
 CULTURE	RÂ	2	Dieu soleil égyptien
 CULTURE	ISIS	3	Déesse égyptienne
-CULTURE	MOMIE	1	Pharaon embaumé
-CULTURE	PYRAMIDE	1	Tombeau de Khéops
+CULTURE	MOMIE	1	Pharaon embaumé|Corps embaumé
+CULTURE	PYRAMIDE	1	Tombeau de Khéops|Tombeau de pharaon
 CULTURE	OBÉLISQUE	2	Monolithe de la Concorde
 CULTURE	ARÈNES	2	Amphithéâtre romain
 CULTURE	FORUM	2	Place romaine
 CULTURE	TOGE	2	Vêtement romain
 CULTURE	GLADIATEUR	2	Combattant de l'arène
 CULTURE	GAULOIS	1	Ancêtre des Français
-CULTURE	DRUIDE	2	Prêtre gaulois
+CULTURE	DRUIDE	2	Prêtre gaulois|Prêtre celte
 CULTURE	VIKING	1	Guerrier scandinave
-CULTURE	MOINE	1	Religieux du monastère
-CULTURE	MOYEN	1	___ Âge
-CULTURE	ÂGE	1	Moyen ___
+CULTURE	MOINE	1	Religieux du monastère|Religieux
+CULTURE	MOYEN	1	___ Âge|...Âge
+CULTURE	ÂGE	1	Moyen ___|Moyen ...
 CULTURE	CHEVALIER	1	Guerrier à cheval
 CULTURE	ARMURE	1	Protection du chevalier
 CULTURE	BLASON	2	Armoiries
-CULTURE	TRÔNE	1	Siège du roi
+CULTURE	TRÔNE	1	Siège du roi|Siège royal
 CULTURE	SCEPTRE	2	Bâton royal
-CULTURE	COURONNE	1	Coiffe du roi
+CULTURE	COURONNE	1	Coiffe du roi|Coiffe royale
 CULTURE	DUC	2	Noble au-dessus du comte
 CULTURE	COMTE	2	Noble
-CULTURE	SERF	3	Paysan médiéval
+CULTURE	SERF	3	Paysan médiéval|Paysan du Moyen Âge
 CULTURE	FIEF	3	Terre du vassal
-CULTURE	VASSAL	3	Homme du seigneur
-CULTURE	BASTILLE	1	Prison prise en 1789
+CULTURE	VASSAL	3	Homme du seigneur|Fidèle du seigneur
+CULTURE	BASTILLE	1	Prison prise en 1789|Prise en 1789
 CULTURE	RÉVOLUTION	1	1789
 CULTURE	CONSUL	3	Titre de Bonaparte
 CULTURE	CORSE	2	Île natale de Napoléon
 CULTURE	ELBE	3	Île d'exil de Napoléon
 CULTURE	WATERLOO	2	Morne plaine
 CULTURE	VERDUN	2	Bataille de 1916
-CULTURE	POILU	2	Soldat de 1914
+CULTURE	POILU	2	Soldat de 1914|Soldat de 14-18
 CULTURE	EURO	1	Monnaie unique
 CULTURE	ATOMES	3	Ils forment les molécules
 CULTURE	ION	3	Atome chargé
 CULTURE	ARGON	3	Gaz rare
 CULTURE	NÉON	2	Gaz des enseignes
-CULTURE	OR	1	Métal du roi Midas
 CULTURE	ÉTAIN	2	Symbole Sn
 CULTURE	ZINC	2	Métal des toits de Paris
 CULTURE	PLOMB	2	Métal lourd
-CULTURE	MERCURE	2	Planète et métal liquide
-CULTURE	JUPITER	1	Plus grosse planète
-CULTURE	URANUS	2	Planète couchée
+CULTURE	MERCURE	2	Planète et métal liquide|Messager romain|Planète la plus proche du Soleil
+CULTURE	JUPITER	1	Plus grosse planète|Roi des dieux romains
+CULTURE	URANUS	2	Planète couchée|Septième planète
 CULTURE	LUNE	1	Satellite de la Terre
-CULTURE	APOLLO	2	Programme lunaire
+CULTURE	APOLLO	2	Programme lunaire|Mission lunaire
 CULTURE	NASA	2	Agence spatiale américaine
-CULTURE	LOI	2	___ de la gravitation
-CULTURE	NEWTON	2	Savant de la pomme
+CULTURE	NEWTON	2	Savant de la pomme|Pomme et gravitation
 CULTURE	DARWIN	2	Père de l'évolution
 CULTURE	GALILÉE	2	Et pourtant elle tourne
-CULTURE	PASCAL	2	Savant du pari
+CULTURE	PASCAL	2	Savant du pari|Roseau pensant
 CULTURE	EUCLIDE	3	Père de la géométrie
-CULTURE	ANGLE	1	Il se mesure en degrés
-CULTURE	CERCLE	1	Il a un rayon
+CULTURE	ANGLE	1	Il se mesure en degrés|Coin mesuré en degrés
+CULTURE	CERCLE	1	Il a un rayon|Figure ronde
 CULTURE	CUBE	1	Il a six faces
 CULTURE	LITRE	1	Unité de volume
 CULTURE	MÈTRE	1	Unité de longueur
@@ -786,3 +772,2587 @@ CULTURE	GRAMME	1	Unité de masse
 CULTURE	WATT	3	Unité de puissance
 CULTURE	VOLT	3	Unité de tension
 CULTURE	OHM	3	Unité de résistance
+GEO	FRANCE	1	Pays de l'Hexagone
+GEO	ALLEMAGNE	1	Pays de Berlin
+GEO	PORTUGAL	1	Pays de Lisbonne
+GEO	POLOGNE	1	Pays de Varsovie
+GEO	HONGRIE	2	Pays de Budapest
+GEO	ROUMANIE	2	Pays de Bucarest
+GEO	SERBIE	2	Pays de Belgrade
+GEO	CROATIE	2	Pays de Zagreb
+GEO	BOSNIE	3	Pays de Sarajevo
+GEO	ALBANIE	2	Pays de Tirana
+GEO	BULGARIE	2	Pays de Sofia
+GEO	UKRAINE	1	Pays de Kiev
+GEO	LETTONIE	3	Pays de Riga
+GEO	ESTONIE	3	Pays de Tallinn
+GEO	LITUANIE	3	Pays de Vilnius
+GEO	NORVÈGE	1	Pays des fjords
+GEO	FINLANDE	2	Pays d'Helsinki
+GEO	DANEMARK	1	Pays de Copenhague
+GEO	ISLANDE	2	Pays de Reykjavik
+GEO	MONACO	1	Principauté de la Côte d'Azur
+GEO	ANDORRE	2	Principauté des Pyrénées
+GEO	CHYPRE	2	Île de Nicosie
+GEO	ISRAËL	2	Pays de Tel-Aviv
+GEO	LIBAN	2	Pays de Beyrouth
+GEO	SYRIE	2	Pays de Damas
+GEO	JORDANIE	2	Pays d'Amman
+GEO	YÉMEN	3	Pays de Sanaa
+GEO	QATAR	2	Émirat de Doha
+GEO	KOWEÏT	3	Émirat du Golfe
+GEO	BAHREÏN	3	Royaume insulaire du Golfe
+GEO	PAKISTAN	2	Pays d'Islamabad
+GEO	VIETNAM	1	Pays d'Hanoï
+GEO	THAÏLANDE	2	Pays de Bangkok
+GEO	BIRMANIE	3	Pays de Rangoun
+GEO	TAÏWAN	2	Île de Taipei
+GEO	MONGOLIE	2	Pays d'Oulan-Bator
+GEO	KENYA	1	Pays de Nairobi
+GEO	SOMALIE	3	Pays de Mogadiscio
+GEO	ÉTHIOPIE	2	Pays d'Addis-Abeba
+GEO	SOUDAN	2	Pays de Khartoum
+GEO	LIBYE	2	Pays de Tripoli
+GEO	TUNISIE	1	Pays de Tunis
+GEO	ALGÉRIE	1	Pays d'Alger
+GEO	SÉNÉGAL	1	Pays de Dakar|Fleuve de Saint-Louis
+GEO	GUINÉE	2	Pays de Conakry
+GEO	GHANA	2	Pays d'Accra
+GEO	NIGERIA	2	Pays d'Abuja
+GEO	BÉNIN	2	Pays de Porto-Novo
+GEO	CAMEROUN	1	Pays de Yaoundé
+GEO	ANGOLA	2	Pays de Luanda
+GEO	ZAMBIE	3	Pays de Lusaka
+GEO	NAMIBIE	3	Pays de Windhoek
+GEO	RWANDA	2	Pays de Kigali
+GEO	BURUNDI	3	Pays de Gitega
+GEO	OUGANDA	3	Pays de Kampala
+GEO	LESOTHO	4	Royaume enclavé d'Afrique australe
+GEO	MALAWI	3	Pays du lac Nyassa
+GEO	COMORES	3	Archipel de Moroni
+GEO	MAURICE	2	Île de Port-Louis
+GEO	ÉRYTHRÉE	3	Pays d'Asmara
+GEO	DJIBOUTI	2	Pays de la corne de l'Afrique
+GEO	BOLIVIE	2	Pays de La Paz
+GEO	COLOMBIE	2	Pays de Bogota
+GEO	VENEZUELA	2	Pays de Caracas
+GEO	URUGUAY	2	Pays de Montevideo
+GEO	PARAGUAY	3	Pays d'Asuncion
+GEO	GUYANE	2	Département de Cayenne
+GEO	HAÏTI	2	Pays de Port-au-Prince
+GEO	JAMAÏQUE	2	Île de Kingston
+GEO	PANAMA	2	Pays du canal
+GEO	CANAL	1	___ de Suez
+GEO	HONDURAS	3	Pays de Tegucigalpa
+GEO	NICARAGUA	3	Pays de Managua
+GEO	SALVADOR	3	Pays de San Salvador
+GEO	COSTA	2	___ Rica
+GEO	RICA	3	Costa ___
+GEO	FIDJI	3	Archipel du Pacifique
+GEO	SAMOA	3	Archipel polynésien
+GEO	TONGA	3	Royaume du Pacifique
+GEO	NAURU	4	Petite île-État du Pacifique
+GEO	TUVALU	4	Archipel menacé par la montée des eaux
+GEO	GUAM	3	Île américaine du Pacifique
+GEO	TAHITI	1	Île de Papeete
+GEO	BORA	3	___-Bora
+GEO	JAVA	2	Île de Jakarta
+GEO	BALI	1	Île des dieux indonésienne
+GEO	SUMATRA	3	Grande île indonésienne
+GEO	BORNÉO	3	Île partagée entre trois pays
+GEO	LUÇON	4	Île de Manille
+GEO	CEYLAN	3	Ancien nom du Sri Lanka
+GEO	SRI	3	___ Lanka
+GEO	LANKA	3	Sri ___
+GEO	BIRMAN	3	Habitant de Birmanie
+GEO	RIGA	3	Capitale de la Lettonie
+GEO	SOFIA	3	Capitale de la Bulgarie
+GEO	VIENNE	1	Capitale de l'Autriche|Affluent de la Loire
+GEO	PRAGUE	1	Capitale tchèque
+GEO	BERNE	2	Capitale de la Suisse
+GEO	LISBONNE	1	Capitale du Portugal
+GEO	DUBLIN	1	Capitale de l'Irlande
+GEO	VARSOVIE	2	Capitale de la Pologne
+GEO	MOSCOU	1	Capitale de la Russie
+GEO	KIEV	2	Capitale de l'Ukraine
+GEO	MINSK	3	Capitale de la Biélorussie
+GEO	ANKARA	2	Capitale de la Turquie
+GEO	TÉHÉRAN	2	Capitale de l'Iran
+GEO	BAGDAD	2	Capitale de l'Irak
+GEO	DAMAS	2	Capitale de la Syrie
+GEO	AMMAN	3	Capitale de la Jordanie
+GEO	DOHA	3	Capitale du Qatar
+GEO	KABOUL	3	Capitale de l'Afghanistan
+GEO	DELHI	2	New ___
+GEO	PÉKIN	1	Capitale de la Chine
+GEO	SÉOUL	2	Capitale de la Corée du Sud
+GEO	HANOÏ	2	Capitale du Vietnam
+GEO	MANILLE	3	Capitale des Philippines
+GEO	JAKARTA	3	Capitale indonésienne
+GEO	CANBERRA	3	Capitale de l'Australie
+GEO	OTTAWA	2	Capitale du Canada
+GEO	MEXICO	2	Capitale du Mexique
+GEO	HAVANE	2	La ___, capitale cubaine
+GEO	BOGOTA	3	Capitale de la Colombie
+GEO	QUITO	3	Capitale de l'Équateur
+GEO	CARACAS	3	Capitale du Venezuela
+GEO	SANTIAGO	2	Capitale du Chili
+GEO	BRASILIA	3	Capitale du Brésil
+GEO	NAIROBI	3	Capitale du Kenya
+GEO	ACCRA	3	Capitale du Ghana
+GEO	LOMÉ	3	Capitale du Togo
+GEO	BAMAKO	3	Capitale du Mali
+GEO	NIAMEY	3	Capitale du Niger
+GEO	ABIDJAN	2	Grande ville de Côte d'Ivoire
+GEO	YAOUNDÉ	3	Capitale du Cameroun
+GEO	KIGALI	3	Capitale du Rwanda
+GEO	TRIPOLI	3	Capitale de la Libye
+GEO	KHARTOUM	4	Capitale du Soudan
+GEO	LUANDA	4	Capitale de l'Angola
+GEO	MADAGASCAR	2	Grande île de l'océan Indien
+GEO	ROUEN	1	Capitale de la Normandie
+GEO	CAEN	1	Ville du Calvados
+GEO	TOURS	1	Ville de la Loire
+GEO	ANGERS	1	Ville du Maine-et-Loire
+GEO	DIJON	1	Ville de la moutarde
+GEO	REIMS	1	Ville des sacres
+GEO	AMIENS	1	Ville de la Somme
+GEO	NANCY	1	Ville de la place Stanislas
+GEO	TOULON	1	Port militaire du Var
+GEO	NÎMES	2	Ville des arènes du Gard
+GEO	MONTPELLIER	2	Ville de l'Hérault
+GEO	PERPIGNAN	2	Ville catalane française
+GEO	TOULOUSE	1	Ville rose
+GEO	BORDEAUX	1	Ville du vin
+GEO	LIMOGES	2	Ville de la porcelaine
+GEO	ORLÉANS	1	Ville de Jeanne d'Arc
+GEO	CHARTRES	2	Ville de la cathédrale
+GEO	BOURGES	2	Ville du Cher
+GEO	ANNECY	1	Ville au lac savoyard|Lac savoyard
+GEO	GRENOBLE	1	Ville de l'Isère
+GEO	VALENCE	2	Ville de la Drôme|Ville d'Espagne
+GEO	AVIGNON	1	Ville des papes
+GEO	CANNES	1	Ville du festival
+GEO	ANTIBES	2	Ville de la Côte d'Azur
+GEO	MENTON	2	Ville du citron
+GEO	BASTIA	2	Ville de Haute-Corse
+GEO	AJACCIO	2	Ville natale de Napoléon
+GEO	CALVI	3	Citadelle corse
+GEO	CORTE	3	Ville de Corse
+GEO	BIARRITZ	2	Station basque
+GEO	BAYONNE	2	Ville du jambon
+GEO	LOURDES	2	Ville de pèlerinage
+GEO	TARBES	3	Ville des Hautes-Pyrénées
+GEO	ALBI	2	Ville du Tarn
+GEO	CAHORS	3	Ville du Lot
+GEO	RODEZ	3	Ville de l'Aveyron
+GEO	VICHY	2	Ville d'eaux de l'Allier
+GEO	MOULINS	3	Ville de l'Allier
+GEO	NEVERS	3	Ville de la Nièvre
+GEO	AUXERRE	3	Ville de l'Yonne
+GEO	TROYES	2	Ville de l'Aube
+GEO	COLMAR	2	Ville alsacienne
+GEO	MULHOUSE	2	Ville du Haut-Rhin
+GEO	BELFORT	2	Ville au lion
+GEO	BESANÇON	2	Ville du Doubs
+GEO	DOLE	3	Ville natale de Pasteur
+GEO	MÂCON	3	Ville de Saône-et-Loire
+GEO	VANNES	2	Ville du Morbihan
+GEO	LORIENT	2	Port du Morbihan
+GEO	QUIMPER	2	Ville du Finistère
+GEO	MORLAIX	3	Ville du Finistère
+GEO	DINAN	3	Ville des Côtes-d'Armor
+GEO	LAVAL	2	Ville de la Mayenne
+GEO	CHOLET	3	Ville du Maine-et-Loire
+GEO	NIORT	3	Ville des Deux-Sèvres
+GEO	ROYAN	3	Station de Charente-Maritime
+GEO	COGNAC	2	Ville de l'eau-de-vie
+GEO	MONTAUBAN	3	Ville du Tarn-et-Garonne
+GEO	FOIX	3	Ville de l'Ariège
+GEO	MENDE	3	Ville de la Lozère
+GEO	PRIVAS	4	Ville de l'Ardèche
+GEO	DIGNE	3	Ville des Alpes-de-Haute-Provence
+GEO	GAP	3	Ville des Hautes-Alpes
+GEO	CHAMBÉRY	3	Ville de Savoie
+GEO	ÉVIAN	2	Ville d'eau minérale
+GEO	THONON	3	Ville du Léman
+GEO	SEDAN	3	Ville des Ardennes
+GEO	VERDUN	2	Ville de la Meuse
+GEO	ÉPINAL	3	Ville des images
+GEO	ARRAS	2	Ville du Pas-de-Calais
+GEO	LENS	2	Ville du bassin minier
+GEO	CALAIS	1	Port du Pas-de-Calais
+GEO	DUNKERQUE	2	Port du Nord
+GEO	CHERBOURG	2	Port de la Manche
+GEO	DIEPPE	3	Port normand
+GEO	DEAUVILLE	2	Station normande
+GEO	ÉTRETAT	2	Ville des falaises
+GEO	GIVERNY	3	Village de Monet
+GEO	MEAUX	3	Ville du brie
+GEO	SENLIS	3	Ville de l'Oise
+GEO	PROVINS	3	Cité médiévale
+GEO	MILAN	1	Ville de la mode italienne
+GEO	TURIN	2	Ville du Piémont
+GEO	GÊNES	2	Port italien
+GEO	VENISE	1	Ville des gondoles
+GEO	VÉRONE	2	Ville de Roméo et Juliette
+GEO	FLORENCE	1	Ville des Médicis
+GEO	PISE	1	Ville de la tour penchée
+GEO	SIENNE	2	Ville du Palio
+GEO	NAPLES	1	Ville du Vésuve
+GEO	PALERME	2	Ville de Sicile
+GEO	BARI	3	Port des Pouilles
+GEO	BOLOGNE	2	Ville de la mortadelle
+GEO	SÉVILLE	2	Ville andalouse
+GEO	GRENADE	2	Ville de l'Alhambra
+GEO	CORDOUE	2	Ville de la Mezquita
+GEO	TOLÈDE	2	Ville du Greco
+GEO	BILBAO	2	Ville du Guggenheim
+GEO	MALAGA	2	Port andalou
+GEO	MURCIE	3	Ville d'Espagne
+GEO	PORTO	1	Ville du vin portugais
+GEO	FARO	3	Ville de l'Algarve
+GEO	MUNICH	1	Ville de la fête de la bière
+GEO	COLOGNE	2	Ville de la cathédrale allemande
+GEO	HAMBOURG	2	Port allemand
+GEO	BRÊME	3	Ville des musiciens
+GEO	DRESDE	3	Ville de Saxe
+GEO	LEIPZIG	3	Ville de Bach
+GEO	BONN	3	Ancienne capitale allemande
+GEO	ZURICH	2	Ville suisse alémanique
+GEO	GENÈVE	1	Ville du jet d'eau
+GEO	BÂLE	2	Ville du Rhin suisse
+GEO	LUCERNE	3	Ville suisse au pont couvert
+GEO	ANVERS	2	Port belge
+GEO	GAND	3	Ville flamande
+GEO	BRUGES	2	Venise du Nord
+GEO	LIÈGE	2	Ville wallonne
+GEO	NAMUR	3	Capitale de la Wallonie
+GEO	AMSTERDAM	1	Ville des canaux
+GEO	ROTTERDAM	2	Grand port néerlandais
+GEO	UTRECHT	3	Ville néerlandaise
+GEO	EDIMBOURG	2	Capitale de l'Écosse
+GEO	GLASGOW	3	Ville écossaise
+GEO	CARDIFF	3	Capitale du pays de Galles
+GEO	YORK	2	New ___
+GEO	OXFORD	2	Ville universitaire anglaise
+GEO	DOUVRES	2	Port anglais
+GEO	BELFAST	3	Capitale de l'Irlande du Nord
+GEO	CORK	3	Ville irlandaise
+GEO	NEW	2	___ York
+GEO	BOSTON	2	Ville du Massachusetts
+GEO	CHICAGO	1	Ville des vents
+GEO	MIAMI	1	Ville de Floride
+GEO	DALLAS	2	Ville du Texas
+GEO	HOUSTON	2	Ville de la NASA
+GEO	DENVER	3	Ville du Colorado
+GEO	SEATTLE	3	Ville de Boeing
+GEO	DÉTROIT	2	Ville de l'automobile|Passage entre deux mers
+GEO	ORLANDO	3	Ville de Disney World
+GEO	LAS	2	___ Vegas
+GEO	VEGAS	2	Las ___
+GEO	QUÉBEC	1	Province francophone du Canada
+GEO	MONTRÉAL	1	Grande ville du Québec
+GEO	TORONTO	2	Ville de l'Ontario
+GEO	SYDNEY	1	Ville de l'Opéra australien
+GEO	PERTH	3	Ville d'Australie-Occidentale
+GEO	DARWIN	3	Ville du nord australien
+GEO	RIO	1	Ville du Corcovado
+GEO	CUSCO	3	Ancienne capitale inca
+GEO	DUBAÏ	1	Ville de la tour la plus haute
+GEO	MOMBASA	4	Port kényan
+GEO	SOWETO	3	Township de Johannesburg
+GEO	SAÏGON	2	Ancien nom d'Hô Chi Minh-Ville
+GEO	KYOTO	2	Ancienne capitale japonaise
+GEO	NARA	3	Ville des daims au Japon
+GEO	SHANGHAI	2	Port chinois
+GEO	CANTON	3	Ville du sud de la Chine|Division administrative
+GEO	MACAO	3	Ville aux casinos chinoise
+GEO	GOA	3	Ancien comptoir portugais en Inde
+GEO	BOMBAY	2	Ancien nom de Mumbai
+GEO	AGRA	3	Ville du Taj Mahal
+GEO	CALCUTTA	3	Ville du Bengale
+GEO	KATMANDOU	3	Capitale du Népal
+GEO	LHASSA	3	Capitale du Tibet
+GEO	TIBET	2	Toit du monde
+GEO	SIBÉRIE	1	Région froide de Russie
+GEO	OB	4	Fleuve de Sibérie
+GEO	LENA	3	Fleuve de Sibérie
+GEO	AMOUR	3	Fleuve entre Russie et Chine
+GEO	YANG	3	___-Tsé-Kiang
+GEO	MÉKONG	2	Fleuve d'Indochine
+GEO	EUPHRATE	3	Fleuve de Mésopotamie
+GEO	TIGRE	3	Fleuve de Bagdad
+GEO	JOURDAIN	3	Fleuve de la mer Morte
+GEO	ZAMBÈZE	3	Fleuve des chutes Victoria
+GEO	ORANGE	3	Fleuve d'Afrique du Sud
+GEO	GAMBIE	3	Fleuve et pays d'Afrique de l'Ouest
+GEO	MISSOURI	3	Affluent du Mississippi
+GEO	OHIO	3	Affluent du Mississippi
+GEO	YUKON	3	Fleuve d'Alaska
+GEO	PARANA	3	Fleuve d'Amérique du Sud
+GEO	ORÉNOQUE	3	Fleuve du Venezuela
+GEO	DANUBE	1	Fleuve bleu de Vienne
+GEO	TAMISE	1	Fleuve de Londres
+GEO	TIBRE	2	Fleuve de Rome
+GEO	ARNO	3	Fleuve de Florence
+GEO	MEUSE	2	Fleuve de Verdun
+GEO	MOSELLE	2	Rivière de Metz
+GEO	ESCAUT	3	Fleuve d'Anvers
+GEO	SAÔNE	2	Rivière de Lyon
+GEO	DORDOGNE	2	Rivière du Périgord
+GEO	CHARENTE	2	Fleuve d'Angoulême
+GEO	ADOUR	3	Fleuve de Bayonne
+GEO	VILAINE	3	Fleuve de Rennes
+GEO	MARNE	2	Affluent de la Seine
+GEO	AISNE	3	Affluent de l'Oise
+GEO	ALLIER	2	Affluent de la Loire
+GEO	DURANCE	3	Affluent du Rhône
+GEO	ARDÈCHE	2	Rivière des gorges
+GEO	VERDON	2	Gorges de Provence
+GEO	AVEYRON	3	Rivière de Rodez
+GEO	GARONNE	1	Fleuve de Bordeaux
+GEO	GIRONDE	2	Estuaire de Bordeaux
+GEO	LÉMAN	1	Lac de Genève
+GEO	BOURGET	3	Lac de Savoie
+GEO	CÔME	2	Lac italien
+GEO	GARDE	2	Lac italien
+GEO	MAJEUR	3	Lac italo-suisse
+GEO	LADOGA	4	Lac de Russie
+GEO	BAÏKAL	2	Lac le plus profond
+GEO	TITICACA	2	Lac des Andes
+GEO	VICTORIA	2	Lac africain
+GEO	ÉRIÉ	3	Grand lac américain
+GEO	HURON	3	Grand lac américain
+GEO	ONTARIO	2	Grand lac et province
+GEO	MICHIGAN	3	Grand lac et État
+GEO	CASPIENNE	2	Mer fermée d'Asie
+GEO	ADRIATIQUE	2	Mer de Venise
+GEO	IONIENNE	3	Mer grecque
+GEO	TYRRHÉNIENNE	3	Mer de Naples
+GEO	LIGURE	3	Mer de Gênes
+GEO	CORAIL	2	Mer de ___
+GEO	SARGASSES	3	Mer des algues
+GEO	CARAÏBES	1	Mer des Antilles
+GEO	ARCTIQUE	1	Océan du pôle Nord
+GEO	INDIEN	1	Océan de l'Inde
+GEO	PACIFIQUE	1	Plus grand océan
+GEO	ATLANTIQUE	1	Océan entre Europe et Amérique
+GEO	ANTARCTIQUE	2	Continent glacé
+GEO	GROENLAND	2	Grande île glacée
+GEO	ALASKA	1	État glacé américain
+GEO	HAWAÏ	1	Archipel américain du Pacifique
+GEO	CANARIES	2	Archipel espagnol
+GEO	AÇORES	2	Archipel portugais
+GEO	MADÈRE	2	Île portugaise
+GEO	BALÉARES	2	Archipel de Majorque
+GEO	MAJORQUE	2	Île de Palma
+GEO	IBIZA	1	Île festive des Baléares
+GEO	SICILE	1	Grande île italienne
+GEO	SARDAIGNE	2	Île italienne
+GEO	CAPRI	2	Île de Naples
+GEO	RHODES	3	Île du colosse
+GEO	CORFOU	3	Île grecque
+GEO	LESBOS	3	Île grecque
+GEO	SANTORIN	2	Île grecque volcanique
+GEO	JERSEY	2	Île anglo-normande
+GEO	GUERNESEY	3	Île de Victor Hugo
+GEO	SERCQ	4	Petite île anglo-normande
+GEO	MAN	3	Île de ___
+GEO	WIGHT	3	Île anglaise
+GEO	OLÉRON	2	Île de Charente-Maritime
+GEO	NOIRMOUTIER	3	Île vendéenne
+GEO	GROIX	3	Île du Morbihan
+GEO	BRÉHAT	3	Île bretonne fleurie
+GEO	PORQUEROLLES	3	Île d'Hyères
+GEO	LÉRINS	4	Îles de Cannes
+GEO	RÉUNION	1	Île de Saint-Denis
+GEO	MAYOTTE	2	Île de l'océan Indien
+GEO	MARTINIQUE	1	Île de Fort-de-France
+GEO	GUADELOUPE	1	Île de Pointe-à-Pitre
+GEO	CAYENNE	2	Ville de Guyane
+GEO	NOUMÉA	2	Ville de Nouvelle-Calédonie
+GEO	PAPEETE	2	Ville de Tahiti
+GEO	MIQUELON	3	Saint-Pierre-et-___
+GEO	EVEREST	1	Plus haut sommet
+GEO	CERVIN	2	Sommet suisse pyramidal
+GEO	BLANC	1	Mont ___
+GEO	AIGOUAL	4	Mont des Cévennes
+GEO	VENTOUX	2	Géant de Provence
+GEO	CANIGOU	3	Montagne catalane
+GEO	VIGNEMALE	4	Sommet pyrénéen
+GEO	PUY	2	Volcan d'Auvergne
+GEO	DÔME	2	Puy de ___
+GEO	SANCY	3	Puy de ___
+GEO	CANTAL	2	Volcan et fromage
+GEO	VÉSUVE	1	Volcan de Naples
+GEO	FUJI	2	Volcan japonais
+GEO	HÉKLA	4	Volcan islandais
+GEO	KILIMANDJARO	2	Plus haut sommet d'Afrique
+GEO	ACONCAGUA	3	Plus haut sommet des Andes
+GEO	HIMALAYA	1	Chaîne de l'Everest
+GEO	CARPATES	3	Montagnes de Roumanie
+GEO	BALKANS	2	Péninsule du Sud-Est européen
+GEO	CAUCASE	2	Montagnes entre deux mers
+GEO	APENNINS	3	Montagnes italiennes
+GEO	PYRÉNÉES	1	Montagnes franco-espagnoles
+GEO	CÉVENNES	2	Montagnes du Gard
+GEO	MORVAN	3	Massif bourguignon
+GEO	VERCORS	3	Massif des Alpes
+GEO	ARDENNES	2	Massif forestier
+GEO	ROCHEUSES	2	Montagnes américaines
+GEO	SIERRA	2	Chaîne de montagnes espagnole
+GEO	MESA	3	Plateau américain
+GEO	CANYON	1	Gorge profonde
+GEO	CAÑON	4	Canyon à l'espagnole
+GEO	GORGE	2	Vallée étroite
+GEO	FALAISE	1	Côte abrupte
+GEO	GROTTE	1	Cavité naturelle
+GEO	GOUFFRE	2	Trou profond
+GEO	CAVERNE	1	Grande grotte
+GEO	GLACIER	1	Fleuve de glace
+GEO	MORAINE	3	Débris de glacier
+GEO	CIRQUE	2	Vallée en amphithéâtre
+GEO	PLATEAU	1	Étendue plane élevée|Plaine en hauteur
+GEO	COLLINE	1	Petite hauteur
+GEO	VALLON	2	Petite vallée
+GEO	BOCAGE	2	Paysage de haies
+GEO	GARRIGUE	2	Lande provençale
+GEO	MAQUIS	2	Végétation corse
+GEO	TAÏGA	2	Forêt boréale
+GEO	TOUNDRA	2	Plaine arctique|Steppe arctique
+GEO	SAVANE	2	Plaine herbeuse d'Afrique|Prairie africaine
+GEO	JUNGLE	1	Forêt tropicale
+GEO	MANGROVE	3	Forêt des littoraux tropicaux|Forêt des marais côtiers
+GEO	PAMPA	2	Plaine d'Argentine
+GEO	PRAIRIE	1	Grande plaine herbeuse
+GEO	MOUSSON	2	Saison des pluies en Asie
+GEO	CYCLONE	1	Tempête tropicale
+GEO	TYPHON	2	Cyclone d'Asie
+GEO	SÉISME	1	Tremblement de terre
+GEO	TSUNAMI	1	Vague géante
+GEO	MARÉE	1	Mouvement de la mer
+GEO	GEYSER	2	Jet d'eau chaude naturel
+GEO	LAGUNE	2	Étendue d'eau côtière
+GEO	LAGON	1	Eau calme d'un atoll|Lac d'atoll
+GEO	RÉCIF	2	Rocher sous la mer|Rocher à fleur d'eau
+GEO	PÉNINSULE	2	Presqu'île
+GEO	ARCHIPEL	1	Groupe d'îles
+GEO	LITTORAL	2	Bord de mer
+GEO	CONTINENT	1	Grande masse de terre
+GEO	HÉMISPHÈRE	2	Moitié du globe
+GEO	LATITUDE	2	Distance à l'équateur|Coordonnée nord-sud
+GEO	LONGITUDE	2	Distance au méridien
+GEO	MÉRIDIEN	2	Ligne de Greenwich
+GEO	ALTITUDE	1	Hauteur|Hauteur au-dessus de la mer
+GEO	RELIEF	1	Forme du terrain
+GEO	CLIMAT	1	Temps moyen d'une région
+GEO	FRONTIÈRE	1	Limite entre pays
+GEO	RÉGION	1	Partie d'un pays
+GEO	COMMUNE	1	Division de base
+GEO	VILLE	1	Agglomération
+GEO	CAPITALE	1	Ville du gouvernement
+GEO	PORT	1	Ville au bord de l'eau
+GEO	BOUSSOLE	1	Elle indique le nord
+GEO	GLOBE	1	Sphère terrestre
+GEO	ÉCHELLE	2	Rapport de la carte
+GEO	LÉGENDE	2	Explication de la carte
+GEO	BREDA	3	Ville néerlandaise
+GEO	OSTENDE	3	Port belge
+GEO	SPA	2	Ville d'eau belge
+GEO	OURSE	2	Grande ... (constellation)
+GEO	ERG	2	Désert de dunes
+GEO	REG	3	Désert de pierres
+GEO	OUED	2	Rivière du Sahara
+GEO	CRIQUE	2	Petite baie
+GEO	ILOT	1	Petite île
+GEO	PLAINE	1	Terre plate
+GEO	CRATERE	2	Bouche de volcan
+GEO	LAVE	1	Roche en fusion
+GEO	BANQUISE	2	Mer gelée
+GEO	ICEBERG	2	Bloc de glace flottant
+GEO	CAUSSE	3	Plateau calcaire
+GEO	GORGES	2	Vallée encaissée
+GEO	TORRENT	2	Cours d'eau rapide
+GEO	RIVIERE	1	Elle se jette dans un fleuve
+GEO	AFFLUENT	2	Rivière qui en rejoint une autre
+GEO	RIVE	1	Bord de fleuve
+GEO	BERGE	2	Rive
+GEO	MEANDRE	2	Courbe de rivière
+GEO	CASCADE	1	Chute d'eau
+CINEMA	SEANCE	1	Projection à heure fixe
+CINEMA	TICKET	1	Billet d'entrée
+CINEMA	BILLET	1	Il donne accès à la salle
+CINEMA	FAUTEUIL	2	Siège de spectateur
+CINEMA	RANG	1	Rangée de fauteuils
+CINEMA	PLACE	1	Siège réservé
+CINEMA	ENTRACTE	2	Pause pendant la séance
+CINEMA	POPCORN	1	Maïs éclaté des salles
+CINEMA	GLACE	1	Vendue à l'entracte
+CINEMA	OUVREUSE	3	Elle plaçait les spectateurs
+CINEMA	CAISSE	1	On y achète son billet
+CINEMA	BANDE	2	Annonce d'un film (... annonce)|Groupe d'amis à l'écran
+CINEMA	GENRE	1	Catégorie de film
+CINEMA	THRILLER	2	Film à suspense
+CINEMA	PEPLUM	2	Film à l'antique
+CINEMA	CHEF	1	Grande œuvre (...-d'œuvre)
+CINEMA	SUCCES	1	Film qui marche
+CINEMA	FLOP	2	Échec au box-office
+CINEMA	BIDE	2	Échec cuisant
+CINEMA	CULTE	1	Film adoré des fans|Film vénéré
+CINEMA	CLASSIQUE	2	Film de référence
+CINEMA	REMAKE	2	Nouvelle version d'un film
+CINEMA	PREQUEL	3	Histoire d'avant
+CINEMA	TRILOGIE	2	Trois films liés
+CINEMA	EPISODE	1	Volet d'une saga
+CINEMA	VOLET	2	Partie d'une saga
+CINEMA	SAISON	1	Ensemble d'épisodes
+CINEMA	PILOTE	2	Premier épisode test
+CINEMA	FINALE	2	Dernier épisode
+CINEMA	SPINOFF	3	Série dérivée
+CINEMA	CAMEO	3	Brève apparition d'une star
+CINEMA	PUBLIC	1	Ensemble des spectateurs
+CINEMA	CRITIQUE	1	Avis sur un film
+CINEMA	CRITIQUES	2	Ils notent les films
+CINEMA	NOTE	1	Étoiles d'un film
+CINEMA	FESTIVAL	1	Rendez-vous de films
+CINEMA	VENISE	2	Festival de la Mostra
+CINEMA	BERLIN	2	Festival de la Berlinale
+CINEMA	DEAUVILLE	3	Festival du film américain
+CINEMA	GALA	2	Soirée de prestige
+CINEMA	SMOKING	2	Tenue de soirée
+CINEMA	ROBE	1	Tenue de star
+CINEMA	STRASS	2	Paillettes du showbiz
+CINEMA	GLAMOUR	2	Charme hollywoodien
+CINEMA	PAPARAZZI	3	Photographes de stars
+CINEMA	FLASH	1	Éclair de photographe
+CINEMA	AUTOGRAPHE	2	Signature de star
+CINEMA	SELFIE	1	Photo avec la star
+CINEMA	INTERVIEW	2	Entretien de promo
+CINEMA	PROMO	1	Tournée de lancement
+CINEMA	AVANT	2	Première projection (...-première)
+CINEMA	DECORS	2	Ensemble des lieux
+CINEMA	CARTON	2	Texte du muet|Gros succès
+CINEMA	PARLANT	2	Cinéma avec dialogues
+CINEMA	SONORE	2	Relatif au son
+CINEMA	MICRO	1	Il capte le son
+CINEMA	PERCHE	2	Elle tient le micro
+CINEMA	BRUITAGE	3	Effets sonores
+CINEMA	DOUBLAGE	2	Voix en français
+CINEMA	VO	1	Version originale (abr.)
+CINEMA	VF	1	Version française (abr.)
+CINEMA	VOST	2	Version sous-titrée (abr.)
+CINEMA	SOUS	2	...-titres
+CINEMA	TITRES	2	Sous-... en bas de l'écran
+CINEMA	MUSIQUE	1	Bande originale
+CINEMA	BO	1	Bande originale (abr.)
+CINEMA	THEME	1	Air principal d'un film
+CINEMA	SCORE	3	Musique de film (anglic.)
+CINEMA	OBJECTIF	2	Lentille de caméra
+CINEMA	FOCUS	2	Mise au point
+CINEMA	FLOU	1	Image pas nette
+CINEMA	NET	1	Image bien au point
+CINEMA	CADREUR	2	Il tient la caméra
+CINEMA	GROS	2	... plan
+CINEMA	LARGE	2	Plan d'ensemble
+CINEMA	SERRE	2	Plan rapproché
+CINEMA	SEQUENCE	2	Suite de plans
+CINEMA	COUPEZ	1	Fin de prise !
+CINEMA	SILENCE	1	On tourne !
+CINEMA	RUSHES	3	Images brutes du jour
+CINEMA	MONTEUR	2	Il assemble les plans
+CINEMA	RACCORD	3	Continuité entre plans
+CINEMA	FONDU	2	Transition douce
+CINEMA	FLASHBACK	2	Retour en arrière
+CINEMA	RALENTI	1	Image au ralenti
+CINEMA	ACCELERE	2	Image rapide
+CINEMA	ARRET	1	... sur image
+CINEMA	TRAVELLING	3	Mouvement de caméra sur rail
+CINEMA	RAIL	1	Pour le travelling
+CINEMA	GRUE	1	Pour les plans en hauteur
+CINEMA	DRONE	1	Caméra volante
+CINEMA	STEADICAM	3	Caméra stabilisée
+CINEMA	TRUCAGE	2	Effet spécial
+CINEMA	EFFETS	1	Spéciaux au cinéma
+CINEMA	FX	2	Effets spéciaux (abr.)
+CINEMA	SFX	3	Effets spéciaux (sigle)
+CINEMA	IMAGES	1	Il y en a 24 par seconde
+CINEMA	PIXEL	1	Point d'image numérique
+CINEMA	NUMERIQUE	2	Fin de la pellicule
+CINEMA	PELLICULE	2	Support argentique
+CINEMA	CINOCHE	2	Cinéma, en argot
+CINEMA	SEPTIEME	2	Art du cinéma
+CINEMA	OEUVRE	1	Création d'artiste
+CINEMA	AUTEUR	1	Cinéma d'...
+CINEMA	REAL	2	Réalisateur, familier
+CINEMA	CINEASTE	2	Réalisateur
+CINEMA	METTEUR	2	... en scène
+CINEMA	SCRIPT	2	Scénario
+CINEMA	SCRIPTE	3	Elle note les raccords
+CINEMA	DIALOGUE	1	Paroles des acteurs
+CINEMA	TIRADE	2	Longue réplique
+CINEMA	PERSO	2	Personnage, familier
+CINEMA	VILAIN	2	Méchant de film
+CINEMA	ESPION	1	Agent secret
+CINEMA	AGENT	1	... secret|Il gère la carrière
+CINEMA	DETECTIVE	2	Enquêteur
+CINEMA	FLIC	1	Policier de film
+CINEMA	GANGSTER	2	Bandit de film
+CINEMA	MAFIA	2	Pègre de film
+CINEMA	PARRAIN	2	Chef de la mafia
+CINEMA	COWBOY	1	Héros de western
+CINEMA	SHERIF	1	Il a une étoile
+CINEMA	INDIEN	2	Personnage de western
+CINEMA	PIRATE	1	Héros des mers
+CINEMA	ZOMBIE	1	Mort-vivant
+CINEMA	VAMPIRE	1	Il boit du sang
+CINEMA	MONSTRE	1	Créature terrifiante
+CINEMA	ROBOT	1	Androïde
+CINEMA	CYBORG	2	Homme-machine
+CINEMA	ANDROIDE	3	Robot humanoïde
+CINEMA	MUTANT	2	Être modifié
+CINEMA	SORCIER	1	Magicien
+CINEMA	MAGE	1	Magicien
+CINEMA	FEE	1	Être magique
+CINEMA	DRAGON	1	Il crache du feu
+CINEMA	ELFE	1	Être des forêts
+CINEMA	NAIN	1	Petit personnage
+CINEMA	OGRE	1	Géant mangeur
+CINEMA	GEANT	1	Personnage immense
+CINEMA	HOBBIT	2	Petit héros de la Terre du Milieu
+CINEMA	SABRE	1	... laser
+CINEMA	LASER	1	Rayon lumineux
+CINEMA	FUSEE	1	Engin spatial
+CINEMA	NAVETTE	2	Vaisseau spatial
+CINEMA	VAISSEAU	2	Navire spatial
+CINEMA	GALAXIE	2	Amas d'étoiles
+CINEMA	PLANETE	1	Monde lointain
+CINEMA	ESPACE	1	Cadre de science-fiction
+CINEMA	FUTUR	1	Cadre d'anticipation
+CINEMA	SF	1	Science-fiction (abr.)
+CINEMA	FANTASY	2	Genre merveilleux
+CINEMA	CONTE	1	Récit merveilleux
+CINEMA	FABLE	1	Récit moral
+CINEMA	MYTHE	2	Récit légendaire
+CINEMA	LEGENDE	1	Récit ancien
+CINEMA	AVENTURE	1	Film d'action
+CINEMA	CASCADEUR	3	Doublure risquée
+CINEMA	DOUBLURE	2	Remplaçant d'acteur
+CINEMA	FIGURANT	2	Acteur de fond
+CINEMA	FIGURATION	3	Rôle muet
+CINEMA	SILHOUETTE	3	Petit rôle muet
+CINEMA	AUDITION	2	Essai d'acteur
+CINEMA	ESSAI	1	Bout d'... filmé|Prise test
+CINEMA	IMPRESARIO	3	Agent d'artiste
+CINEMA	CACHET	2	Salaire d'acteur
+CINEMA	CONTRAT	2	Engagement d'acteur
+CINEMA	BUDGET	1	Coût d'un film
+CINEMA	DEVIS	2	Estimation de coût
+CINEMA	RECETTE	1	Gain au box-office
+CINEMA	ENTREES	1	Billets vendus
+CINEMA	BOXOFFICE	3	Classement des recettes
+CINEMA	TOP	1	Haut du classement
+CINEMA	HIT	2	Gros succès
+CINEMA	TABAC	2	Faire un ...
+CINEMA	PRODUCTEUR	2	Il finance le film
+CINEMA	PROD	2	Production, familier
+CINEMA	STUDIOS	2	Grandes maisons de cinéma
+CINEMA	MAJOR	2	Grand studio américain
+CINEMA	HOLLYWOOD	1	Capitale du cinéma
+CINEMA	BOLLYWOOD	2	Cinéma indien
+CINEMA	NOLLYWOOD	3	Cinéma nigérian
+CINEMA	CINECITTA	3	Studios de Rome
+CINEMA	CHAPLIN	2	Charlot
+CINEMA	CHARLOT	1	Vagabond au chapeau melon
+CINEMA	KEATON	3	Buster du muet
+CINEMA	LAUREL	2	Partenaire de Hardy
+CINEMA	HARDY	2	Partenaire de Laurel
+CINEMA	HULOT	2	Monsieur de Tati
+CINEMA	BELMONDO	2	Bebel
+CINEMA	FUNES	2	Louis de ...
+CINEMA	BOURVIL	2	Complice de Funès
+CINEMA	FERNANDEL	3	Acteur au grand sourire
+CINEMA	RAIMU	3	Acteur marseillais
+CINEMA	ARLETTY	3	Atmosphère, atmosphère
+CINEMA	BARDOT	2	BB
+CINEMA	DENEUVE	2	Catherine du cinéma
+CINEMA	DEPARDIEU	2	Obélix au cinéma
+CINEMA	CLAVIER	2	Jacquouille
+CINEMA	LANVIN	3	Gérard du cinéma
+CINEMA	AUTEUIL	3	Daniel du cinéma
+CINEMA	DUJARDIN	2	Oscar pour The Artist
+CINEMA	SY	1	Omar, acteur
+CINEMA	BOON	2	Dany, réalisateur
+CINEMA	TAUTOU	2	Amélie Poulain
+CINEMA	POULAIN	2	Amélie ...
+CINEMA	GODARD	2	Jean-Luc de la Nouvelle Vague
+CINEMA	CARNE	3	Marcel des Enfants du paradis
+CINEMA	VADIM	3	Roger, cinéaste
+CINEMA	VARDA	3	Agnès, cinéaste
+CINEMA	RESNAIS	3	Alain, cinéaste
+CINEMA	DEMY	3	Jacques des Parapluies
+CINEMA	ROHMER	3	Éric, cinéaste
+CINEMA	CHABROL	3	Claude, cinéaste
+CINEMA	JEUNET	3	Réalisateur d'Amélie
+CINEMA	VEBER	3	Francis du Dîner de cons
+CINEMA	OURY	3	Gérard de la Grande Vadrouille
+CINEMA	AUDIARD	3	Dialoguiste culte
+CINEMA	LELOUCH	3	Claude, d'Un homme et une femme
+CINEMA	PAGNOL	2	Marcel de Marius
+CINEMA	MARIUS	2	Film de Pagnol
+CINEMA	FANNY	2	Héroïne de Pagnol
+CINEMA	SPIELBERG	2	Réalisateur d'E.T.
+CINEMA	LUCAS	2	Créateur de Star Wars
+CINEMA	CAMERON	2	Réalisateur de Titanic
+CINEMA	TITANIC	1	Paquebot de cinéma
+CINEMA	AVATAR	1	Film aux Na'vis
+CINEMA	SCORSESE	3	Réalisateur de Taxi Driver
+CINEMA	TARANTINO	3	Réalisateur de Pulp Fiction
+CINEMA	BURTON	2	Tim, l'étrange
+CINEMA	KUBRICK	3	Stanley de 2001
+CINEMA	HITCHCOCK	2	Maître du suspense
+CINEMA	FELLINI	3	Federico de La Dolce Vita
+CINEMA	KUROSAWA	3	Akira, maître japonais
+CINEMA	MIYAZAKI	2	Maître de l'animation japonaise
+CINEMA	GHIBLI	2	Studio de Totoro
+CINEMA	TOTORO	2	Esprit de la forêt
+CINEMA	MICKEY	1	Souris célèbre
+CINEMA	MINNIE	1	Amie de Mickey
+CINEMA	DONALD	1	Canard de Disney
+CINEMA	DINGO	1	Chien de Disney
+CINEMA	PLUTO	1	Chien de Mickey
+CINEMA	WOODY	2	Cow-boy de Toy Story
+CINEMA	BUZZ	2	L'Éclair de Toy Story
+CINEMA	DORY	2	Poisson oublieux
+CINEMA	FIONA	2	Épouse de Shrek
+CINEMA	ANE	1	Ami bavard de Shrek
+CINEMA	MUFASA	2	Père de Simba
+CINEMA	SCAR	2	Oncle de Simba
+CINEMA	TIMON	2	Suricate de Disney
+CINEMA	PUMBAA	2	Phacochère de Disney
+CINEMA	BAMBI	1	Faon de Disney
+CINEMA	DUMBO	1	Éléphant volant
+CINEMA	PINOCCHIO	2	Pantin au long nez
+CINEMA	ALADDIN	1	Héros à la lampe
+CINEMA	JASMINE	2	Princesse d'Aladdin
+CINEMA	GENIE	1	Il sort de la lampe
+CINEMA	ARIEL	1	Petite sirène
+CINEMA	SIRENE	1	Mi-femme mi-poisson
+CINEMA	BELLE	1	Amie de la Bête
+CINEMA	BETE	1	Prince ensorcelé
+CINEMA	CENDRILLON	2	Elle perd sa pantoufle
+CINEMA	BLANCHE	1	...-Neige
+CINEMA	NEIGE	1	Blanche-...
+CINEMA	ELSA	1	Reine des neiges
+CINEMA	ANNA	1	Sœur d'Elsa
+CINEMA	OLAF	1	Bonhomme de neige
+CINEMA	VAIANA	2	Héroïne du Pacifique
+CINEMA	MOANA	3	Vaiana en VO
+CINEMA	MULAN	1	Guerrière chinoise
+CINEMA	RAIPONCE	2	Princesse aux longs cheveux
+CINEMA	MERIDA	3	Rebelle écossaise
+CINEMA	MOWGLI	1	Petit d'homme
+CINEMA	BALOO	1	Ours du Livre de la jungle
+CINEMA	KAA	2	Serpent du Livre de la jungle
+CINEMA	PETER	1	... Pan
+CINEMA	PAN	1	Peter ...
+CINEMA	CROCHET	1	Capitaine ennemi de Peter Pan
+CINEMA	WALLE	2	Robot de Pixar
+CINEMA	RATATOUILLE	2	Rat cuisinier de Pixar
+CINEMA	REMY	2	Rat de Ratatouille
+CINEMA	COCO	1	Film de Pixar au Mexique
+CINEMA	MINIONS	1	Petits êtres jaunes
+CINEMA	GRU	2	Patron des Minions
+CINEMA	KUNGFU	2	... Panda
+CINEMA	PANDA	1	Kung Fu ...
+CINEMA	MADAGASCAR	2	Film du lion Alex
+CINEMA	BATMAN	1	Chevalier noir
+CINEMA	ROBIN	1	Acolyte de Batman
+CINEMA	JOKER	1	Ennemi de Batman
+CINEMA	GOTHAM	2	Ville de Batman
+CINEMA	SUPERMAN	1	Homme d'acier
+CINEMA	KRYPTON	2	Planète de Superman
+CINEMA	SPIDERMAN	1	Homme-araignée
+CINEMA	LOKI	2	Frère de Thor
+CINEMA	IRONMAN	1	Homme de fer
+CINEMA	MARVEL	1	Univers de super-héros
+CINEMA	DC	2	Concurrent de Marvel
+CINEMA	AVENGERS	2	Équipe de super-héros
+CINEMA	XMEN	2	Mutants de Marvel
+CINEMA	WOLVERINE	2	Mutant aux griffes
+CINEMA	THANOS	2	Titan aux gemmes
+CINEMA	GROOT	2	Arbre gardien
+CINEMA	RAMBO	1	Soldat de Stallone
+CINEMA	TERMINATOR	2	Cyborg de Schwarzenegger
+CINEMA	JAMES	1	... Bond
+CINEMA	MATRIX	1	Monde virtuel de Neo
+CINEMA	NEO	1	Élu de Matrix
+CINEMA	VADOR	1	Seigneur Sith
+CINEMA	LUKE	1	Fils de Vador
+CINEMA	LEIA	1	Princesse rebelle
+CINEMA	HAN	1	... Solo
+CINEMA	SOLO	1	Han ...
+CINEMA	CHEWIE	2	Chewbacca familier
+CINEMA	GOLLUM	1	Mon précieux
+CINEMA	FRODON	1	Porteur de l'anneau
+CINEMA	GANDALF	1	Magicien gris
+CINEMA	ANNEAU	1	Seigneur des ...
+CINEMA	SAURON	2	Seigneur ténébreux
+CINEMA	HARRY	1	... Potter
+CINEMA	POTTER	1	Harry ...
+CINEMA	HERMIONE	2	Amie de Harry
+CINEMA	RON	1	Weasley
+CINEMA	POUDLARD	2	École de sorciers
+CINEMA	DUMBLEDORE	3	Directeur de Poudlard
+CINEMA	HAGRID	2	Garde-chasse de Poudlard
+CINEMA	DOBBY	2	Elfe libre
+CINEMA	INDIANA	1	... Jones
+CINEMA	JONES	1	Indiana ...
+CINEMA	FOUET	1	Arme d'Indiana Jones
+CINEMA	JAWS	3	Dents de la mer en VO
+CINEMA	REQUIN	1	Les Dents de la mer
+CINEMA	KING	2	... Kong
+CINEMA	DRACULA	1	Comte vampire
+CINEMA	NOSFERATU	3	Vampire du muet
+CINEMA	MOMIE	1	Revenante d'Égypte
+CINEMA	FANTOME	1	Revenant
+CINEMA	ESPRIT	1	Fantôme
+CINEMA	POSSEDE	2	Habité par un démon
+CINEMA	CHUCKY	2	Poupée tueuse
+CINEMA	FREDDY	2	Griffes de la nuit
+CINEMA	SCREAM	2	Masque d'horreur
+CINEMA	PSYCHOSE	2	Film de la douche
+CINEMA	GORE	2	Très sanglant
+CINEMA	SANG	1	Faux, au cinéma
+CINEMA	SUSPENSE	1	Attente angoissante
+CINEMA	FRISSON	1	Peur délicieuse
+CINEMA	LARME	1	Effet du mélodrame
+CINEMA	EMOTION	1	Ressenti du spectateur
+CINEMA	SKETCH	2	Courte scène comique
+CINEMA	BURLESQUE	3	Comique de gestes
+CINEMA	PARODIE	2	Imitation comique
+CINEMA	SATIRE	2	Critique moqueuse
+CINEMA	MELO	2	Mélodrame
+CINEMA	ROMANCE	1	Histoire d'amour
+CINEMA	BAISER	1	Final romantique
+CINEMA	CREDITS	3	Générique en anglais
+CINEMA	LOGO	1	Emblème du studio
+CINEMA	PROLOGUE	2	Ouverture du récit
+CINEMA	EPILOGUE	2	Conclusion du récit
+CINEMA	INTRIGUE	2	Trame du film
+CINEMA	SYNOPSIS	2	Résumé du film
+CINEMA	TWIST	2	Rebondissement final
+CINEMA	CLIMAX	3	Point culminant
+CINEMA	SPOILER	1	Il gâche la surprise
+CINEMA	CLICHE	2	Scène convenue
+CINEMA	COURT	1	...-métrage
+CINEMA	LONG	1	...-métrage
+CINEMA	METRAGE	2	Durée d'un film
+CINEMA	DOCU	1	Documentaire familier
+CINEMA	REPORTAGE	2	Film d'information
+CINEMA	ANIMATION	1	Cinéma image par image
+CINEMA	STOPMOTION	3	Animation de figurines
+CINEMA	PATE	3	Elle se modèle pour l animation
+CINEMA	CARTOON	2	Dessin animé américain
+CINEMA	MANGA	1	BD japonaise adaptée
+CINEMA	NETFLIX	1	Plateforme de streaming
+CINEMA	STREAMING	1	Vidéo en ligne
+CINEMA	DVD	1	Disque de film
+CINEMA	BLURAY	2	Disque haute définition
+CINEMA	VHS	1	Vieille cassette vidéo
+CINEMA	CASSETTE	1	Bande vidéo
+CINEMA	TELE	1	Petit écran
+CINEMA	TV	1	Télévision (abr.)
+CINEMA	PETIT	1	... écran
+CINEMA	GRAND	1	... écran
+CINEMA	PROJO	2	Projecteur familier
+CINEMA	PROJECTEUR	2	Il éclaire l'écran
+CINEMA	CABINE	2	Lieu du projectionniste
+CINEMA	FAISCEAU	3	Rayon du projecteur
+CINEMA	SPOT	1	Projecteur ciblé
+CINEMA	ECLAIRAGE	2	Lumière de tournage
+CINEMA	CHEFOP	3	Directeur photo (abr.)
+CINEMA	PHOTO	1	Direction de la ...
+CINEMA	COULEUR	1	Opposée au noir et blanc
+CINEMA	SEPIA	3	Teinte ancienne
+CINEMA	TECHNICOLOR	3	Procédé couleur
+CINEMA	CINEMASCOPE	3	Format large
+CINEMA	FORMAT	2	Dimension de l'image
+CINEMA	IMAX	1	Écran géant
+CINEMA	LUNETTES	1	Pour la 3D
+CINEMA	RELIEF	2	Effet 3D
+CINEMA	DOLBY	2	Son des salles
+CINEMA	MULTIPLEXE	2	Cinéma à plusieurs salles
+CINEMA	CINECLUB	2	Association de cinéphiles
+CINEMA	CINEPHILE	2	Amateur de films
+CINEMA	CINEMATHEQUE	3	Archives de films
+CINEMA	DRIVEIN	2	Cinéma en voiture
+CINEMA	PLEIN	2	... air
+CINEMA	AIR	1	Cinéma en plein ...
+CINEMA	MAQUILLAGE	1	Il transforme l'acteur
+CINEMA	MAQUILLEUR	2	Il grime les acteurs
+CINEMA	GRIME	3	Maquillé
+CINEMA	PERRUQUE	2	Faux cheveux
+CINEMA	POSTICHE	3	Faux cheveux de comédien
+CINEMA	COSTUME	1	Habit de scène
+CINEMA	COSTUMIER	3	Il habille les acteurs
+CINEMA	LOGE	1	Pièce de l'acteur
+CINEMA	CARAVANE	2	Loge de star
+CINEMA	MIROIR	1	Dans la loge
+CINEMA	TRAC	1	Peur de l'acteur
+CINEMA	JEU	1	Façon d'interpréter
+CINEMA	JOUER	1	Interpréter
+CINEMA	INTERPRETE	2	Acteur d'un rôle
+CINEMA	COMEDIEN	1	Acteur
+CINEMA	COMEDIENNE	2	Actrice
+CINEMA	DEBUTANT	2	Nouveau venu
+CINEMA	PREMIER	1	... rôle
+CINEMA	SECOND	1	... rôle
+CINEMA	TANDEM	2	Duo de cinéma
+CINEMA	TRIO	1	Trois héros
+CINEMA	GANG	2	Bande de malfaiteurs
+CINEMA	CASSE	2	Film de braquage
+CINEMA	BRAQUAGE	2	Attaque de banque
+CINEMA	EVASION	2	Fuite de prison
+CINEMA	POURSUITE	2	Course-poursuite
+CINEMA	DUEL	1	Face-à-face de western
+CINEMA	SALOON	2	Bar de western
+CINEMA	DILIGENCE	3	Voiture de western
+CINEMA	COLT	2	Revolver de western
+CINEMA	FAR	2	... West
+CINEMA	WEST	2	Far ...
+CINEMA	SAMOURAI	2	Guerrier japonais
+CINEMA	NINJA	1	Guerrier de l'ombre
+CINEMA	KARATE	2	Art martial de cinéma
+CINEMA	KUNG	2	...-fu
+CINEMA	BRUCE	2	... Lee
+CINEMA	LEE	2	Bruce ...
+CINEMA	JACKIE	2	... Chan
+CINEMA	CHAN	2	Jackie ...
+CINEMA	GUERRE	1	Film de ...
+CINEMA	SOLDAT	1	Héros de film de guerre
+CINEMA	TANK	1	Char de guerre
+CINEMA	SOUSMARIN	3	Navire de film de guerre
+CINEMA	CATASTROPHE	2	Film de ...
+CINEMA	SEISME	2	Film catastrophe
+CINEMA	TORNADE	2	Film catastrophe
+CINEMA	VOLCAN	1	Film catastrophe
+CINEMA	TSUNAMI	2	Vague de film catastrophe
+CINEMA	SURVIE	2	Film de ...
+CINEMA	NAUFRAGE	2	Seul sur une île
+CINEMA	ILE	1	Cadre de naufrage
+CINEMA	JUNGLE	1	Cadre d'aventure
+CINEMA	DESERT	1	Cadre d'aventure
+CINEMA	TRESOR	1	But de l'aventurier
+CINEMA	CARTE	1	... au trésor
+CINEMA	TEMPLE	1	Lieu d'aventure
+CINEMA	PIEGE	1	Danger d'aventure
+CINEMA	MASQUE	1	Il cache le visage
+CINEMA	CAPE	1	Habit de super-héros
+CINEMA	POUVOIR	1	Don de super-héros
+CINEMA	HERO	3	Héros en anglais
+CINEMA	SUPER	1	...-héros
+CINEMA	CLONE	2	Copie humaine
+CINEMA	VIRUS	2	Film d'épidémie
+CINEMA	EPIDEMIE	3	Film de contagion
+CINEMA	APOCALYPSE	2	Fin du monde au cinéma
+CINEMA	DYSTOPIE	3	Société cauchemardesque
+CINEMA	UTOPIE	3	Société idéale
+CINEMA	TEMPS	1	Voyage dans le ...
+CINEMA	VOYAGE	1	... dans le temps
+CINEMA	DELOREAN	3	Voiture de Retour vers le futur
+CINEMA	MARTY	2	Héros de Retour vers le futur
+CINEMA	DOC	2	Savant de Retour vers le futur
+CINEMA	GREMLINS	3	Créatures à ne pas mouiller
+CINEMA	GOONIES	3	Chasseurs de trésor
+CINEMA	GHOST	2	... Busters
+CINEMA	BUSTERS	3	Ghost ...
+CINEMA	ROCKETEER	3	Homme-fusée
+CINEMA	TRON	3	Film dans l'ordinateur
+CINEMA	ALIENS	2	Suite d'Alien
+CINEMA	RIPLEY	3	Héroïne d'Alien
+CINEMA	PREDATOR	2	Chasseur extraterrestre
+CINEMA	ROBOCOP	2	Policier robot
+CINEMA	TOPGUN	2	Film de pilotes
+CINEMA	MAVERICK	3	Pilote de Top Gun
+CINEMA	GREASE	2	Comédie musicale culte
+CINEMA	DANSE	1	Film de ...
+CINEMA	MUSICAL	2	Film chanté
+CINEMA	CHORE	3	Chorégraphie familier
+CINEMA	CLAQUETTES	3	Danse de Fred Astaire
+CINEMA	ASTAIRE	3	Fred, danseur
+CINEMA	KELLY	3	Gene, chanteur sous la pluie
+CINEMA	PLUIE	1	Chantons sous la ...
+CINEMA	MARILYN	2	Monroe
+CINEMA	MONROE	2	Marilyn ...
+CINEMA	GRETA	2	... Garbo
+CINEMA	GARBO	3	Greta ...
+CINEMA	AUDREY	2	... Hepburn
+CINEMA	BOGART	3	Humphrey de Casablanca
+CINEMA	CASABLANCA	2	Film avec Bogart
+CINEMA	DEAN	2	James ..., rebelle
+CINEMA	BRANDO	3	Marlon, le Parrain
+CINEMA	PACINO	3	Al, Tony Montana
+CINEMA	DE	1	... Niro
+CINEMA	NIRO	2	Robert De ...
+CINEMA	HANKS	2	Tom de Forrest Gump
+CINEMA	FORREST	2	... Gump
+CINEMA	GUMP	2	Forrest ...
+CINEMA	CRUISE	2	Tom de Mission impossible
+CINEMA	PITT	2	Brad, acteur
+CINEMA	CLOONEY	2	George, acteur
+CINEMA	DEPP	2	Johnny, pirate
+CINEMA	SPARROW	2	Capitaine Jack ...
+CINEMA	DICAPRIO	2	Léonardo de Titanic
+CINEMA	STREEP	3	Meryl aux trois Oscars
+CINEMA	JOLIE	2	Angelina, actrice
+CINEMA	ROBERTS	3	Julia de Pretty Woman
+CINEMA	WILLIS	2	Bruce de Die Hard
+CINEMA	STALLONE	2	Sly
+CINEMA	SLY	2	Stallone familier
+CINEMA	ARNOLD	2	Schwarzy
+CINEMA	SCHWARZY	3	Terminator
+CINEMA	EASTWOOD	2	Clint, inspecteur Harry
+CINEMA	CLINT	2	... Eastwood
+CINEMA	WAYNE	3	John, cow-boy
+CINEMA	FORD	2	Harrison, Indiana Jones
+CINEMA	NEESON	3	Liam de Taken
+CINEMA	SMITH	2	Will, Men in Black
+CINEMA	MIB	2	Men in Black (sigle)
+CINEMA	CARREY	2	Jim, The Mask
+CINEMA	MASK	2	The ..., avec Jim Carrey
+CINEMA	CHAPEAU	1	Accessoire d'Indiana Jones
+CINEMA	BLOCKBUSTER	3	Superproduction
+CINEMA	SUPERPROD	3	Film à gros budget
+CINEMA	INDE	2	Patrie de Bollywood
+CINEMA	PROJECTION	2	Diffusion du film
+CINEMA	DIFFUSION	2	Passage à l'écran
+CINEMA	OBSCUR	3	Comme une salle de cinéma
+CINEMA	NOIRE	1	Salle ... pendant le film
+CINEMA	RIDEAU	1	Il s'ouvre sur l'écran
+CINEMA	ECRANS	2	Multiplexe à plusieurs ...
+CINEMA	CINEMAS	1	Lieux de projection
+CINEMA	REX	2	Grand cinéma parisien
+CINEMA	ODEON	3	Nom de cinéma
+CINEMA	EDEN	2	Cinéma de La Ciotat
+CINEMA	CIOTAT	3	Ville du premier film
+CINEMA	TRAIN	1	Il arrive en gare de La Ciotat
+CINEMA	GARE	1	Arrivée d'un train en ...
+SPORT	SPORT	1	Activité physique
+SPORT	GOAL	2	Gardien de but|Gardien
+SPORT	POTEAU	1	Montant du but
+SPORT	BARRE	1	Transversale|Pour soulever des poids|... énergétique
+SPORT	LUCARNE	3	Coin du but
+SPORT	CAGE	1	But de foot
+SPORT	VOLANT	2	Objet du badminton
+SPORT	BATTE	2	Bâton du baseball
+SPORT	FER	2	Club de golf
+SPORT	BIRDIE	3	Un coup sous le par
+SPORT	EAGLE	3	Deux coups sous le par
+SPORT	CADDIE	2	Porteur de clubs
+SPORT	TEE	2	Support de balle de golf
+SPORT	SWING	2	Geste du golfeur
+SPORT	PUTTER	3	Club pour le green
+SPORT	BUNKER	2	Piège de sable
+SPORT	LET	2	Service à rejouer
+SPORT	FAUTE	1	Erreur de jeu|Coup de sifflet
+SPORT	DOUBLE	1	... faute
+SPORT	LOB	2	Balle haute
+SPORT	REVERS	2	Coup du tennis
+SPORT	COUP	1	... droit|... franc|... d'envoi
+SPORT	VOLEE	2	Frappe avant le rebond|Reprise de ...
+SPORT	REBOND	1	Retour de balle|Récupération au basket
+SPORT	TERRE	1	... battue
+SPORT	GAZON	1	Surface de Wimbledon
+SPORT	DUR	2	Surface en béton
+SPORT	COURT	1	Terrain de tennis
+SPORT	CENTRAL	2	Court principal
+SPORT	ROLAND	1	... -Garros
+SPORT	GARROS	2	Roland-...
+SPORT	WIMBLEDON	2	Tournoi sur gazon
+SPORT	TOURNOI	1	Compétition à étapes|Des Six Nations
+SPORT	OPEN	2	Tournoi ouvert
+SPORT	MASTERS	3	Grand tournoi
+SPORT	CHELEM	2	Grand ... au tennis
+SPORT	NADAL	1	Rafa, roi de la terre battue
+SPORT	FEDERER	2	Roger, maître suisse
+SPORT	DJOKOVIC	2	Novak, champion serbe
+SPORT	NOAH	2	Yannick, vainqueur 1983
+SPORT	MAURESMO	3	Amélie, numéro un
+SPORT	SERENA	2	Williams
+SPORT	GYMNASE	1	Salle de sport
+SPORT	SALLE	1	... de sport
+SPORT	TERRAIN	1	Aire de jeu
+SPORT	PELOUSE	1	Gazon du stade
+SPORT	COULOIR	2	Partie de la piste
+SPORT	TATAMI	2	Tapis de judo
+SPORT	TAPIS	1	Sol du gymnaste
+SPORT	BASSIN	2	Piscine olympique
+SPORT	PISCINE	1	Pour nager
+SPORT	PLONGEOIR	2	Pour sauter dans l'eau
+SPORT	TREMPLIN	2	Pour s'élancer|Pour le saut à ski
+SPORT	PATINOIRE	2	Glace de hockey
+SPORT	GLACE	1	Surface de patinage
+SPORT	VELODROME	3	Piste cyclable
+SPORT	HIPPODROME	3	Piste de courses de chevaux
+SPORT	CIRCUIT	1	Piste de course auto
+SPORT	PADDOCK	3	Zone des stands
+SPORT	STAND	2	Arrêt au ...
+SPORT	TRIBUNE	1	Place des spectateurs
+SPORT	GRADIN	2	Banc du stade
+SPORT	VIRAGE	2	Tribune des supporters
+SPORT	KOP	3	Tribune des ultras
+SPORT	ULTRA	3	Supporter fervent
+SPORT	SUPPORTER	1	Fan d'une équipe
+SPORT	CHANT	1	Hymne de supporters
+SPORT	ECHARPE	1	Accessoire du supporter
+SPORT	SHORT	1	Culotte de sport
+SPORT	CRAMPON	2	Chaussure de foot
+SPORT	SURVET	2	Survêtement familier
+SPORT	BRASSARD	2	Signe du capitaine
+SPORT	DOSSARD	2	Numéro du coureur
+SPORT	NUMERO	1	Inscrit au dos
+SPORT	CASQUE	1	Protection de tête
+SPORT	GANTS	2	Équipement de boxe
+SPORT	PROTEGE	2	...-tibia
+SPORT	TIBIA	2	Protège-...
+SPORT	JAMBIERE	3	Protection de jambe
+SPORT	CEINTURE	1	Grade au judo
+SPORT	NOIRE	1	Ceinture de maître
+SPORT	DAN	2	Grade de ceinture noire
+SPORT	KATA	3	Enchaînement d'arts martiaux
+SPORT	TAEKWONDO	3	Art martial coréen
+SPORT	AIKIDO	3	Art martial japonais
+SPORT	SUMO	1	Lutte japonaise
+SPORT	BOXEUR	1	Il porte des gants
+SPORT	DIRECT	2	Coup de poing tout droit
+SPORT	JAB	3	Direct du bras avant
+SPORT	REPRISE	2	Round
+SPORT	JAUNE	1	Carton d'avertissement
+SPORT	ROUGE	1	Carton d'expulsion
+SPORT	VAR	2	Arbitrage vidéo
+SPORT	FRANC	2	Coup ...
+SPORT	TOUCHE	1	Remise en jeu|Remise en jeu au rugby|Point d'escrime
+SPORT	HORSJEU	3	Position illicite
+SPORT	OFFSIDE	3	Hors-jeu anglais
+SPORT	CENTRE	2	Passe vers la surface|Trois-quarts de rugby
+SPORT	FRAPPE	1	Tir
+SPORT	TETE	1	Coup de ... au ballon|Être en ...
+SPORT	RETOURNE	3	Ciseau acrobatique
+SPORT	CISEAU	3	Retourné acrobatique
+SPORT	PETIT	2	... pont
+SPORT	PONT	1	Petit ... (dribble)
+SPORT	JONGLE	2	Il fait jongler la balle
+SPORT	FEINTE	2	Mouvement trompeur
+SPORT	EXPULSE	2	Renvoyé du terrain
+SPORT	BLESSE	1	Joueur touché
+SPORT	BLESSURE	1	Elle met sur le banc
+SPORT	REMPLACANT	2	Joueur sur le banc
+SPORT	TITULAIRE	2	Joueur du onze
+SPORT	ONZE	1	Équipe de foot
+SPORT	QUINZE	2	Équipe de rugby
+SPORT	CINQ	1	Équipe de basket
+SPORT	SIX	1	Équipe de volley
+SPORT	SEPT	1	Équipe de handball
+SPORT	CAPITAINE	1	Chef d'équipe
+SPORT	ENTRAINEUR	1	Coach
+SPORT	SELECTION	2	Équipe nationale
+SPORT	BLEUS	1	Équipe de France
+SPORT	COQ	1	Emblème des Bleus
+SPORT	GARDIEN	1	Il défend le but
+SPORT	DEFENSEUR	2	Joueur de l'arrière
+SPORT	LIBERO	3	Défenseur libre
+SPORT	MILIEU	1	Joueur du centre
+SPORT	AILIER	2	Joueur de côté
+SPORT	AVANT	1	Attaquant
+SPORT	BUTEUR	1	Marqueur de buts
+SPORT	ATTAQUANT	1	Il marque les buts
+SPORT	STRIKER	3	Avant-centre anglais
+SPORT	MARQUER	1	Inscrire un but
+SPORT	SCORE	1	Résultat du match
+SPORT	VICTOIRE	1	Match gagné
+SPORT	DEFAITE	1	Match perdu
+SPORT	GAGNER	1	Remporter
+SPORT	PERDRE	1	Être battu
+SPORT	EGALITE	1	Score nul
+SPORT	REMONTADA	2	Retour au score
+SPORT	CLASICO	3	Barça-Real
+SPORT	GROUPE	1	Poule
+SPORT	ARGENT	1	Médaille du deuxième
+SPORT	DIVISION	2	Niveau de championnat
+SPORT	MONTEE	2	Passage à la division supérieure
+SPORT	DESCENTE	2	Relégation|Épreuve de vitesse
+SPORT	MERCATO	2	Marché des transferts
+SPORT	TRANSFERT	2	Changement de club
+SPORT	AMATEUR	1	Non professionnel
+SPORT	LICENCE	2	Carte de club
+SPORT	ESPOIR	2	Jeune talent
+SPORT	CRACK	2	As du sport
+SPORT	MESSI	1	La Pulga argentine
+SPORT	PELE	1	Roi brésilien du foot
+SPORT	ZIDANE	1	Zizou
+SPORT	ZIZOU	1	Zidane
+SPORT	PLATINI	2	Michel des Bleus
+SPORT	MBAPPE	1	Kylian des Bleus
+SPORT	HENRY	2	Thierry, buteur des Bleus
+SPORT	GRIEZMANN	2	Antoine des Bleus
+SPORT	RONALDO	1	CR7
+SPORT	NEYMAR	2	Star brésilienne
+SPORT	MARADONA	2	Main de Dieu
+SPORT	CRUYFF	3	Johan, génie néerlandais
+SPORT	FIFA	1	Fédération du foot
+SPORT	UEFA	2	Instance du foot européen
+SPORT	EURO	1	Championnat d'Europe
+SPORT	MONDIAL	1	Coupe du monde
+SPORT	PSG	1	Club parisien
+SPORT	OM	1	Club marseillais
+SPORT	OL	1	Club lyonnais
+SPORT	BARCA	2	Club catalan
+SPORT	REAL	2	... Madrid
+SPORT	JUVE	2	Club de Turin
+SPORT	OVALE	1	Ballon du rugby
+SPORT	PLAQUAGE	2	Arrêt au rugby
+SPORT	PILIER	2	Avant de rugby
+SPORT	TALONNEUR	3	Avant de rugby
+SPORT	OUVREUR	3	Demi d'ouverture
+SPORT	ARRIERE	2	Dernier rempart
+SPORT	DROP	2	Coup de pied tombé
+SPORT	PENAL	3	Pénalité au rugby
+SPORT	RUCK	3	Regroupement au rugby
+SPORT	MAUL	3	Ballon porté au rugby
+SPORT	HAKA	2	Danse des All Blacks
+SPORT	BLACKS	2	All ...
+SPORT	TOP	2	... 14 du rugby
+SPORT	NATIONS	2	Tournoi des Six ...
+SPORT	CERCLE	2	Arceau du panier
+SPORT	LANCER	1	... franc|Projeter
+SPORT	NBA	1	Ligue américaine de basket
+SPORT	LAKERS	2	Club de Los Angeles
+SPORT	BULLS	2	Club de Chicago
+SPORT	JORDAN	1	Michael, star du basket
+SPORT	LEBRON	2	James, star du basket
+SPORT	PARKER	2	Tony, meneur français
+SPORT	WEMBY	2	Victor, géant français
+SPORT	MENEUR	2	Organisateur au basket
+SPORT	PIVOT	2	Joueur sous le panier
+SPORT	HANDBALL	1	Sport à sept
+SPORT	HAND	1	Handball
+SPORT	MANCHETTE	3	Geste du volley
+SPORT	PASSEUR	3	Distributeur au volley
+SPORT	BEACH	2	...-volley|Volley de plage
+SPORT	PADEL	1	Tennis en cage
+SPORT	SQUASH	1	Raquette contre le mur
+SPORT	BADMINTON	1	Sport au volant
+SPORT	PINGPONG	1	Tennis de table
+SPORT	TABLE	1	Tennis de ...
+SPORT	CRICKET	2	Sport de batte anglais
+SPORT	BASEBALL	1	Sport américain de batte
+SPORT	BASE	2	Coussin du baseball|...-jump
+SPORT	HOMERUN	3	Coup de circuit
+SPORT	LANCEUR	2	Joueur du baseball|Spécialiste du lancer
+SPORT	FOOTBALL	1	Sport du ballon rond
+SPORT	SOCCER	3	Le football, pour les Américains
+SPORT	FUTSAL	2	Foot en salle|Foot à cinq
+SPORT	CYCLISME	1	Sport à vélo
+SPORT	VELO	1	Bicyclette
+SPORT	BICYCLETTE	1	Vélo
+SPORT	GUIDON	1	Pour diriger le vélo
+SPORT	PEDALE	1	On appuie dessus à vélo
+SPORT	CHAINE	1	Elle entraîne la roue
+SPORT	DERAILLEUR	3	Change les vitesses
+SPORT	PNEU	1	Il peut crever
+SPORT	ROUE	1	Il y en a deux sur un vélo|Figure de gym
+SPORT	POIS	2	Maillot à ... du grimpeur
+SPORT	VERT	2	Maillot du sprinteur
+SPORT	ECHAPPEE	2	Fuite en avant
+SPORT	SPRINTEUR	2	Coureur rapide
+SPORT	GRIMPEUR	2	Roi de la montagne
+SPORT	CONTROLE	2	... antidopage
+SPORT	VTT	1	Vélo tout-terrain
+SPORT	BMX	2	Vélo acrobatique
+SPORT	GIRO	3	Tour d'Italie
+SPORT	VUELTA	3	Tour d'Espagne
+SPORT	HINAULT	3	Blaireau du Tour
+SPORT	POULIDOR	3	Éternel second
+SPORT	MERCKX	3	Cannibale belge
+SPORT	ATHLE	2	Athlétisme familier
+SPORT	COUREUR	1	Il court
+SPORT	COURIR	1	Aller vite à pied
+SPORT	SEMI	2	...-marathon
+SPORT	FOND	2	Course longue|Ski de ...
+SPORT	DEMIFOND	3	Course de 800 m
+SPORT	HAIES	1	Obstacles du sprinteur
+SPORT	STEEPLE	3	Course avec rivière
+SPORT	SAUTER	1	Bondir
+SPORT	LONGUEUR	2	Saut en ...|Un aller de bassin
+SPORT	HAUTEUR	1	Saut en ...
+SPORT	TRIPLE	2	... saut
+SPORT	MARTEAU	2	Engin à chaîne
+SPORT	DECATHLON	2	Dix épreuves
+SPORT	HEPTATHLON	3	Sept épreuves
+SPORT	BOLT	1	Usain, foudre jamaïcain
+SPORT	LAVILLENIE	3	Perchiste français
+SPORT	STARTING	2	...-blocks
+SPORT	BLOCKS	3	Starting-...
+SPORT	DEPART	1	Coup de pistolet
+SPORT	ARRIVEE	1	Ligne finale
+SPORT	LIGNE	1	... d'arrivée
+SPORT	NATATION	1	Sport aquatique
+SPORT	NAGER	1	Avancer dans l'eau
+SPORT	NAGEUR	1	Il fait des longueurs
+SPORT	DOS	1	Nage sur le ...
+SPORT	PAPILLON	1	Nage de dauphin
+SPORT	APNEE	2	Sans respirer
+SPORT	BONNET	1	Il couvre la tête du nageur
+SPORT	MANOU	3	Laure, nageuse
+SPORT	PHELPS	2	Michael, requin des bassins
+SPORT	SYNCHRO	3	Natation artistique
+SPORT	WATERPOLO	3	Handball aquatique
+SPORT	SURFEUR	1	Rider des vagues
+SPORT	VAGUE	1	Terrain du surfeur
+SPORT	PLANCHE	1	... à voile
+SPORT	VOILIER	1	Bateau de régate
+SPORT	REGATE	2	Course de voiliers
+SPORT	SKIPPER	2	Capitaine de voilier|Barreur
+SPORT	CATAMARAN	3	Bateau à deux coques
+SPORT	VENDEE	2	... Globe
+SPORT	GLOBE	2	Vendée ...
+SPORT	RAMEUR	2	Il tire sur les rames
+SPORT	RAFTING	2	Descente en radeau
+SPORT	KITE	2	...-surf
+SPORT	SKIEUR	1	Il descend les pistes
+SPORT	SKIS	1	Une paire pour skier
+SPORT	BATON	1	Aide du skieur
+SPORT	PIQUET	2	Porte de slalom
+SPORT	GEANT	2	Slalom ...
+SPORT	SUPERG	3	Épreuve de ski
+SPORT	BIATHLON	2	Ski et tir
+SPORT	MOGUL	3	Bosses de ski
+SPORT	BOSSES	2	Ski de ...
+SPORT	SNOWBOARD	1	Planche de neige
+SPORT	HALFPIPE	3	Demi-tube
+SPORT	BOBSLEIGH	2	Traîneau de course
+SPORT	PIERRE	2	Galet de curling
+SPORT	PATINAGE	1	Danse sur glace
+SPORT	AXEL	3	Saut de patinage
+SPORT	SALCHOW	3	Saut de patinage
+SPORT	TOURS	3	Quadruple, en patinage|Boucles de piste
+SPORT	KILLY	3	Jean-Claude, triple champion
+SPORT	FOURCADE	3	Martin, roi du biathlon
+SPORT	POUTRE	2	Agrès de gymnastique
+SPORT	BARRES	2	Asymétriques ou parallèles
+SPORT	ANNEAUX	2	Agrès de gymnaste|Symbole olympique
+SPORT	CHEVAL	2	... d'arçons|Monture
+SPORT	ARCONS	3	Cheval d'...
+SPORT	SOL	1	Exercice de gymnastique
+SPORT	SAUTOIR	3	Fosse de saut
+SPORT	TRAMPOLINE	2	Toile rebondissante
+SPORT	AGRES	2	Appareils de gym
+SPORT	SALTO	2	Saut périlleux
+SPORT	VRILLE	3	Rotation de gymnaste
+SPORT	BILES	2	Simone, gymnaste
+SPORT	COMANECI	3	Nadia, premier 10
+SPORT	PILATES	2	Gym de renforcement
+SPORT	FITNESS	1	Remise en forme
+SPORT	MUSCU	1	Musculation
+SPORT	HALTERE	1	Poids de muscu
+SPORT	HALTERES	2	Paire de poids
+SPORT	POMPE	1	Exercice au sol
+SPORT	POMPES	1	Flexions de bras
+SPORT	GAINAGE	2	Exercice de planche
+SPORT	SQUAT	2	Flexion de jambes
+SPORT	CARDIO	1	Effort d'endurance|Fréquence cardiaque
+SPORT	STRETCH	3	Étirement
+SPORT	CROSSFIT	2	Entraînement intense
+SPORT	RUNNING	1	Course à pied
+SPORT	SKATE	1	Planche à roulettes
+SPORT	POINTER	2	Jouer au plus près
+SPORT	TIRER	1	Frapper une boule
+SPORT	CARREAU	2	Tir parfait à la pétanque
+SPORT	FANNY	2	Embrassée à 13-0
+SPORT	QUEUE	1	Bâton du billard
+SPORT	BANDE	2	Bord du billard
+SPORT	BOWLING	1	Jeu de quilles
+SPORT	QUILLE	1	Cible du bowling
+SPORT	STRIKE	2	Toutes les quilles
+SPORT	SPARE	3	Quilles en deux coups
+SPORT	FLECHETTE	2	Projectile de cible
+SPORT	FLECHE	1	Projectile de l'arc
+SPORT	ARBALETE	3	Arc mécanique
+SPORT	ESCRIME	1	Sport d'épée
+SPORT	SABRE	2	Arme d'escrime
+SPORT	GARDE	2	En ... !
+SPORT	CAVALIER	1	Il monte à cheval
+SPORT	OBSTACLE	2	Saut d'...
+SPORT	DRESSAGE	2	Discipline équestre
+SPORT	TROT	1	Allure du cheval
+SPORT	JOCKEY	1	Il monte en course
+SPORT	TIERCE	2	Pari hippique
+SPORT	PMU	2	Pari mutuel
+SPORT	QUINTE	3	Pari à cinq
+SPORT	FORMULE	1	... 1
+SPORT	PILOTE	1	Il conduit la F1
+SPORT	BOLIDE	1	Voiture de course
+SPORT	GRILLE	2	... de départ
+SPORT	POLE	1	... position
+SPORT	DRAPEAU	1	À damier
+SPORT	DAMIER	2	Drapeau ...
+SPORT	RALLYE	1	Course sur routes
+SPORT	DAKAR	1	Rallye du désert
+SPORT	KARTING	1	Mini-course auto
+SPORT	KART	1	Petite voiture de course
+SPORT	MOTO	1	Deux-roues à moteur
+SPORT	MOTOGP	3	Championnat moto
+SPORT	SENNA	2	Ayrton, pilote brésilien
+SPORT	PROST	2	Alain, le Professeur
+SPORT	SCHUMI	3	Michael Schumacher familier
+SPORT	LOEB	3	Sébastien, roi du rallye
+SPORT	VERSTAPPEN	3	Max, pilote néerlandais
+SPORT	HAMILTON	2	Lewis, septuple champion
+SPORT	ALPINISME	2	Ascension de sommets
+SPORT	ESCALADE	1	Grimpe de parois
+SPORT	GRIMPE	2	Escalade
+SPORT	VOIE	2	Itinéraire d'escalade
+SPORT	PRISE	2	Appui de grimpeur|Clé de judo
+SPORT	BLOC	2	Escalade sans corde
+SPORT	CORDE	1	Elle assure le grimpeur
+SPORT	BAUDRIER	3	Harnais de grimpeur
+SPORT	RAPPEL	2	Descente en corde
+SPORT	PIOLET	2	Outil d'alpiniste
+SPORT	CRAMPONS	2	Pointes d'alpiniste
+SPORT	RANDO	1	Randonnée
+SPORT	TREK	2	Longue randonnée
+SPORT	BIVOUAC	2	Campement d'une nuit
+SPORT	PARAPENTE	2	Vol sous voile
+SPORT	DELTA	2	...-plane
+SPORT	PLANEUR	3	Avion sans moteur
+SPORT	PARACHUTE	2	Saut d'avion
+SPORT	CHUTE	2	... libre|Ippon au judo
+SPORT	JUMP	3	Saut en anglais
+SPORT	OLYMPIQUE	1	Des Jeux
+SPORT	JEUX	1	... olympiques
+SPORT	JO	1	Jeux olympiques
+SPORT	FLAMME	1	Elle traverse le monde
+SPORT	TORCHE	2	Porteuse de flamme
+SPORT	OLYMPE	2	Mont des dieux
+SPORT	OLYMPIE	2	Berceau des Jeux
+SPORT	COUBERTIN	2	Rénovateur des Jeux
+SPORT	CIO	2	Comité olympique
+SPORT	PARIS	1	Jeux de 2024
+SPORT	PARALYMPIQUE	3	Jeux handisport
+SPORT	HANDISPORT	2	Sport adapté
+SPORT	JUGE	1	Il note les figures
+SPORT	NOTE	1	Évaluation d'un juge
+SPORT	SECONDE	1	Unité du chrono
+SPORT	CENTIEME	2	Écart infime
+SPORT	VITESSE	1	Rapidité
+SPORT	ENDURANCE	2	Résistance à l'effort
+SPORT	FORCE	1	Puissance musculaire
+SPORT	SOUPLESSE	2	Qualité de gymnaste
+SPORT	AGILITE	2	Adresse du corps
+SPORT	ADRESSE	2	Habileté
+SPORT	SOUFFLE	1	Respiration de coureur
+SPORT	FATIGUE	1	Après l'effort
+SPORT	POINT	1	... de côté
+SPORT	ECHAUFFEMENT	2	Avant l'effort
+SPORT	ENTRAINEMENT	1	Préparation
+SPORT	STAGE	2	Camp d'entraînement
+SPORT	SEANCE	1	... d'entraînement
+SPORT	SERIE	1	Répétitions|Qualification
+SPORT	EXPLOIT	1	Performance remarquable
+SPORT	FAIRPLAY	2	Esprit sportif
+SPORT	CHAMPIONNE	1	Gagnante du titre
+SPORT	FINALISTE	2	Joueur en finale
+SPORT	VAINQUEUR	1	Gagnant
+SPORT	PERDANT	1	Battu
+SPORT	OUTSIDER	2	Concurrent inattendu
+SPORT	FAVORI	1	Donné gagnant
+SPORT	LEADER	2	En tête
+SPORT	DERNIER	1	Lanterne rouge
+SPORT	LANTERNE	2	... rouge
+SPORT	REVANCHE	2	Match retour
+SPORT	RETOUR	1	Match ...
+SPORT	ALLER	1	Match ...
+SPORT	AUX	2	Tirs ... buts
+SPORT	PROLONGATION	2	Temps additionnel
+SPORT	MITEMPS	2	Pause du match
+SPORT	PAUSE	1	Temps mort
+SPORT	SIFFLER	1	Ce que fait l'arbitre
+SPORT	TIMEOUT	3	Temps mort
+SPORT	CHAMP	1	Terrain
+SPORT	DUATHLON	3	Course et vélo
+SPORT	TRIATHLON	2	Nage, vélo, course
+SPORT	IRONMAN	2	Triathlon extrême
+SPORT	ENJEU	2	Ce qui se joue
+SPORT	EQUIPIER	2	Coéquipier
+SPORT	ADVERSAIRE	1	Celui d'en face
+SPORT	BAREME	3	Grille de notes
+SPORT	SAUTEUR	2	Spécialiste du saut
+SPORT	PLONGEUR	2	Il saute du plongeoir
+SPORT	PERCHISTE	3	Sauteur à la perche
+SPORT	GYMNASTE	2	Il fait des saltos
+SPORT	CYCLISTE	1	Il pédale
+SPORT	SKIPPEUR	3	Barreur de course au large
+SPORT	NAVIGUER	2	Faire de la voile
+SPORT	ROLLERS	2	Patins à roulettes
+SPORT	PAINTBALL	3	Combat à billes de peinture
+SPORT	LASER	2	... game
+SPORT	ESPORT	2	Compétition de jeux vidéo
+SPORT	GAMER	2	Joueur de jeux vidéo
+SPORT	ROQUE	3	Coup d'échecs
+SPORT	DAMES	2	Jeu de pions
+SPORT	FLIPPER	2	Billard électrique
+SPORT	BABYFOOT	2	Foot de table
+SPORT	KICK	3	...-boxing
+SPORT	MMA	2	Arts martiaux mixtes
+SPORT	CATCH	2	Lutte spectacle
+SPORT	CLE	2	Prise de lutte
+SPORT	IPPON	3	Point parfait au judo
+SPORT	RINER	2	Teddy, géant du judo
+SPORT	ENTORSE	2	Cheville tordue
+SPORT	ATTELLE	3	Maintien de blessure
+SPORT	KINE	2	Il soigne les sportifs
+SPORT	SOIGNEUR	3	Il masse les coureurs
+SPORT	MASSAGE	2	Après l'effort
+SPORT	POCHE	3	... de glace
+SPORT	GOURDE	2	Bouteille du coureur
+SPORT	BIDON	2	Gourde du cycliste
+SPORT	RAVITO	3	Ravitaillement familier
+SPORT	BANANE	2	Fruit du sportif
+SPORT	GEL	2	Énergie en tube
+SPORT	POULS	2	Battement de cœur
+SPORT	MONTRE	2	... GPS du coureur
+SPORT	PAS	1	10 000 par jour
+SPORT	FOULEE	2	Pas de course
+SPORT	ALLURE	2	Rythme de course
+SPORT	KM	1	Kilomètre (abr.)
+SPORT	METRE	1	Unité de piste
+SPORT	CENT	1	... mètres
+SPORT	MILLE	2	Course d'un mile
+SPORT	MILE	3	1 609 mètres
+SPORT	ENVOI	2	Coup d'...
+SPORT	EPREUVE	1	Compétition
+SPORT	MANCHE	1	Partie d'une course
+SPORT	QUALIF	2	Qualification familier
+SPORT	REPECHAGE	3	Seconde chance
+SPORT	FORFAIT	2	Abandon avant le match
+SPORT	ABANDON	2	Arrêt de course
+SPORT	SUSPENDU	2	Interdit de jouer
+SPORT	AMENDE	2	Sanction financière
+CUISINE	BAGUETTE	1	Pain long
+CUISINE	QUIGNON	3	Bout de pain
+CUISINE	TARTINE	1	Pain beurré
+CUISINE	TOAST	1	Pain grillé
+CUISINE	BRIOCHE	1	Viennoiserie moelleuse
+CUISINE	CROISSANT	1	Viennoiserie en croissant
+CUISINE	PAINS	2	... au chocolat
+CUISINE	CHOCOLAT	1	Douceur au cacao
+CUISINE	CONFITURE	1	Fruits cuits au sucre
+CUISINE	GELEE	2	Confiture translucide
+CUISINE	COMPOTE	1	Fruits cuits écrasés
+CUISINE	NUTELLA	2	Pâte à tartiner célèbre
+CUISINE	YAOURT	1	Lait fermenté
+CUISINE	FROMAGE	1	Il conclut le repas
+CUISINE	CANTAL	2	Fromage d'Auvergne
+CUISINE	EMMENTAL	2	Fromage à trous
+CUISINE	GRUYERE	2	Fromage suisse
+CUISINE	ROQUEFORT	2	Fromage bleu de brebis
+CUISINE	BLEU	1	Fromage persillé
+CUISINE	CHEVRE	1	Fromage de bique
+CUISINE	MOZZA	2	Mozzarella familière
+CUISINE	RICOTTA	2	Fromage frais italien
+CUISINE	PARMESAN	2	Fromage râpé italien
+CUISINE	MUNSTER	2	Fromage alsacien
+CUISINE	REBLOCHON	2	Fromage de la tartiflette
+CUISINE	RACLETTE	1	Fromage fondu savoyard
+CUISINE	FONDUE	1	Plat au caquelon
+CUISINE	TOMME	2	Fromage de Savoie
+CUISINE	MORBIER	3	Fromage à raie noire
+CUISINE	MAROILLES	3	Fromage du Nord
+CUISINE	OEUFS	1	... brouillés
+CUISINE	JAUNE	1	Cœur de l'œuf
+CUISINE	BLANC	1	... en neige|... de poulet|Vin ...
+CUISINE	COQUE	1	Œuf à la ...
+CUISINE	MOLLET	2	Œuf à peine cuit
+CUISINE	POCHE	2	Œuf cuit sans coquille
+CUISINE	VIANDE	1	Steak ou rôti
+CUISINE	BOEUF	1	Viande rouge
+CUISINE	PORC	1	Viande du cochon
+CUISINE	MOUTON	1	Gigot de ...
+CUISINE	POULET	1	Volaille rôtie
+CUISINE	DINDE	1	Volaille de Noël
+CUISINE	LAPIN	1	Viande à la moutarde
+CUISINE	BIFTECK	2	Steak
+CUISINE	GIGOT	1	Cuisse d'agneau
+CUISINE	COTE	1	... de bœuf
+CUISINE	COTELETTE	2	Petite côte
+CUISINE	ESCALOPE	2	Tranche de veau
+CUISINE	FILET	1	Morceau tendre|... d'huile
+CUISINE	PAVE	2	Morceau épais de bœuf
+CUISINE	ONGLET	3	Pièce de bœuf
+CUISINE	BAVETTE	2	Pièce de bœuf
+CUISINE	MAGRET	2	Filet de canard
+CUISINE	CONFIT	2	... de canard
+CUISINE	CUISSE	1	Morceau de volaille
+CUISINE	AILE	1	Morceau de poulet
+CUISINE	JAMBON	1	Charcuterie de porc
+CUISINE	LARDON	1	Petit morceau de lard
+CUISINE	LARD	1	Gras de porc
+CUISINE	BACON	1	Lard fumé
+CUISINE	SAUCISSE	1	Grillée au barbecue
+CUISINE	SAUCISSON	1	Charcuterie sèche
+CUISINE	RILLETTES	2	Charcuterie du Mans
+CUISINE	BOUDIN	2	Noir ou blanc
+CUISINE	ANDOUILLE	3	Charcuterie de Vire
+CUISINE	MERGUEZ	2	Saucisse épicée
+CUISINE	CHIPOLATA	2	Saucisse fine
+CUISINE	HOTDOG	2	Saucisse en pain
+CUISINE	NUGGET	2	Bouchée de poulet pané
+CUISINE	POISSON	1	Il vit dans l'eau
+CUISINE	SAUMON	1	Poisson rose
+CUISINE	SARDINE	1	Petit poisson en boîte
+CUISINE	MAQUEREAU	2	Poisson rayé
+CUISINE	CABILLAUD	2	Morue fraîche
+CUISINE	MORUE	2	Cabillaud salé
+CUISINE	COLIN	2	Poisson blanc
+CUISINE	TRUITE	1	Poisson de rivière
+CUISINE	DORADE	2	Poisson grillé
+CUISINE	LOTTE	2	Poisson à grosse tête
+CUISINE	ANCHOIS	2	Petit poisson salé
+CUISINE	HARENG	2	Poisson fumé
+CUISINE	SURIMI	2	Bâtonnet de poisson
+CUISINE	CREVETTE	1	Petit crustacé rose
+CUISINE	HOMARD	2	Crustacé de luxe
+CUISINE	LANGOUSTE	3	Crustacé sans pinces
+CUISINE	CRABE	1	Il marche de côté
+CUISINE	MOULES	1	... frites
+CUISINE	HUITRE	1	Elle se gobe
+CUISINE	COQUILLE	2	... Saint-Jacques
+CUISINE	CALAMAR	2	Frit en beignets
+CUISINE	POULPE	2	Pieuvre cuisinée
+CUISINE	SEICHE	3	Céphalopode à encre
+CUISINE	BULOT	3	Petit escargot de mer
+CUISINE	ESCARGOT	1	Spécialité de Bourgogne
+CUISINE	CUISSES	2	... de grenouille
+CUISINE	LEGUME	1	Il pousse au potager
+CUISINE	BETTERAVE	2	Légume rouge
+CUISINE	BROCOLI	1	Petit arbre vert
+CUISINE	EPINARD	2	Légume de Popeye
+CUISINE	EPINARDS	2	Feuilles de Popeye
+CUISINE	LAITUE	1	Salade
+CUISINE	MACHE	2	Petite salade
+CUISINE	ROQUETTE	2	Salade poivrée
+CUISINE	ENDIVE	1	Chicon
+CUISINE	CHICON	3	Endive du Nord
+CUISINE	CELERI	2	Légume branche
+CUISINE	FENOUIL	2	Légume anisé
+CUISINE	ARTICHAUT	2	Légume à feuilles
+CUISINE	ASPERGE	2	Pousse blanche ou verte
+CUISINE	CONCOMBRE	1	Légume vert allongé
+CUISINE	AUBERGINE	1	Légume violet
+CUISINE	POIVRON	1	Rouge, vert ou jaune
+CUISINE	PIMENT	1	Il pique
+CUISINE	COURGE	2	Potiron
+CUISINE	POTIRON	1	Grosse courge orange
+CUISINE	CITROUILLE	1	Courge d'Halloween
+CUISINE	MAIS	1	Épi jaune
+CUISINE	FLAGEOLET	3	Haricot vert pâle
+CUISINE	FEVE	2	Légume ou galette|Cachée dans la galette
+CUISINE	SOJA	1	Graine asiatique|Sauce ...
+CUISINE	TOFU	1	Pâté de soja
+CUISINE	PATATE	1	Pomme de terre
+CUISINE	CHIPS	1	Rondelles croustillantes
+CUISINE	ECHALOTE	2	Petit oignon
+CUISINE	CIBOULETTE	2	Herbe fine
+CUISINE	SAUGE	2	Herbe aromatique
+CUISINE	MENTHE	1	Herbe fraîche
+CUISINE	ESTRAGON	3	Herbe de la béarnaise
+CUISINE	CORIANDRE	2	Herbe asiatique
+CUISINE	ORIGAN	2	Herbe de la pizza
+CUISINE	CERFEUIL	3	Herbe fine
+CUISINE	HERBES	1	... de Provence
+CUISINE	EPICES	1	Poivre, cumin...
+CUISINE	CUMIN	2	Épice orientale
+CUISINE	CURCUMA	2	Épice jaune
+CUISINE	PAPRIKA	2	Épice rouge|Piment en poudre
+CUISINE	MUSCADE	2	Noix râpée
+CUISINE	GINGEMBRE	2	Racine piquante
+CUISINE	CLOU	2	... de girofle
+CUISINE	GIROFLE	3	Clou de ...
+CUISINE	ANIS	2	Saveur du pastis
+CUISINE	BADIANE	3	Anis étoilé
+CUISINE	HARISSA	2	Pâte pimentée
+CUISINE	WASABI	2	Moutarde japonaise
+CUISINE	MAYONNAISE	1	Sauce aux œufs
+CUISINE	VINAIGRETTE	1	Sauce de salade
+CUISINE	VINAIGRE	1	Il est acide
+CUISINE	CAPRE	3	Bouton confit
+CUISINE	BEARNAISE	2	Sauce à l'estragon
+CUISINE	BECHAMEL	2	Sauce blanche
+CUISINE	TAPENADE	2	Purée d'olives
+CUISINE	HOUMOUS	2	Purée de pois chiches
+CUISINE	GUACAMOLE	2	Purée d'avocat
+CUISINE	SALSA	2	Sauce mexicaine
+CUISINE	FRUIT	1	Pomme ou poire
+CUISINE	PECHE	1	Fruit duveteux
+CUISINE	PRUNE	1	Fruit violet
+CUISINE	FRAMBOISE	1	Petit fruit rouge
+CUISINE	MURE	1	Fruit de la ronce
+CUISINE	MYRTILLE	2	Petit fruit bleu
+CUISINE	CASSIS	2	Petit fruit noir
+CUISINE	GROSEILLE	2	Petit fruit acide
+CUISINE	BANANE	1	Fruit jaune courbé
+CUISINE	ANANAS	1	Fruit tropical
+CUISINE	MANGUE	1	Fruit tropical
+CUISINE	PAPAYE	2	Fruit tropical
+CUISINE	LITCHI	2	Fruit asiatique
+CUISINE	CLEMENTINE	1	Petit agrume
+CUISINE	MANDARINE	1	Petit agrume
+CUISINE	PAMPLEMOUSSE	2	Gros agrume
+CUISINE	PASTEQUE	1	Gros fruit rouge
+CUISINE	PISTACHE	1	Fruit à coque vert
+CUISINE	CHATAIGNE	1	Marron
+CUISINE	MARRON	1	... glacé
+CUISINE	CACAHUETE	1	Arachide
+CUISINE	COCO	1	Noix de ...|Lait de ...
+CUISINE	AVOCAT	1	Fruit du guacamole
+CUISINE	SPAGHETTI	1	Pâtes longues
+CUISINE	TAGLIATELLE	2	Pâtes plates
+CUISINE	PENNE	2	Pâtes tubes
+CUISINE	LASAGNE	1	Plat en couches
+CUISINE	RAVIOLI	1	Pâtes farcies
+CUISINE	GNOCCHI	2	Petites boulettes de pomme de terre
+CUISINE	NOUILLE	1	Pâte asiatique
+CUISINE	NOUILLES	1	Pâtes longues
+CUISINE	SEMOULE	1	Grain du couscous
+CUISINE	COUSCOUS	1	Plat du Maghreb
+CUISINE	BLE	1	Céréale du pain
+CUISINE	LEVAIN	2	Pâte fermentée
+CUISINE	FEUILLETE	2	Pâte à couches
+CUISINE	BRISEE	2	Pâte ...
+CUISINE	SABLEE	2	Pâte ...
+CUISINE	QUINOA	2	Graine des Andes
+CUISINE	AVOINE	2	Flocons du porridge
+CUISINE	MUESLI	2	Céréales du matin
+CUISINE	CEREALE	1	Grain
+CUISINE	CALZONE	2	Pizza pliée
+CUISINE	TOURTE	2	Tarte couverte
+CUISINE	GALETTE	1	Crêpe de sarrasin|... des rois
+CUISINE	GAUFRE	1	Pâte quadrillée
+CUISINE	BEIGNET	1	Pâte frite
+CUISINE	SANDWICH	1	Casse-croûte
+CUISINE	PANINI	1	Sandwich chaud
+CUISINE	WRAP	2	Galette roulée
+CUISINE	TACOS	1	Spécialité mexicaine
+CUISINE	BURRITO	2	Galette mexicaine roulée
+CUISINE	MAKI	1	Sushi roulé
+CUISINE	SASHIMI	2	Poisson cru japonais
+CUISINE	RAMEN	2	Soupe de nouilles
+CUISINE	SAMOSSA	3	Beignet triangulaire
+CUISINE	VELOUTE	2	Soupe onctueuse
+CUISINE	GASPACHO	2	Soupe froide espagnole
+CUISINE	BORTSCH	3	Soupe à la betterave
+CUISINE	MINESTRONE	3	Soupe italienne
+CUISINE	CIVET	3	Ragoût au vin
+CUISINE	POTEE	3	Plat au chou
+CUISINE	CASSOULET	1	Plat aux haricots
+CUISINE	CHOUCROUTE	1	Plat alsacien
+CUISINE	TARTIFLETTE	1	Plat savoyard
+CUISINE	BLANQUETTE	2	... de veau
+CUISINE	BOURGUIGNON	2	Bœuf ...
+CUISINE	POTAUFEU	2	Bœuf bouilli
+CUISINE	HACHIS	2	... parmentier
+CUISINE	PARMENTIER	2	Hachis ...
+CUISINE	PISTOU	2	Soupe au ...
+CUISINE	BOUILLABAISSE	3	Soupe marseillaise
+CUISINE	NICOISE	2	Salade ...
+CUISINE	CESAR	2	Salade ...
+CUISINE	TABOULE	1	Salade de semoule
+CUISINE	CRUDITES	2	Légumes crus
+CUISINE	FALAFEL	2	Boulette de pois chiches
+CUISINE	CHILI	2	... con carne|Piment
+CUISINE	CARNE	3	Chili con ...
+CUISINE	FAJITAS	2	Plat tex-mex
+CUISINE	TATAKI	3	Viande saisie japonaise
+CUISINE	TARTARE	2	Viande crue hachée
+CUISINE	CARPACCIO	2	Fines tranches crues
+CUISINE	MERINGUE	2	Blancs sucrés cuits
+CUISINE	MADELEINE	1	Gâteau de Proust
+CUISINE	FINANCIER	2	Petit gâteau aux amandes
+CUISINE	CANNELE	2	Gâteau bordelais
+CUISINE	FONDANT	1	... au chocolat
+CUISINE	BROWNIE	1	Gâteau chocolaté
+CUISINE	COOKIE	1	Biscuit aux pépites
+CUISINE	MUFFIN	1	Petit gâteau
+CUISINE	CUPCAKE	2	Gâteau décoré
+CUISINE	DONUT	1	Beignet en anneau
+CUISINE	TIRAMISU	1	Dessert italien au café
+CUISINE	PANNA	2	... cotta
+CUISINE	COTTA	2	Panna ...
+CUISINE	CRUMBLE	1	Dessert croustillant
+CUISINE	CHARLOTTE	2	Dessert aux biscuits
+CUISINE	SOUFFLE	2	Il retombe vite
+CUISINE	PROFITEROLE	2	Chou au chocolat chaud
+CUISINE	MILLEFEUILLE	2	Pâtisserie feuilletée
+CUISINE	OPERA	2	Gâteau au café
+CUISINE	PARIS	2	...-brest
+CUISINE	SAVARIN	3	Gâteau en couronne
+CUISINE	KOUIGN	3	... amann
+CUISINE	FAR	2	... breton
+CUISINE	BUCHE	1	Gâteau de Noël
+CUISINE	CORNET	1	Pour la glace
+CUISINE	BOULE	1	... de glace
+CUISINE	BISCUIT	1	Gâteau sec
+CUISINE	GAUFRETTE	2	Biscuit croustillant
+CUISINE	BONBON	1	Friandise
+CUISINE	SUCETTE	1	Bonbon à bâton
+CUISINE	GUIMAUVE	2	Bonbon moelleux
+CUISINE	REGLISSE	2	Bonbon noir
+CUISINE	DRAGEE	2	Amande sucrée
+CUISINE	CALISSON	3	Spécialité d'Aix
+CUISINE	BERLINGOT	3	Bonbon de Carpentras
+CUISINE	TRUFFE	2	Champignon noir
+CUISINE	CEPE	2	Champignon des bois
+CUISINE	GIROLLE	3	Champignon jaune
+CUISINE	MORILLE	3	Champignon alvéolé
+CUISINE	CHAMPIGNON	1	Il pousse en forêt
+CUISINE	TISANE	1	Infusion de plantes
+CUISINE	INFUSION	2	Boisson chaude
+CUISINE	EXPRESSO	1	Café serré
+CUISINE	LATTE	2	Café au lait
+CUISINE	CAPPUCCINO	2	Café mousseux
+CUISINE	MOKA	2	Café d'Arabie
+CUISINE	SODA	1	Boisson gazeuse
+CUISINE	LIMONADE	1	Boisson pétillante
+CUISINE	ROSE	1	Vin de l'été
+CUISINE	ROUGE	1	Vin ...
+CUISINE	CHAMPAGNE	1	Vin à bulles
+CUISINE	BIERE	1	Boisson houblonnée
+CUISINE	HOUBLON	2	Il parfume la bière
+CUISINE	APERO	1	Apéritif
+CUISINE	APERITIF	1	Avant le repas
+CUISINE	DIGESTIF	2	Après le repas
+CUISINE	PASTIS	2	Apéritif anisé
+CUISINE	COCKTAIL	1	Mélange de boissons
+CUISINE	MOJITO	2	Cocktail à la menthe
+CUISINE	SANGRIA	2	Boisson espagnole
+CUISINE	KIR	2	Vin blanc et cassis
+CUISINE	COGNAC	2	Eau-de-vie charentaise
+CUISINE	CALVA	3	Eau-de-vie normande
+CUISINE	SOMMELIER	2	Expert en vins
+CUISINE	CAVE	1	Elle abrite le vin
+CUISINE	CEPAGE	3	Variété de vigne
+CUISINE	MILLESIME	3	Année d'un vin
+CUISINE	CUISINE	1	Pièce des fourneaux
+CUISINE	CUISINER	1	Préparer à manger
+CUISINE	CUISTOT	2	Cuisinier familier
+CUISINE	CUISINIER	1	Il prépare les plats
+CUISINE	COMMIS	2	Aide en cuisine
+CUISINE	BRIGADE	3	Équipe de cuisine
+CUISINE	PATISSIER	1	Il fait des gâteaux
+CUISINE	BOULANGER	1	Il fait le pain
+CUISINE	BOUCHER	1	Il vend la viande
+CUISINE	TRAITEUR	2	Il livre des plats|Plats à emporter
+CUISINE	FOURNEAU	2	Cuisinière
+CUISINE	PLAQUE	1	... de cuisson
+CUISINE	MICROONDES	2	Four rapide
+CUISINE	FRIGO	1	Réfrigérateur
+CUISINE	CONGEL	2	Congélateur familier
+CUISINE	CASSEROLE	1	Ustensile à manche
+CUISINE	MARMITE	1	Grande casserole
+CUISINE	COCOTTE	1	Faitout
+CUISINE	FAITOUT	3	Grande marmite
+CUISINE	CAQUELON	3	Pour la fondue
+CUISINE	SPATULE	2	Ustensile plat
+CUISINE	ECUMOIRE	3	Louche percée
+CUISINE	PASSOIRE	1	Pour égoutter
+CUISINE	ROULEAU	1	... à pâtisserie
+CUISINE	RAPE	1	Pour le fromage
+CUISINE	MIXEUR	1	Il broie
+CUISINE	BLENDER	2	Mixeur à smoothies
+CUISINE	ROBOT	1	... ménager
+CUISINE	BALANCE	1	Pour peser
+CUISINE	COUTEAU	1	Pour trancher
+CUISINE	PLANCHE	1	... à découper
+CUISINE	EPLUCHEUR	2	Économe
+CUISINE	ECONOME	2	Il épluche
+CUISINE	CISEAUX	1	Pour couper
+CUISINE	ASSIETTE	1	On mange dedans
+CUISINE	FOURCHETTE	1	Couvert à dents
+CUISINE	CUILLERE	1	Pour la soupe
+CUISINE	VERRE	1	Pour boire
+CUISINE	TASSE	1	Pour le café
+CUISINE	CARAFE	1	Pour l'eau
+CUISINE	NAPPE	1	Elle couvre la table
+CUISINE	SERVIETTE	1	On s'essuie la bouche
+CUISINE	COUVERT	1	Mettre le ...
+CUISINE	CUIRE	1	Passer au feu
+CUISINE	CUISSON	1	Saignant ou à point
+CUISINE	BOUILLIR	1	Chauffer à 100 °C
+CUISINE	GRILLER	1	Cuire sur le gril
+CUISINE	ROTIR	1	Cuire au four
+CUISINE	SAISIR	2	Cuire vivement
+CUISINE	FLAMBER	2	Arroser d'alcool en feu
+CUISINE	POCHER	2	Cuire dans un liquide
+CUISINE	BRAISER	3	Cuire à l'étouffée
+CUISINE	VAPEUR	1	Cuisson douce
+CUISINE	GRATINER	2	Dorer au four
+CUISINE	PANER	2	Enrober de chapelure
+CUISINE	FARCIR	2	Garnir l'intérieur
+CUISINE	EMINCER	2	Couper en lamelles
+CUISINE	EPLUCHER	1	Ôter la peau
+CUISINE	PELER	1	Éplucher
+CUISINE	MIXER	1	Passer au mixeur
+CUISINE	BATTRE	1	Fouetter
+CUISINE	FOUETTER	1	Battre vivement
+CUISINE	ETALER	1	Aplatir la pâte
+CUISINE	TAMISER	2	Passer au tamis
+CUISINE	SALER	1	Assaisonner
+CUISINE	POIVRER	1	Ajouter du poivre
+CUISINE	SUCRER	1	Ajouter du sucre
+CUISINE	GOUTER	1	Collation de 16 h
+CUISINE	DEJEUNER	1	Repas de midi
+CUISINE	DINER	1	Repas du soir
+CUISINE	SOUPER	2	Repas tardif
+CUISINE	BRUNCH	1	Repas du dimanche matin
+CUISINE	PETIT	1	...-déjeuner
+CUISINE	REPAS	1	Moment à table
+CUISINE	CARTE	1	Liste des plats
+CUISINE	RECETTE	1	Mode de préparation
+CUISINE	INGREDIENT	2	Composant de recette
+CUISINE	PORTION	2	Part
+CUISINE	PART	1	Morceau de gâteau
+CUISINE	DOSE	2	Quantité
+CUISINE	PINCEE	2	... de sel
+CUISINE	GOUSSE	2	... d'ail
+CUISINE	BOUQUET	2	... garni
+CUISINE	ZESTE	2	Écorce d'agrume
+CUISINE	SAVEUR	1	Goût
+CUISINE	GOUT	1	Sens de la saveur
+CUISINE	UMAMI	3	Cinquième saveur
+CUISINE	DELICE	1	Régal
+CUISINE	REGAL	1	Délice
+CUISINE	MIAM	1	Cri du gourmand
+CUISINE	GOURMAND	1	Il aime manger
+CUISINE	GOURMET	2	Fin palais
+CUISINE	FESTIN	2	Grand repas
+CUISINE	BANQUET	2	Repas de fête
+CUISINE	PIQUE	1	...-nique
+CUISINE	NIQUE	2	Pique-...
+CUISINE	BARBECUE	1	Grillade d'été
+CUISINE	GRILL	2	Gril
+CUISINE	PLANCHA	2	Plaque de cuisson
+CUISINE	RESTO	1	Restaurant
+CUISINE	BISTROT	1	Petit restaurant
+CUISINE	BRASSERIE	2	Café-restaurant
+CUISINE	CANTINE	1	Restaurant scolaire
+CUISINE	SNACK	2	Restauration rapide
+CUISINE	SERVEUR	1	Il apporte les plats
+CUISINE	ADDITION	1	Note du restaurant
+CUISINE	POURBOIRE	1	Petit supplément
+CUISINE	ETOILE	2	Michelin en donne
+CUISINE	MICHELIN	2	Guide des étoiles
+CUISINE	GUIDE	2	... gastronomique
+CUISINE	TOP	2	... Chef
+CUISINE	BOCUSE	2	Paul, chef lyonnais
+CUISINE	ESCOFFIER	3	Auguste, roi des cuisiniers
+CUISINE	DUCASSE	3	Alain, chef étoilé
+CUISINE	ROBUCHON	3	Joël, chef étoilé
+CUISINE	VATEL	3	Maître d'hôtel de Chantilly
+CUISINE	LENOTRE	3	Gaston, pâtissier
+CUISINE	HERME	3	Pierre, roi du macaron
+CUISINE	BIO	1	Agriculture biologique
+CUISINE	VEGAN	1	Sans produit animal
+CUISINE	VEGE	1	Végétarien familier
+CUISINE	GLUTEN	2	Protéine du blé
+CUISINE	LACTOSE	2	Sucre du lait
+CUISINE	CALORIE	2	Unité d'énergie
+CUISINE	REGIME	1	Diète
+CUISINE	VITAMINE	1	Nutriment essentiel
+CUISINE	PROTEINE	2	Nutriment des muscles
+CUISINE	FIBRE	2	Bonne pour le transit
+CUISINE	DAL	3	Plat indien de lentilles
+CUISINE	NAAN	2	Pain indien
+CUISINE	PITA	2	Pain plat grec
+CUISINE	BAGEL	2	Pain en anneau
+CUISINE	BAO	3	Brioche vapeur asiatique
+CUISINE	DIMSUM	3	Bouchées vapeur
+CUISINE	SOBA	3	Nouille de sarrasin
+CUISINE	UDON	3	Grosse nouille japonaise
+CUISINE	MISO	2	Soupe japonaise
+CUISINE	POKE	2	... bowl hawaïen
+CUISINE	BOWL	2	Plat en bol
+CUISINE	CHORIZO	2	Saucisson épicé espagnol
+CUISINE	OUZO	3	Apéritif grec
+CUISINE	SAKE	2	Alcool de riz
+CUISINE	CARAMBAR	2	Bonbon à blagues
+CUISINE	PAINDEPICE	3	Gâteau au miel
+CUISINE	SPECULOOS	2	Biscuit à la cannelle
+CUISINE	PALMIER	2	Biscuit feuilleté
+CUISINE	TUILE	2	Biscuit fin courbé
+CUISINE	ROCHER	2	... coco
+CUISINE	BUGNE	3	Beignet lyonnais
+CUISINE	CHURROS	2	Beignets espagnols
+CUISINE	PASTEL	3	... de nata
+CUISINE	NATA	3	Pastel de ...
+CUISINE	CREMET	3	Fromage frais d'Anjou
+CUISINE	FAISSELLE	3	Fromage blanc égoutté
+CUISINE	CAILLE	2	Petit oiseau rôti
+CUISINE	PIGEON	2	Volaille de luxe
+CUISINE	OIE	1	Foie gras d'...
+CUISINE	FOIE	1	... gras
+CUISINE	GRAS	1	Foie ...
+CUISINE	CHAPON	3	Volaille de fête
+CUISINE	PINTADE	2	Volaille tachetée
+CUISINE	GIBIER	2	Viande de chasse
+CUISINE	SANGLIER	2	Gibier des bois
+CUISINE	CERF	2	Gibier noble
+CUISINE	CHEVREUIL	3	Gibier rôti
+CUISINE	ABAT	3	Rognon ou foie
+CUISINE	ROGNON	3	Abat de veau
+CUISINE	TRIPES	3	... à la mode de Caen
+CUISINE	OS	1	... à moelle
+CUISINE	MOELLE	3	Os à ...
+CUISINE	GRAISSE	2	Matière grasse
+CUISINE	SAINDOUX	3	Graisse de porc
+CUISINE	MARGARINE	2	Beurre végétal
+CUISINE	TOURNESOL	2	Huile de ...
+CUISINE	COLZA	2	Huile de ...
+CUISINE	SESAME	2	Graine du pain burger
+CUISINE	LIN	3	Graine oméga-3
+CUISINE	PAVOT	3	Graine bleue
+CUISINE	CHIA	3	Graine à la mode
+CUISINE	NORI	3	Algue des makis
+CUISINE	ALGUE	2	Plante marine comestible
+CUISINE	CITRONNELLE	3	Herbe thaïe
+CUISINE	TAPIOCA	3	Perles de manioc
+CUISINE	MANIOC	3	Racine tropicale
+CUISINE	IGNAME	3	Tubercule africain
+CUISINE	PLANTAIN	3	Banane à cuire
+CUISINE	YUZU	3	Agrume japonais
+CUISINE	KAKI	2	Fruit orange d'automne
+CUISINE	COING	2	Fruit de la pâte de ...
+CUISINE	GRENADE	2	Fruit à grains rouges
+CUISINE	LIME	2	Citron vert
+CUISINE	MIRABELLE	2	Prune de Lorraine
+CUISINE	QUETSCHE	3	Prune d'Alsace
+CUISINE	REINE	2	...-claude
+CUISINE	NECTAR	2	Jus épais
+CUISINE	SMOOTHIE	1	Fruits mixés
+CUISINE	MILKSHAKE	2	Lait frappé
+CUISINE	GRANITE	3	Glace pilée
+CUISINE	SUNDAE	3	Coupe glacée
+CULTURE	HISTOIRE	1	Étude du passé
+CULTURE	EPOQUE	1	Période
+CULTURE	ROYAUME	1	Pays d'un roi
+CULTURE	PRINCE	1	Fils du roi|Petit ... de Saint-Exupéry
+CULTURE	PRINCESSE	1	Fille du roi
+CULTURE	DAUPHIN	2	Héritier du trône
+CULTURE	SACRE	2	Couronnement
+CULTURE	DYNASTIE	2	Lignée de rois
+CULTURE	CAPET	3	Hugues, premier Capétien
+CULTURE	CLOVIS	2	Roi des Francs baptisé
+CULTURE	CHARLEMAGNE	2	Empereur d'Occident
+CULTURE	LOUIS	1	Prénom de dix-huit rois
+CULTURE	NAPOLEON	1	Empereur des Français
+CULTURE	BONAPARTE	2	Napoléon
+CULTURE	JOSEPHINE	2	Épouse de Napoléon
+CULTURE	AUSTERLITZ	3	Victoire de 1805
+CULTURE	HELENE	2	Sainte-..., dernier exil|Belle de Troie
+CULTURE	VERSAILLES	1	Château du Roi-Soleil
+CULTURE	SOLEIL	1	Roi-...|Notre étoile
+CULTURE	TERREUR	2	Période de 1793
+CULTURE	GUILLOTINE	2	Machine de la Terreur
+CULTURE	SANSCULOTTE	3	Révolutionnaire
+CULTURE	MARAT	3	Assassiné dans sa baignoire
+CULTURE	DANTON	3	Révolutionnaire guillotiné
+CULTURE	ROBESPIERRE	3	L'Incorruptible
+CULTURE	REPUBLIQUE	1	Régime de la France
+CULTURE	MARIANNE	1	Symbole de la République
+CULTURE	DEVISE	2	Liberté, égalité, fraternité
+CULTURE	LIBERTE	1	Premier mot de la devise
+CULTURE	EGALITE	1	Deuxième mot de la devise
+CULTURE	FRATERNITE	2	Troisième mot de la devise
+CULTURE	HYMNE	1	La Marseillaise en est un
+CULTURE	DRAPEAU	1	Bleu, blanc, rouge
+CULTURE	TRICOLORE	2	Drapeau français
+CULTURE	VERCINGETORIX	3	Chef gaulois
+CULTURE	ALESIA	2	Défaite gauloise
+CULTURE	ROMAIN	1	Citoyen de Rome
+CULTURE	EMPEREUR	1	Chef d'un empire
+CULTURE	NERON	2	Incendiaire de Rome
+CULTURE	AUGUSTE	2	Premier empereur romain
+CULTURE	CICERON	3	Orateur romain
+CULTURE	LEGION	2	Armée romaine
+CULTURE	COLISEE	2	Arène de Rome
+CULTURE	GRECE	1	Berceau de la démocratie
+CULTURE	ATHENES	2	Cité de Périclès
+CULTURE	SPARTE	2	Cité guerrière
+CULTURE	AGORA	2	Place grecque
+CULTURE	TEMPLE	1	Lieu de culte antique
+CULTURE	HERMES	2	Messager des dieux
+CULTURE	POSEIDON	2	Dieu des mers grec
+CULTURE	HADES	2	Dieu des Enfers
+CULTURE	APHRODITE	2	Déesse de l'amour
+CULTURE	HERCULE	1	Héros aux douze travaux
+CULTURE	ACHILLE	2	Héros au talon fragile
+CULTURE	HOMERE	2	Auteur de l'Iliade
+CULTURE	ILIADE	2	Épopée d'Homère
+CULTURE	ODYSSEE	2	Voyage d'Ulysse
+CULTURE	MEDUSE	2	Gorgone pétrifiante
+CULTURE	MINOTAURE	2	Monstre du labyrinthe
+CULTURE	ICARE	2	Il vola trop près du soleil
+CULTURE	PANDORE	2	Boîte des malheurs
+CULTURE	NEPTUNE	2	Dieu des mers romain|Huitième planète
+CULTURE	EGYPTE	1	Pays des pharaons
+CULTURE	NIL	1	Fleuve égyptien
+CULTURE	RAMSES	2	Pharaon célèbre
+CULTURE	CLEOPATRE	2	Reine d'Égypte
+CULTURE	HIEROGLYPHE	2	Écriture égyptienne
+CULTURE	OSIRIS	3	Dieu égyptien des morts
+CULTURE	ANUBIS	3	Dieu à tête de chacal
+CULTURE	EPEE	1	Arme du chevalier
+CULTURE	BOUCLIER	1	Protection du guerrier
+CULTURE	LANCE	1	Arme de joute
+CULTURE	JOUTE	2	Combat de chevaliers
+CULTURE	SEIGNEUR	2	Maître du fief
+CULTURE	ABBAYE	2	Monastère
+CULTURE	CATHEDRALE	1	Grande église
+CULTURE	VITRAIL	2	Verre coloré d'église
+CULTURE	GOTHIQUE	2	Style des cathédrales
+CULTURE	JEANNE	1	... d'Arc
+CULTURE	ARC	1	Jeanne d'...|... de Triomphe
+CULTURE	ORLEANS	2	Ville libérée par Jeanne
+CULTURE	RENAISSANCE	2	Époque de Léonard
+CULTURE	LEONARD	2	... de Vinci
+CULTURE	VINCI	1	Léonard de ...
+CULTURE	JOCONDE	1	Mona Lisa
+CULTURE	MICHELANGE	3	Peintre de la Sixtine
+CULTURE	RAPHAEL	2	Peintre italien
+CULTURE	BOTTICELLI	3	Peintre de Vénus
+CULTURE	GUTENBERG	2	Inventeur de l'imprimerie
+CULTURE	COLOMB	2	Découvreur de l'Amérique
+CULTURE	MAGELLAN	3	Premier tour du monde
+CULTURE	VASCO	3	... de Gama
+CULTURE	CORTES	3	Conquistador du Mexique
+CULTURE	INCA	2	Empire andin
+CULTURE	AZTEQUE	2	Peuple du Mexique
+CULTURE	MAYA	2	Civilisation d'Amérique
+CULTURE	DRAKKAR	2	Bateau viking
+CULTURE	CELTE	2	Peuple ancien
+CULTURE	MENHIR	2	Pierre levée
+CULTURE	DOLMEN	2	Table de pierre
+CULTURE	CARNAC	3	Site des alignements
+CULTURE	LASCAUX	2	Grotte peinte
+CULTURE	PREHISTOIRE	2	Avant l'écriture
+CULTURE	SILEX	2	Pierre taillée
+CULTURE	MAMMOUTH	1	Éléphant laineux
+CULTURE	DINOSAURE	1	Reptile géant disparu
+CULTURE	FOSSILE	2	Trace ancienne
+CULTURE	GUERRE	1	Conflit armé
+CULTURE	PAIX	1	Fin de la guerre
+CULTURE	TRAITE	2	Accord de paix
+CULTURE	ARMISTICE	2	11 novembre
+CULTURE	TRANCHEE	2	Abri de 14-18
+CULTURE	RESISTANCE	2	Lutte contre l'occupant
+CULTURE	GAULLE	2	Général de ...
+CULTURE	GENERAL	1	De Gaulle
+CULTURE	APPEL	2	... du 18 juin
+CULTURE	DEBARQUEMENT	2	6 juin 1944
+CULTURE	NORMANDIE	2	Lieu du Débarquement
+CULTURE	ONU	1	Nations unies
+CULTURE	UNESCO	2	Agence culturelle de l'ONU
+CULTURE	EUROPE	1	Union de pays
+CULTURE	OTAN	2	Alliance atlantique
+CULTURE	PEINTURE	1	Art du tableau
+CULTURE	PEINTRE	1	Artiste du pinceau
+CULTURE	TABLEAU	1	Œuvre peinte
+CULTURE	TOILE	1	Support du peintre
+CULTURE	PINCEAU	1	Outil du peintre
+CULTURE	PALETTE	2	Plaque de couleurs
+CULTURE	CHEVALET	2	Support de toile
+CULTURE	TOILES	2	Œuvres peintes
+CULTURE	FRESQUE	2	Peinture murale
+CULTURE	PORTRAIT	1	Image d'une personne
+CULTURE	PAYSAGE	1	Tableau de nature
+CULTURE	NATURE	2	... morte
+CULTURE	AQUARELLE	2	Peinture à l'eau
+CULTURE	GOUACHE	2	Peinture opaque
+CULTURE	HUILE	2	Peinture à l'...
+CULTURE	CROQUIS	2	Dessin rapide
+CULTURE	ESQUISSE	2	Premier jet
+CULTURE	SCULPTURE	1	Art du sculpteur
+CULTURE	SCULPTEUR	1	Il taille la pierre
+CULTURE	STATUE	1	Œuvre sculptée
+CULTURE	BUSTE	2	Statue à mi-corps
+CULTURE	MARBRE	1	Pierre de sculpteur
+CULTURE	BRONZE	2	Métal de sculpture
+CULTURE	PENSEUR	2	Statue de Rodin
+CULTURE	RENOIR	2	Peintre impressionniste
+CULTURE	DEGAS	2	Peintre des danseuses
+CULTURE	CEZANNE	2	Peintre de la Sainte-Victoire
+CULTURE	GAUGUIN	2	Peintre de Tahiti
+CULTURE	VANGOGH	2	Peintre des Tournesols
+CULTURE	PICASSO	1	Peintre de Guernica
+CULTURE	MATISSE	2	Peintre fauve
+CULTURE	MAGRITTE	3	Ceci n'est pas une pipe
+CULTURE	WARHOL	3	Pape du pop art
+CULTURE	VERMEER	3	Peintre de la Jeune Fille à la perle
+CULTURE	REMBRANDT	3	Peintre de la Ronde de nuit
+CULTURE	KLIMT	3	Peintre du Baiser
+CULTURE	MUNCH	3	Peintre du Cri
+CULTURE	CUBISME	2	Mouvement de Picasso
+CULTURE	FAUVISME	3	Mouvement de Matisse
+CULTURE	POPART	3	Art de Warhol
+CULTURE	MUSEE	1	Il expose des œuvres
+CULTURE	ORSAY	2	Musée parisien
+CULTURE	EXPO	1	Exposition
+CULTURE	GALERIE	2	Lieu d'exposition
+CULTURE	VERNISSAGE	3	Inauguration d'exposition
+CULTURE	CHEF	1	...-d'œuvre|... d'orchestre
+CULTURE	OEUVRE	1	Création
+CULTURE	LITTERATURE	2	Art des lettres
+CULTURE	LIVRE	1	Il se lit
+CULTURE	ROMANCIER	2	Auteur de romans
+CULTURE	NOUVELLE	2	Court récit
+CULTURE	POESIE	1	Art des vers
+CULTURE	POETE	1	Auteur de poèmes
+CULTURE	VERS	1	Ligne de poème
+CULTURE	RIME	1	Son répété en fin de vers
+CULTURE	STROPHE	2	Groupe de vers
+CULTURE	SONNET	2	Poème de 14 vers
+CULTURE	ALEXANDRIN	2	Vers de douze syllabes
+CULTURE	PROSE	2	Contraire de vers
+CULTURE	THEATRE	1	Art de la scène
+CULTURE	PIECE	1	Œuvre de théâtre
+CULTURE	ACTE	1	Partie d'une pièce
+CULTURE	SCENE	1	Partie d'un acte
+CULTURE	TRAGEDIE	2	Pièce qui finit mal
+CULTURE	COMEDIE	1	Pièce qui fait rire
+CULTURE	MOLIERE	1	Auteur de Tartuffe
+CULTURE	TARTUFFE	2	Hypocrite de Molière
+CULTURE	HARPAGON	2	Avare de Molière
+CULTURE	PHEDRE	3	Tragédie de Racine
+CULTURE	CORNEILLE	2	Auteur du Cid
+CULTURE	CID	2	Héros de Corneille
+CULTURE	GAVROCHE	2	Gamin des Misérables
+CULTURE	COSETTE	2	Fillette des Misérables
+CULTURE	VALJEAN	2	Jean, forçat des Misérables
+CULTURE	QUASIMODO	2	Sonneur de Notre-Dame
+CULTURE	GERMINAL	2	Roman de Zola
+CULTURE	BALZAC	2	Auteur de la Comédie humaine
+CULTURE	FLAUBERT	2	Auteur de Madame Bovary
+CULTURE	BOVARY	2	Emma ...
+CULTURE	STENDHAL	3	Auteur du Rouge et le Noir
+CULTURE	DUMAS	2	Auteur des Trois Mousquetaires
+CULTURE	DARTAGNAN	2	Mousquetaire gascon
+CULTURE	ATHOS	2	Mousquetaire
+CULTURE	PORTHOS	2	Mousquetaire
+CULTURE	ARAMIS	2	Mousquetaire
+CULTURE	VERNE	2	Jules des Voyages extraordinaires
+CULTURE	NEMO	2	Capitaine du Nautilus
+CULTURE	NAUTILUS	2	Sous-marin de Jules Verne
+CULTURE	PROUST	2	Auteur de la Recherche
+CULTURE	SARTRE	2	Philosophe existentialiste
+CULTURE	COLETTE	2	Autrice de Claudine
+CULTURE	SAGAN	3	Bonjour tristesse
+CULTURE	DURAS	3	Autrice de L'Amant
+CULTURE	VOLTAIRE	2	Auteur de Candide
+CULTURE	CANDIDE	2	Héros de Voltaire
+CULTURE	ROUSSEAU	2	Jean-Jacques des Confessions
+CULTURE	MONTAIGNE	3	Auteur des Essais
+CULTURE	RABELAIS	3	Père de Gargantua
+CULTURE	GARGANTUA	2	Géant de Rabelais
+CULTURE	VILLON	3	Poète de la Ballade des pendus
+CULTURE	RONSARD	3	Mignonne, allons voir...
+CULTURE	BAUDELAIRE	2	Les Fleurs du mal
+CULTURE	RIMBAUD	2	Poète du Bateau ivre
+CULTURE	VERLAINE	2	Poète saturnien
+CULTURE	PREVERT	2	Poète de Paroles
+CULTURE	APOLLINAIRE	3	Poète d'Alcools
+CULTURE	LAMARTINE	3	Ô temps, suspends ton vol
+CULTURE	MUSSET	3	Poète romantique
+CULTURE	PERRAULT	2	Auteur de contes
+CULTURE	FONTAINE	1	La ..., fabuliste
+CULTURE	CORBEAU	1	Il tenait un fromage
+CULTURE	RENARD	1	Il flatta le corbeau
+CULTURE	CIGALE	1	Elle chanta tout l'été
+CULTURE	FOURMI	1	Elle n'est pas prêteuse
+CULTURE	LIEVRE	1	Rival de la tortue
+CULTURE	TORTUE	1	Rivale du lièvre
+CULTURE	SAINT	2	...-Exupéry
+CULTURE	ROSE	1	Fleur du Petit Prince
+CULTURE	SHAKESPEARE	2	Auteur d'Hamlet
+CULTURE	HAMLET	2	Être ou ne pas être
+CULTURE	ROMEO	1	Amant de Juliette
+CULTURE	JULIETTE	1	Aimée de Roméo
+CULTURE	CERVANTES	3	Auteur de Don Quichotte
+CULTURE	QUICHOTTE	2	Don ...
+CULTURE	GOETHE	3	Auteur de Faust
+CULTURE	FAUST	3	Il vendit son âme
+CULTURE	TOLSTOI	3	Guerre et Paix
+CULTURE	KAFKA	3	Auteur de La Métamorphose
+CULTURE	ORWELL	3	Auteur de 1984
+CULTURE	TINTIN	1	Reporter à la houppe
+CULTURE	MILOU	1	Chien de Tintin
+CULTURE	HADDOCK	2	Capitaine de Tintin
+CULTURE	HERGE	2	Créateur de Tintin
+CULTURE	ASTERIX	1	Petit Gaulois
+CULTURE	OBELIX	1	Livreur de menhirs
+CULTURE	IDEFIX	1	Chien d'Obélix
+CULTURE	PANORAMIX	2	Druide d'Astérix
+CULTURE	GOSCINNY	3	Scénariste d'Astérix
+CULTURE	UDERZO	3	Dessinateur d'Astérix
+CULTURE	GASTON	2	... Lagaffe
+CULTURE	SPIROU	2	Groom de BD
+CULTURE	LUCKY	2	... Luke
+CULTURE	LUKE	2	Lucky ...
+CULTURE	DALTON	2	Frères bandits
+CULTURE	BD	1	Bande dessinée
+CULTURE	BULLE	1	Paroles de BD
+CULTURE	ALBUM	2	Livre de BD
+CULTURE	MUSIQUE	1	Art des sons
+CULTURE	NOTE	1	Do, ré, mi...
+CULTURE	DO	1	Première note
+CULTURE	RE	1	Deuxième note
+CULTURE	MI	1	Troisième note
+CULTURE	FA	1	Quatrième note
+CULTURE	SOL	1	Cinquième note
+CULTURE	LA	1	Sixième note
+CULTURE	SI	1	Septième note
+CULTURE	GAMME	1	Suite de notes
+CULTURE	ACCORD	2	Notes jouées ensemble
+CULTURE	PORTEE	2	Cinq lignes de musique
+CULTURE	CLE	1	... de sol
+CULTURE	SOLFEGE	2	Lecture musicale
+CULTURE	RYTHME	1	Cadence
+CULTURE	TEMPO	2	Vitesse musicale
+CULTURE	MELODIE	1	Air de musique
+CULTURE	HARMONIE	2	Accord des sons
+CULTURE	OPERETTE	3	Opéra léger
+CULTURE	SYMPHONIE	2	Œuvre pour orchestre
+CULTURE	CONCERTO	3	Œuvre pour soliste
+CULTURE	REQUIEM	3	Messe des morts
+CULTURE	ORCHESTRE	1	Ensemble de musiciens
+CULTURE	BAGUETTE	2	Outil du chef d'orchestre
+CULTURE	SOLISTE	2	Il joue seul
+CULTURE	CHOEUR	2	Ensemble de chanteurs
+CULTURE	CHORALE	1	Groupe de chanteurs
+CULTURE	SOPRANO	2	Voix aiguë
+CULTURE	TENOR	2	Voix d'homme aiguë
+CULTURE	BASSE	2	Voix grave
+CULTURE	ALTO	2	Voix ou violon
+CULTURE	DIVA	2	Cantatrice
+CULTURE	MOZART	1	Compositeur de la Flûte enchantée
+CULTURE	BEETHOVEN	2	Compositeur de la 9e
+CULTURE	CHOPIN	2	Pianiste romantique
+CULTURE	VIVALDI	2	Les Quatre Saisons
+CULTURE	WAGNER	3	Compositeur du Ring
+CULTURE	DEBUSSY	3	Clair de lune
+CULTURE	BOLERO	2	Œuvre de Ravel
+CULTURE	BIZET	3	Compositeur de Carmen
+CULTURE	CARMEN	2	Opéra de Bizet
+CULTURE	SATIE	3	Gymnopédies
+CULTURE	ARCHET	2	Il frotte les cordes
+CULTURE	GUITARE	1	Instrument à cordes
+CULTURE	HARPE	1	Instrument des anges
+CULTURE	FLUTE	1	Instrument à vent
+CULTURE	TROMPETTE	1	Cuivre éclatant
+CULTURE	TUBA	2	Gros cuivre
+CULTURE	TROMBONE	2	Cuivre à coulisse
+CULTURE	SAXO	1	Instrument de jazz
+CULTURE	CLARINETTE	2	Instrument à anche
+CULTURE	HAUTBOIS	3	Instrument à vent
+CULTURE	BATTERIE	1	Instrument à percussion
+CULTURE	TAMBOUR	1	Instrument à peau
+CULTURE	CYMBALE	2	Plateau de cuivre
+CULTURE	VIOLONCELLE	2	Gros violon
+CULTURE	BLUES	2	Musique mélancolique
+CULTURE	POP	1	Musique populaire
+CULTURE	RAP	1	Musique parlée
+CULTURE	REGGAE	2	Musique de Bob Marley
+CULTURE	DISCO	2	Musique des années 70
+CULTURE	TECHNO	2	Musique électronique
+CULTURE	SLAM	2	Poésie déclamée
+CULTURE	CHANSON	1	Texte mis en musique
+CULTURE	REFRAIN	1	Il revient entre les couplets
+CULTURE	COUPLET	2	Strophe de chanson
+CULTURE	PIAF	1	Môme qui chantait la vie en rose
+CULTURE	BREL	2	Jacques, Ne me quitte pas
+CULTURE	BRASSENS	2	Georges et sa guitare
+CULTURE	AZNAVOUR	2	Charles, La Bohème
+CULTURE	GAINSBOURG	3	Serge, poinçonneur des Lilas
+CULTURE	BARBARA	3	L'Aigle noir
+CULTURE	HALLYDAY	2	Johnny
+CULTURE	JOHNNY	1	Idole des jeunes
+CULTURE	BEATLES	2	Quatre garçons de Liverpool
+CULTURE	ELVIS	2	The King du rock
+CULTURE	SCIENCE	1	Savoir rigoureux
+CULTURE	SCIENCES	1	Physique, chimie...
+CULTURE	PHYSIQUE	1	Science de la matière
+CULTURE	CHIMIE	1	Science des réactions
+CULTURE	BIOLOGIE	1	Science du vivant
+CULTURE	MATHS	1	Mathématiques
+CULTURE	ALGEBRE	2	Calcul avec des lettres
+CULTURE	GEOMETRIE	2	Science des figures
+CULTURE	CALCUL	1	Opération
+CULTURE	NOMBRE	1	Chiffre
+CULTURE	CHIFFRE	1	De 0 à 9
+CULTURE	CARRE	1	Figure à quatre côtés égaux
+CULTURE	TRIANGLE	1	Figure à trois côtés
+CULTURE	DEGRE	2	Unité d'angle
+CULTURE	EQUATION	2	Égalité à résoudre
+CULTURE	THEOREME	2	Proposition démontrée
+CULTURE	PYTHAGORE	2	Son théorème
+CULTURE	THALES	2	Son théorème
+CULTURE	MOLECULE	2	Assemblage d'atomes
+CULTURE	ELECTRON	2	Particule négative
+CULTURE	PROTON	2	Particule positive
+CULTURE	NEUTRON	3	Particule neutre
+CULTURE	MICROBE	1	Petit organisme
+CULTURE	PASTEUR	1	Inventeur du vaccin contre la rage
+CULTURE	EINSTEIN	1	Père de la relativité
+CULTURE	EDISON	2	Inventeur de l'ampoule
+CULTURE	TESLA	2	Inventeur du courant alternatif
+CULTURE	GRAVITE	2	Force d'attraction
+CULTURE	ENERGIE	1	Force
+CULTURE	LUMIERE	1	Elle va très vite
+CULTURE	ONDE	2	Vibration propagée
+CULTURE	AIMANT	1	Il attire le fer
+CULTURE	ELEMENT	2	Case du tableau de Mendeleïev
+CULTURE	HYDROGENE	2	Premier élément
+CULTURE	CARBONE	2	Élément du vivant
+CULTURE	AZOTE	2	Gaz de l'air
+CULTURE	CUIVRE	2	Métal rouge
+CULTURE	ASTRONOMIE	2	Science des astres
+CULTURE	ASTRE	1	Corps céleste
+CULTURE	TERRE	1	Notre planète
+CULTURE	PLANETE	1	Elle tourne autour du Soleil
+CULTURE	PLUTON	2	Planète naine
+CULTURE	ORBITE	2	Trajectoire d'un astre
+CULTURE	FUSEE	1	Engin spatial
+CULTURE	ESPACE	1	Au-delà de l'atmosphère
+CULTURE	ARMSTRONG	2	Premier pas sur la Lune
+CULTURE	GAGARINE	2	Premier homme dans l'espace
+CULTURE	PESQUET	2	Thomas, astronaute
+CULTURE	PHILOSOPHIE	2	Amour de la sagesse
+CULTURE	PHILO	1	Philosophie
+CULTURE	SOCRATE	2	Philosophe grec
+CULTURE	ARISTOTE	2	Élève de Platon
+CULTURE	DESCARTES	2	Je pense donc je suis
+CULTURE	KANT	3	Philosophe allemand
+CULTURE	NIETZSCHE	3	Ainsi parlait Zarathoustra
+CULTURE	SAGESSE	2	Vertu du sage
+CULTURE	LOGIQUE	2	Art du raisonnement
+CULTURE	LANGUE	1	Français ou anglais
+CULTURE	LATIN	1	Langue de Rome
+CULTURE	GREC	1	Langue d'Homère
+CULTURE	GRAMMAIRE	1	Règles de la langue
+CULTURE	VERBE	1	Mot d'action
+CULTURE	NOM	1	Mot qui désigne
+CULTURE	ADJECTIF	2	Il qualifie le nom
+CULTURE	ACCENT	1	Aigu, grave ou circonflexe
+CULTURE	ALPHABET	1	De A à Z
+CULTURE	LETTRE	1	Signe de l'alphabet
+CULTURE	VOYELLE	1	A, E, I, O, U
+CULTURE	CONSONNE	2	B, C, D...
+CULTURE	MOT	1	Unité de langage
+CULTURE	DICTIONNAIRE	2	Livre des mots
+CULTURE	DICO	1	Dictionnaire
+CULTURE	LAROUSSE	2	Dictionnaire illustré
+CULTURE	ACADEMIE	2	... française
+CULTURE	IMMORTEL	3	Académicien
+CULTURE	SYNONYME	2	Mot de même sens
+CULTURE	ANTONYME	3	Mot de sens contraire
+CULTURE	PROVERBE	2	Sagesse populaire
+CULTURE	DICTON	2	Proverbe
+CULTURE	SAVOIR	1	Connaissance
+CULTURE	CULTURE	1	... générale
+CULTURE	QUIZ	1	Jeu de questions
+CULTURE	REPONSE	1	Solution
+CULTURE	QUESTION	1	Interrogation
+CULTURE	RECORD	1	Meilleure performance
+CULTURE	GUINNESS	3	Livre des records
+CULTURE	ARTISTE	1	Créateur
+CULTURE	AUTEUR	1	Écrivain
+CULTURE	ECRIVAIN	1	Auteur de livres
+CULTURE	EDITEUR	2	Il publie les livres
+CULTURE	LECTEUR	1	Il lit
+CULTURE	LECTURE	1	Action de lire
+CULTURE	PAGE	1	Feuille de livre
+CULTURE	CHAPITRE	1	Partie de livre
+CULTURE	TOME	2	Volume
+CULTURE	VOLUME	2	Tome
+CULTURE	PREFACE	2	Texte d'introduction
+CULTURE	BIBLE	2	Livre saint
+CULTURE	CORAN	2	Livre saint de l'islam
+CULTURE	TORAH	3	Loi juive
+CULTURE	CARTE	1	Représentation du monde
+CULTURE	GLOBE	2	Terre en boule
+CULTURE	BOUSSOLE	2	Elle indique le nord
+CULTURE	INVENTION	2	Création nouvelle
+CULTURE	ROUE	1	Invention préhistorique
+CULTURE	FEU	1	Découverte préhistorique
+CULTURE	ECRITURE	1	Fin de la préhistoire
+CULTURE	PAPYRUS	3	Papier égyptien
+CULTURE	PARCHEMIN	3	Peau à écrire
+CULTURE	PLUME	1	Outil d'écriture ancien
+CULTURE	ENCRE	1	Liquide d'écriture
+CULTURE	IMPRIME	3	Sorti de presse
+CULTURE	JOURNAL	1	Quotidien
+CULTURE	PRESSE	2	Ensemble des journaux
+CULTURE	RADIO	1	Poste à ondes
+CULTURE	TELE	1	Petit écran
+CULTURE	CINEMA	1	Septième art
+CULTURE	PHOTO	1	Image fixe
+CULTURE	NADAR	3	Photographe pionnier
+CULTURE	NIEPCE	3	Inventeur de la photo
+CULTURE	BRAILLE	2	Écriture pour aveugles
+CULTURE	MORSE	2	Code de points et traits
+CULTURE	SOS	1	Appel au secours
+CULTURE	ROBOT	1	Machine automatique
+CULTURE	PUCE	2	Composant électronique
+CULTURE	WEB	1	Toile mondiale
+CULTURE	INTERNET	1	Réseau mondial
+CULTURE	ORDI	1	Ordinateur
+CULTURE	BUG	2	Erreur de programme
+CULTURE	CODE	2	Langage informatique
+CULTURE	PIXEL	2	Point d'écran
+CULTURE	NOEL	1	Fête du 25 décembre
+CULTURE	PAQUES	1	Fête des œufs
+CULTURE	NOUVEL	2	... an
+CULTURE	FETE	1	Célébration
+CULTURE	CARNAVAL	1	Fête masquée
+CULTURE	HALLOWEEN	1	Fête des citrouilles
+CULTURE	EPIPHANIE	3	Fête des rois
+CULTURE	CHANDELEUR	2	Fête des crêpes
+CULTURE	TOUSSAINT	2	Fête du 1er novembre
+CULTURE	RAMADAN	2	Mois de jeûne
+CULTURE	DIWALI	3	Fête indienne des lumières
+CULTURE	YIN	3	... et yang
+CULTURE	YANG	3	Yin et ...
+CULTURE	ZEN	2	École bouddhiste
+CULTURE	BOUDDHA	2	L'Éveillé
+CULTURE	TOTEM	2	Emblème sacré
+CULTURE	TABOU	2	Interdit
+CULTURE	RITE	2	Cérémonie
+CULTURE	MERVEILLE	2	Une des sept du monde
+CULTURE	PHARE	2	... d'Alexandrie
+CULTURE	COLOSSE	3	... de Rhodes
+CULTURE	BABYLONE	3	Jardins suspendus
+CULTURE	PETRA	3	Cité rose de Jordanie
+CULTURE	MACHU	3	... Picchu
+CULTURE	ANGKOR	3	Temples khmers
+CULTURE	TAJ	3	... Mahal
+CULTURE	EIFFEL	1	Tour parisienne
+CULTURE	TOUR	1	... Eiffel
+CULTURE	BIGBEN	2	Horloge de Londres
+CULTURE	KREMLIN	2	Forteresse de Moscou
+CULTURE	PANTHEON	2	Temple des grands hommes
+CULTURE	INVALIDES	3	Tombeau de Napoléon
+CULTURE	SORBONNE	2	Université parisienne
+CULTURE	LYCEE	1	École du bac
+CULTURE	BAC	1	Examen de fin de lycée
+CULTURE	DIPLOME	1	Titre universitaire
+CULTURE	DOCTEUR	2	Titre de thèse
+CULTURE	THESE	2	Travail de doctorat
