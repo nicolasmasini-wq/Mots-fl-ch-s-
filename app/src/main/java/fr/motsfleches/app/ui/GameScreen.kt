@@ -17,6 +17,11 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -66,16 +71,19 @@ fun GameScreen(
     onNewPuzzle: (level: Int, theme: Theme?) -> Unit,
     onSettings: () -> Unit,
     soundEnabled: Boolean,
+    vibrationEnabled: Boolean,
     vm: GameViewModel = viewModel(factory = GameViewModel.Factory),
 ) {
     val ui by vm.ui.collectAsStateWithLifecycle()
 
     // Sons du jeu, si activés dans les réglages.
-    val player = remember { SoundPlayer() }
+    val context = LocalContext.current
+    val player = remember { SoundPlayer(context) }
     DisposableEffect(player) { onDispose { player.release() } }
     val currentSoundEnabled by rememberUpdatedState(soundEnabled)
+    val currentVibrationEnabled by rememberUpdatedState(vibrationEnabled)
     LaunchedEffect(vm) {
-        vm.sounds.collect { if (currentSoundEnabled) player.play(it) }
+        vm.sounds.collect { player.play(it, currentSoundEnabled, currentVibrationEnabled) }
     }
 
     // Chrono : avance d'une seconde tant que l'écran est au premier plan.
@@ -105,7 +113,9 @@ fun GameScreen(
                 },
                 navigationIcon = { TextButton(onClick = onBack) { Text("‹ Grilles", color = Color.White) } },
                 actions = {
-                    if (current != null) TimerChip(current.game)
+                    if (current != null) {
+                        if (current.zen) ZenChip() else TimerChip(current.game)
+                    }
                     TextButton(onClick = onSettings) { Text("⚙", color = Color.White, fontSize = 20.sp) }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
@@ -127,21 +137,79 @@ fun GameScreen(
             MysteryBar(game)
             PuzzleGrid(game, errors + current.flashing, current.flashing, onTap = vm::tap, modifier = Modifier.weight(1f).padding(vertical = 6.dp))
             ClueBar(game.currentClue, solved = game.isSolved)
-            Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                OutlinedButton(onClick = vm::check, modifier = Modifier.weight(1f)) { Text("✔ Vérifier") }
-                OutlinedButton(onClick = vm::reveal, modifier = Modifier.weight(1f)) { Text("💡 Lettre (−100)") }
-            }
+            Toolbar(game = game, zen = current.zen, vm = vm)
             AzertyKeyboard(onLetter = vm::type, onBackspace = vm::backspace)
         }
         current.victory?.let { result ->
             VictoryDialog(
                 result = result,
+                zen = current.zen,
                 mystery = game.puzzle.mystery?.word,
                 onNewPuzzle = { vm.dismissVictory(); onNewPuzzle(level, game.puzzle.theme) },
                 onBackToList = { vm.dismissVictory(); onBack() },
                 onClose = vm::dismissVictory,
             )
         }
+    }
+}
+
+/** Barre d'outils : vérifier, crayon, gomme et aides. */
+@Composable
+private fun Toolbar(game: GameState, zen: Boolean, vm: GameViewModel) {
+    var eraserMenu by remember { mutableStateOf(false) }
+    var helpMenu by remember { mutableStateOf(false) }
+    fun cost(n: Int) = if (zen) "" else "  (−${100 * n})"
+    val wordLeft = game.currentClue?.cells?.count {
+        game.entries[it] != (game.puzzle[it] as Cell.LetterCell).solution
+    } ?: 0
+    Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        OutlinedButton(onClick = vm::check, modifier = Modifier.weight(1f), contentPadding = PaddingValues(4.dp)) {
+            Text("✔ Vérif.", fontSize = 13.sp)
+        }
+        val pencilOn = game.pencilMode
+        OutlinedButton(
+            onClick = vm::togglePencil,
+            modifier = Modifier.weight(1f),
+            contentPadding = PaddingValues(4.dp),
+            colors = if (pencilOn) ButtonDefaults.outlinedButtonColors(containerColor = Palette.highlight) else ButtonDefaults.outlinedButtonColors(),
+        ) { Text(if (pencilOn) "✏ Crayon ✓" else "✏ Crayon", fontSize = 13.sp) }
+        Box(Modifier.weight(1f)) {
+            OutlinedButton(onClick = { eraserMenu = true }, modifier = Modifier.fillMaxWidth(), contentPadding = PaddingValues(4.dp)) {
+                Text("🧽 Gomme", fontSize = 13.sp)
+            }
+            DropdownMenu(expanded = eraserMenu, onDismissRequest = { eraserMenu = false }) {
+                DropdownMenuItem(text = { Text("Effacer le mot") }, onClick = { eraserMenu = false; vm.eraseWord() })
+                DropdownMenuItem(
+                    text = { Text("Effacer les lettres au crayon") },
+                    enabled = game.pencil.isNotEmpty(),
+                    onClick = { eraserMenu = false; vm.erasePencil() },
+                )
+            }
+        }
+        Box(Modifier.weight(1f)) {
+            OutlinedButton(onClick = { helpMenu = true }, modifier = Modifier.fillMaxWidth(), contentPadding = PaddingValues(4.dp)) {
+                Text("💡 Aide", fontSize = 13.sp)
+            }
+            DropdownMenu(expanded = helpMenu, onDismissRequest = { helpMenu = false }) {
+                DropdownMenuItem(text = { Text("Révéler cette lettre${cost(1)}") }, onClick = { helpMenu = false; vm.reveal() })
+                DropdownMenuItem(
+                    text = { Text("1re lettre du mot${cost(1)}") },
+                    onClick = { helpMenu = false; vm.revealFirstLetter() },
+                )
+                DropdownMenuItem(
+                    text = { Text("Révéler tout le mot${cost(wordLeft)}") },
+                    enabled = wordLeft > 0,
+                    onClick = { helpMenu = false; vm.revealWord() },
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun ZenChip() {
+    Surface(color = Color.White.copy(alpha = 0.2f), shape = RoundedCornerShape(50), modifier = Modifier.padding(end = 4.dp)) {
+        Text("🧘 Zen", color = Color.White, fontWeight = FontWeight.Bold, modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp))
     }
 }
 
@@ -232,6 +300,7 @@ private fun PuzzleGrid(
                             color = when (pos) {
                                 in errors -> Palette.error
                                 in game.revealed -> Palette.revealed
+                                in game.pencil -> Palette.inkLight.copy(alpha = 0.7f)
                                 game.cursor -> Palette.onCursor
                                 else -> Palette.ink
                             },
@@ -321,6 +390,7 @@ private fun ClueBar(clue: Clue?, solved: Boolean) {
 @Composable
 private fun VictoryDialog(
     result: Scoring.Result,
+    zen: Boolean,
     mystery: String?,
     onNewPuzzle: () -> Unit,
     onBackToList: () -> Unit,
@@ -338,14 +408,19 @@ private fun VictoryDialog(
         title = { Text("Grille terminée !", style = MaterialTheme.typography.headlineSmall) },
         text = {
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxWidth()) {
-                Text(
-                    "★".repeat(result.stars) + "☆".repeat(3 - result.stars),
-                    fontSize = 40.sp,
-                    color = Palette.gold,
-                )
-                Text("${result.score} points", style = MaterialTheme.typography.headlineSmall, color = Palette.ink)
+                if (zen) {
+                    Text("🧘", fontSize = 40.sp)
+                    Text("Mode zen", style = MaterialTheme.typography.headlineSmall, color = Palette.ink)
+                } else {
+                    Text(
+                        "★".repeat(result.stars) + "☆".repeat(3 - result.stars),
+                        fontSize = 40.sp,
+                        color = Palette.gold,
+                    )
+                    Text("${result.score} points", style = MaterialTheme.typography.headlineSmall, color = Palette.ink)
+                }
                 Spacer(Modifier.height(8.dp))
-                Text("Temps : ${formatTime(result.seconds)}")
+                if (!zen) Text("Temps : ${formatTime(result.seconds)}")
                 Text("Lettres révélées : ${result.revealed}")
                 if (mystery != null) {
                     Spacer(Modifier.height(8.dp))

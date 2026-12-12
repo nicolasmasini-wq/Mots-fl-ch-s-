@@ -108,6 +108,16 @@ fun SettingsScreen(settings: Settings, onChange: ((Settings) -> Settings) -> Uni
                     Switch(checked = settings.sound, onCheckedChange = { on -> onChange { it.copy(sound = on) } })
                 }
             }
+            Section("Vibration") {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        if (settings.vibration) "📳 Vibrations activées" else "📴 Vibrations coupées",
+                        modifier = Modifier.weight(1f),
+                        style = MaterialTheme.typography.bodyLarge,
+                    )
+                    Switch(checked = settings.vibration, onCheckedChange = { on -> onChange { it.copy(vibration = on) } })
+                }
+            }
         }
     }
 }

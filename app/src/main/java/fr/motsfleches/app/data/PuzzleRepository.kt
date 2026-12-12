@@ -40,7 +40,7 @@ class PuzzleRepository(
      * Génère une grille aléatoire du niveau demandé, entièrement hors ligne, l'enregistre
      * et renvoie son identifiant.
      */
-    suspend fun generate(level: Int, theme: Theme? = null): String {
+    suspend fun generate(level: Int, theme: Theme? = null, zen: Boolean = false): String {
         val now = System.currentTimeMillis()
         val number = now % 100_000
         val title = if (theme == null) "Grille aléatoire n° $number" else "${theme.emoji} ${theme.label} n° $number"
@@ -48,7 +48,7 @@ class PuzzleRepository(
             generator.generateDto(level, id = "gen-$level-$now", title = title, theme = theme)
         }
         withContext(Dispatchers.IO) {
-            puzzleDao.insertAll(listOf(PuzzleEntity(dto.id, dto.title, level, PuzzleParser.toJson(dto), "generated", now)))
+            puzzleDao.insertAll(listOf(PuzzleEntity(dto.id, dto.title, level, PuzzleParser.toJson(dto), "generated", now, zen)))
         }
         return dto.id
     }
@@ -92,8 +92,14 @@ class PuzzleRepository(
         val entity = puzzleDao.get(id) ?: return@withContext null
         val puzzle: Puzzle = PuzzleParser.parse(entity.json)
         val progress = progressDao.get(id)
-        GameState.restore(puzzle, progress?.entries, progress?.elapsedSeconds ?: 0, progress?.revealed)
+        GameState.restore(puzzle, progress?.entries, progress?.elapsedSeconds ?: 0, progress?.revealed, progress?.pencil)
     }
+
+    suspend fun isZen(id: String): Boolean = withContext(Dispatchers.IO) { puzzleDao.get(id)?.zen ?: false }
+
+    fun observeLastUnfinished(): Flow<PuzzleSummary?> = puzzleDao.observeLastUnfinished()
+
+    fun observeStats(): Flow<List<LevelStats>> = scoreDao.observeStats()
 
     fun observeTopScores(level: Int): Flow<List<ScoreEntity>> = scoreDao.observeTop(level, 10)
 
@@ -122,6 +128,7 @@ class PuzzleRepository(
                 updatedAt = System.currentTimeMillis(),
                 elapsedSeconds = state.elapsedSeconds,
                 revealed = GameState.encodePositions(state.revealed),
+                pencil = GameState.encodePositions(state.pencil),
                 stars = if (state.isSolved) Scoring.result(state).stars else 0,
             ),
         )

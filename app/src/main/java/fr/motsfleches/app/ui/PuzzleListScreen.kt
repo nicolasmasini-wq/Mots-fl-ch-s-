@@ -51,6 +51,7 @@ import fr.motsfleches.core.Theme
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
+import androidx.compose.material3.Switch
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 
@@ -60,18 +61,20 @@ fun PuzzleListScreen(
     onOpen: (String) -> Unit,
     onRecords: () -> Unit,
     onSettings: () -> Unit,
+    onStats: () -> Unit,
     vm: PuzzleListViewModel = viewModel(factory = PuzzleListViewModel.Factory),
 ) {
     val puzzles by vm.puzzles.collectAsStateWithLifecycle()
     val level by vm.level.collectAsStateWithLifecycle()
     val generating by vm.generating.collectAsStateWithLifecycle()
     val error by vm.error.collectAsStateWithLifecycle()
+    val lastUnfinished by vm.lastUnfinished.collectAsStateWithLifecycle()
     var askLevel by remember { mutableStateOf(false) }
 
     if (askLevel) {
         NewPuzzleDialog(
             initialLevel = level ?: 1,
-            onCreate = { lvl, theme -> askLevel = false; vm.generate(lvl, theme, onOpen) },
+            onCreate = { lvl, theme, zen -> askLevel = false; vm.generate(lvl, theme, zen, onOpen) },
             onDismiss = { askLevel = false },
         )
     }
@@ -89,7 +92,8 @@ fun PuzzleListScreen(
             TopAppBar(
                 title = { Text("Mots fléchés", style = MaterialTheme.typography.headlineSmall) },
                 actions = {
-                    TextButton(onClick = onRecords) { Text("🏆 Records", color = Color.White) }
+                    TextButton(onClick = onRecords) { Text("🏆", fontSize = 20.sp) }
+                    TextButton(onClick = onStats) { Text("📊", fontSize = 20.sp) }
                     TextButton(onClick = onSettings) { Text("⚙", color = Color.White, fontSize = 20.sp) }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
@@ -112,6 +116,7 @@ fun PuzzleListScreen(
         },
     ) { padding ->
         Column(Modifier.padding(padding)) {
+            lastUnfinished?.let { p -> ContinueCard(p, onOpen) }
             LevelPicker(level, onSelect = vm::selectLevel)
             val list = puzzles
             when {
@@ -129,11 +134,33 @@ fun PuzzleListScreen(
     }
 }
 
-/** Nouvelle grille : choix du niveau, puis du thème (ou sans thème). */
+/** Reprendre la dernière partie commencée. */
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun NewPuzzleDialog(initialLevel: Int, onCreate: (Int, Theme?) -> Unit, onDismiss: () -> Unit) {
+private fun ContinueCard(p: PuzzleSummary, onOpen: (String) -> Unit) {
+    Card(
+        onClick = { onOpen(p.id) },
+        colors = CardDefaults.cardColors(containerColor = Palette.highlight),
+        modifier = Modifier.fillMaxWidth().padding(start = 12.dp, end = 12.dp, top = 10.dp),
+    ) {
+        Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text("▶", fontSize = 26.sp, color = Palette.onCursor)
+            Spacer(Modifier.width(12.dp))
+            Column(Modifier.weight(1f)) {
+                Text("Continuer", fontWeight = FontWeight.Bold, color = Palette.onCursor)
+                Text(p.title, style = MaterialTheme.typography.bodyMedium, color = Palette.onCursor)
+            }
+            LevelBadge(p.difficulty)
+        }
+    }
+}
+
+/** Nouvelle grille : choix du niveau, du thème (ou sans thème) et du mode zen. */
+@Composable
+private fun NewPuzzleDialog(initialLevel: Int, onCreate: (Int, Theme?, Boolean) -> Unit, onDismiss: () -> Unit) {
     var lvl by rememberSaveable { mutableIntStateOf(initialLevel) }
     var themeName by rememberSaveable { mutableStateOf<String?>(null) }
+    var zen by rememberSaveable { mutableStateOf(false) }
     val theme = Theme.entries.firstOrNull { it.name == themeName }
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -169,9 +196,17 @@ private fun NewPuzzleDialog(initialLevel: Int, onCreate: (Int, Theme?) -> Unit, 
                         label = { Text("${t.emoji} ${t.label}") },
                     )
                 }
+                Spacer(Modifier.height(4.dp))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("🧘 Mode zen", style = MaterialTheme.typography.titleMedium)
+                        Text("Sans chrono ni score", style = MaterialTheme.typography.bodySmall)
+                    }
+                    Switch(checked = zen, onCheckedChange = { zen = it })
+                }
             }
         },
-        confirmButton = { Button(onClick = { onCreate(lvl, theme) }) { Text("Créer la grille") } },
+        confirmButton = { Button(onClick = { onCreate(lvl, theme, zen) }) { Text("Créer la grille") } },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Annuler") } },
     )
 }
@@ -226,12 +261,13 @@ private fun PuzzleList(list: List<PuzzleSummary>, onOpen: (String) -> Unit) {
                     Column(Modifier.weight(1f)) {
                         Text(p.title, style = MaterialTheme.typography.titleMedium, color = Palette.ink)
                         Text(
-                            LEVEL_NAMES.getValue(p.difficulty),
+                            LEVEL_NAMES.getValue(p.difficulty) + if (p.zen) " · 🧘 zen" else "",
                             style = MaterialTheme.typography.bodyMedium,
                             color = Palette.level(p.difficulty),
                         )
                     }
                     when {
+                        p.solved && p.zen -> Text("Terminée ✓", color = Palette.revealed, fontWeight = FontWeight.SemiBold)
                         p.solved -> Text(
                             "★".repeat(p.stars) + "☆".repeat(3 - p.stars),
                             color = Palette.gold,

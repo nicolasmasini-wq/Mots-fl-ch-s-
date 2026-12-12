@@ -29,7 +29,11 @@ class MainActivity : ComponentActivity() {
                             onOpen = { id -> nav.navigate("game/$id") },
                             onRecords = { nav.navigate("records") },
                             onSettings = { nav.navigate("settings") },
+                            onStats = { nav.navigate("stats") },
                         )
+                    }
+                    composable("stats") {
+                        StatsScreen(onBack = { nav.popBackStack() })
                     }
                     composable("game/{puzzleId}") {
                         GameScreen(
@@ -44,6 +48,7 @@ class MainActivity : ComponentActivity() {
                             },
                             onSettings = { nav.navigate("settings") },
                             soundEnabled = settings.sound,
+                            vibrationEnabled = settings.vibration,
                         )
                     }
                     composable("records") {

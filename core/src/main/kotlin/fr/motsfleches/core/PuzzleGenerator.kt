@@ -285,7 +285,8 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
      * de la grille (hors mots déjà placés), et tire au hasard une case pour chaque lettre.
      */
     private fun pickMystery(grid: List<StringBuilder>, placed: List<WordEntry>, level: Int, theme: Theme?): MysteryDto? {
-        val byLetter = HashMap<Char, MutableList<Pos>>()
+        // TreeMap : ordre fixe, pour qu'une même graine donne la même grille sur tous les téléphones.
+        val byLetter = java.util.TreeMap<Char, MutableList<Pos>>()
         grid.forEachIndexed { r, line -> line.forEachIndexed { c, ch -> if (ch != '#') byLetter.getOrPut(ch) { mutableListOf() }.add(Pos(r, c)) } }
         val inGrid = placed.map { it.word }.toSet()
         val maxLen = (4 + level).coerceAtMost(8)

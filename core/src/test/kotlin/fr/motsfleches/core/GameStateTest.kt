@@ -93,3 +93,30 @@ class GameStateTest {
         PuzzleParser.parse("""{"id":"t","title":"t","difficulty":5,"grid":["#AB"],"clues":[{"row":0,"col":0,"dir":"ACROSS","text":"x"}]}""")
     }
 }
+
+class HelpersTest {
+    private val puzzle = PuzzleParser.parse(javaClass.getResource("/demo-001.json")!!.readText())
+
+    @Test fun `crayon, gomme et aides`() {
+        var s = GameState(puzzle).togglePencil().type('S').type('X')
+        assertEquals(setOf(Pos(1, 1), Pos(1, 2)), s.pencil)
+        s = s.togglePencil().type('L')
+        assertEquals(setOf(Pos(1, 1), Pos(1, 2)), s.pencil)
+        assertEquals(mapOf(Pos(1, 1) to 'S', Pos(1, 2) to 'X'), s.entries.filterKeys { it in s.pencil })
+        assertTrue(s.erasePencil().pencil.isEmpty())
+        assertEquals(setOf(Pos(1, 3)), s.erasePencil().entries.keys)
+        // Gomme du mot en cours (SOLE).
+        assertTrue(s.eraseWord().entries.isEmpty())
+        // 1re lettre et mot entier.
+        val first = GameState(puzzle).revealFirstLetter()
+        assertEquals('S', first.entries[Pos(1, 1)])
+        assertEquals(setOf(Pos(1, 1)), first.revealed)
+        val word = GameState(puzzle).type('S').revealWord()
+        assertEquals("SOLE", (1..4).map { word.entries[Pos(1, it)] }.joinToString(""))
+        // La lettre déjà juste ne compte pas comme une aide.
+        assertEquals(3, word.revealed.size)
+        // Sauvegarde du crayon.
+        val back = GameState.restore(puzzle, s.encodeEntries(), 0, "", GameState.encodePositions(s.pencil))
+        assertEquals(s.pencil, back.pencil)
+    }
+}

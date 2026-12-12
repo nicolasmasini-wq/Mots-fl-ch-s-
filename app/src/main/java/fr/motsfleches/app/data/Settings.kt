@@ -14,6 +14,7 @@ data class Settings(
     val cellTheme: CellTheme = CellTheme.JAUNE,
     val nightMode: NightMode = NightMode.SYSTEME,
     val sound: Boolean = true,
+    val vibration: Boolean = true,
 )
 
 /** Réglages du joueur, gardés sur le téléphone (SharedPreferences). */
@@ -26,6 +27,7 @@ class SettingsRepository(context: Context) {
         cellTheme = runCatching { CellTheme.valueOf(prefs.getString("cellTheme", null)!!) }.getOrDefault(CellTheme.JAUNE),
         nightMode = runCatching { NightMode.valueOf(prefs.getString("nightMode", null)!!) }.getOrDefault(NightMode.SYSTEME),
         sound = prefs.getBoolean("sound", true),
+        vibration = prefs.getBoolean("vibration", true),
     )
 
     fun update(transform: (Settings) -> Settings) {
@@ -34,6 +36,7 @@ class SettingsRepository(context: Context) {
             .putString("cellTheme", s.cellTheme.name)
             .putString("nightMode", s.nightMode.name)
             .putBoolean("sound", s.sound)
+            .putBoolean("vibration", s.vibration)
             .apply()
         _settings.value = s
     }

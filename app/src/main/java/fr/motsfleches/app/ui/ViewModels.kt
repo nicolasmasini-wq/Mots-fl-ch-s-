@@ -21,6 +21,7 @@ import kotlinx.coroutines.flow.asSharedFlow
 import fr.motsfleches.core.Scoring
 import fr.motsfleches.core.Theme
 import fr.motsfleches.app.data.ScoreEntity
+import fr.motsfleches.app.data.LevelStats
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.FlowPreview
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -43,6 +44,10 @@ class PuzzleListViewModel(private val repo: PuzzleRepository, private val handle
         handle[KEY_LEVEL] = level
     }
 
+    /** Dernière partie commencée et pas finie, pour « Continuer ». */
+    val lastUnfinished: StateFlow<PuzzleSummary?> = repo.observeLastUnfinished()
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
     val puzzles: StateFlow<List<PuzzleSummary>?> = combine(repo.observeSummaries(), level) { all, lvl ->
         if (lvl == null) all else all.filter { it.difficulty == lvl }
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
@@ -60,12 +65,12 @@ class PuzzleListViewModel(private val repo: PuzzleRepository, private val handle
     }
 
     /** Génère une grille aléatoire (niveau, thème facultatif) puis appelle [onReady] avec son identifiant. */
-    fun generate(level: Int, theme: Theme?, onReady: (String) -> Unit) {
+    fun generate(level: Int, theme: Theme?, zen: Boolean, onReady: (String) -> Unit) {
         if (_generating.value) return
         _generating.value = true
         viewModelScope.launch {
             try {
-                onReady(repo.generate(level, theme))
+                onReady(repo.generate(level, theme, zen))
             } catch (e: GenerationException) {
                 _error.value = "La génération a échoué, réessaie."
             } finally {
@@ -91,6 +96,8 @@ data class GameUi(
     val victory: Scoring.Result? = null,
     /** Cases où une lettre fausse vient d'être tapée : en rouge pendant 2 secondes. */
     val flashing: Set<Pos> = emptySet(),
+    /** Mode zen : ni chrono ni score. */
+    val zen: Boolean = false,
 )
 
 /** Les sons joués pendant la partie (si le son est activé dans les réglages). */
@@ -107,7 +114,8 @@ class GameViewModel(private val repo: PuzzleRepository, handle: SavedStateHandle
 
     init {
         viewModelScope.launch {
-            _ui.value = repo.loadGame(puzzleId)?.let { GameUi(it) }
+            val zen = repo.isZen(puzzleId)
+            _ui.value = repo.loadGame(puzzleId)?.let { GameUi(it, zen = zen) }
             // Sauvegarde automatique, hors ligne, à chaque modification.
             _ui.filterNotNull().drop(1).debounce(500).collect { repo.saveProgress(it.game) }
         }
@@ -121,7 +129,8 @@ class GameViewModel(private val repo: PuzzleRepository, handle: SavedStateHandle
             // Grille terminée : score, note et record.
             val result = Scoring.result(after)
             _ui.value = before.copy(game = after, showErrors = false, victory = result)
-            viewModelScope.launch { repo.recordScore(after, result) }
+            // En mode zen, pas de score enregistré.
+            if (!before.zen) viewModelScope.launch { repo.recordScore(after, result) }
         } else {
             _ui.value = before.copy(game = after, showErrors = false)
         }
@@ -157,11 +166,16 @@ class GameViewModel(private val repo: PuzzleRepository, handle: SavedStateHandle
     }
     fun backspace() = play { it.backspace() }
     fun reveal() = play { it.revealCurrent() }
+    fun revealFirstLetter() = play { it.revealFirstLetter() }
+    fun revealWord() = play { it.revealWord() }
+    fun eraseWord() = play { it.eraseWord() }
+    fun erasePencil() = play { it.erasePencil() }
+    fun togglePencil() = _ui.update { it?.copy(game = it.game.togglePencil()) }
     fun check() = _ui.update { it?.copy(showErrors = true) }
     fun dismissVictory() = _ui.update { it?.copy(victory = null) }
 
     /** Appelé chaque seconde tant que l'écran de jeu est visible. */
-    fun tick() = _ui.update { ui -> if (ui == null || ui.game.isSolved) ui else ui.copy(game = ui.game.tick()) }
+    fun tick() = _ui.update { ui -> if (ui == null || ui.zen || ui.game.isSolved) ui else ui.copy(game = ui.game.tick()) }
 
     override fun onCleared() {
         // Dernière sauvegarde (le debounce a pu ne pas se déclencher).
@@ -179,6 +193,8 @@ class GameViewModel(private val repo: PuzzleRepository, handle: SavedStateHandle
 
 class RecordsViewModel(private val repo: PuzzleRepository) : ViewModel() {
     fun top(level: Int): Flow<List<ScoreEntity>> = repo.observeTopScores(level)
+    val stats: StateFlow<List<LevelStats>> = repo.observeStats()
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
 
     companion object {
         val Factory = viewModelFactory {

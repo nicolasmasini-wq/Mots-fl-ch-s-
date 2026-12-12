@@ -153,3 +153,12 @@ class ThemeTest {
         }
     }
 }
+
+class SeedTest {
+    @Test fun `une même graine donne la même grille`() {
+        val d = Dictionary.loadDefault()
+        val a = PuzzleGenerator(d, Random(20261212)).generateDto(2, "x", "t", Theme.SPORT)
+        val b = PuzzleGenerator(Dictionary.loadDefault(), Random(20261212)).generateDto(2, "x", "t", Theme.SPORT)
+        assertEquals(a, b)
+    }
+}

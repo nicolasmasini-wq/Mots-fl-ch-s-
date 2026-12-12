@@ -12,6 +12,10 @@ data class GameState(
     val revealed: Set<Pos> = emptySet(),
     /** Temps de jeu en secondes (le chrono s'arrête quand la grille est résolue). */
     val elapsedSeconds: Int = 0,
+    /** Cases écrites « au crayon » (lettre incertaine), affichées en gris. */
+    val pencil: Set<Pos> = emptySet(),
+    /** Mode crayon actif : les lettres tapées sont marquées comme incertaines. */
+    val pencilMode: Boolean = false,
 ) {
     /** Lettres du mot mystère trouvées jusqu'ici (null = case encore vide ou fausse). */
     val mysteryLetters: List<Char?>
@@ -56,21 +60,42 @@ data class GameState(
         val next = cursor.next(direction)
         return copy(
             entries = entries + (cursor to ch),
+            pencil = if (pencilMode && cursor !in revealed) pencil + cursor else pencil - cursor,
             cursor = if (puzzle.isLetter(next)) next else cursor,
         )
     }
 
     fun backspace(): GameState {
-        if (entries[cursor] != null) return copy(entries = entries - cursor)
+        if (entries[cursor] != null) return copy(entries = entries - cursor, pencil = pencil - cursor)
         val prev = cursor.next(direction, -1)
-        return if (puzzle.isLetter(prev)) copy(entries = entries - prev, cursor = prev) else this
+        return if (puzzle.isLetter(prev)) copy(entries = entries - prev, pencil = pencil - prev, cursor = prev) else this
     }
 
-    /** Révèle la lettre de la case sélectionnée (aide). */
-    fun revealCurrent(): GameState {
-        val sol = (puzzle[cursor] as Cell.LetterCell).solution
-        return copy(entries = entries + (cursor to sol), revealed = revealed + cursor)
+    fun togglePencil(): GameState = copy(pencilMode = !pencilMode)
+
+    /** Gomme : efface le mot en cours (sauf les lettres révélées par l'aide). */
+    fun eraseWord(): GameState {
+        val cells = currentClue?.cells.orEmpty().filter { it !in revealed }.toSet()
+        return copy(entries = entries - cells, pencil = pencil - cells, cursor = currentClue?.start ?: cursor)
     }
+
+    /** Gomme : efface toutes les lettres au crayon. */
+    fun erasePencil(): GameState = copy(entries = entries - pencil, pencil = emptySet())
+
+    private fun reveal(cells: Collection<Pos>): GameState = copy(
+        entries = entries + cells.associateWith { (puzzle[it] as Cell.LetterCell).solution },
+        revealed = revealed + cells.filter { entries[it] != (puzzle[it] as Cell.LetterCell).solution },
+        pencil = pencil - cells.toSet(),
+    )
+
+    /** Aide : révèle la première lettre du mot en cours. */
+    fun revealFirstLetter(): GameState = currentClue?.let { reveal(listOf(it.start)) } ?: this
+
+    /** Aide : révèle tout le mot en cours (chaque lettre corrigée compte comme une aide). */
+    fun revealWord(): GameState = currentClue?.let { reveal(it.cells) } ?: this
+
+    /** Révèle la lettre de la case sélectionnée (aide). */
+    fun revealCurrent(): GameState = reveal(listOf(cursor))
 
     /** Sérialisation compacte de la progression : une lettre ou '.' par case, ligne par ligne. */
     fun encodeEntries(): String = buildString {
@@ -86,6 +111,7 @@ data class GameState(
             encoded: String?,
             elapsedSeconds: Int = 0,
             revealed: String? = null,
+            pencil: String? = null,
         ): GameState {
             if (encoded == null || encoded.length != puzzle.width * puzzle.height) return GameState(puzzle)
             val revealedSet = decodePositions(revealed).filter(puzzle::isLetter).toSet()
@@ -95,7 +121,8 @@ data class GameState(
                     if (ch.isLetter() && puzzle.isLetter(p)) put(p, ch)
                 }
             }
-            return GameState(puzzle, entries, revealed = revealedSet, elapsedSeconds = elapsedSeconds)
+            val pencilSet = decodePositions(pencil).filter { it in entries }.toSet()
+            return GameState(puzzle, entries, revealed = revealedSet, elapsedSeconds = elapsedSeconds, pencil = pencilSet)
         }
 
         /** "r,c;r,c;…" ⇄ positions (pour sauvegarder les lettres révélées). */
