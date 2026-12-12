@@ -15,6 +15,8 @@ data class Settings(
     val nightMode: NightMode = NightMode.SYSTEME,
     val sound: Boolean = true,
     val vibration: Boolean = true,
+    /** Le tutoriel a déjà été montré (il s'affiche au premier lancement). */
+    val tutorialSeen: Boolean = false,
 )
 
 /** Réglages du joueur, gardés sur le téléphone (SharedPreferences). */
@@ -28,6 +30,7 @@ class SettingsRepository(context: Context) {
         nightMode = runCatching { NightMode.valueOf(prefs.getString("nightMode", null)!!) }.getOrDefault(NightMode.SYSTEME),
         sound = prefs.getBoolean("sound", true),
         vibration = prefs.getBoolean("vibration", true),
+        tutorialSeen = prefs.getBoolean("tutorialSeen", false),
     )
 
     fun update(transform: (Settings) -> Settings) {
@@ -37,6 +40,7 @@ class SettingsRepository(context: Context) {
             .putString("nightMode", s.nightMode.name)
             .putBoolean("sound", s.sound)
             .putBoolean("vibration", s.vibration)
+            .putBoolean("tutorialSeen", s.tutorialSeen)
             .apply()
         _settings.value = s
     }

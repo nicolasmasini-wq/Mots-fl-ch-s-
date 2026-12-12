@@ -35,6 +35,12 @@ import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.flow.map
+import fr.motsfleches.app.data.Progression
+import fr.motsfleches.core.Badge
+import fr.motsfleches.core.Daily
+import fr.motsfleches.core.PuzzleCode
+import java.time.LocalDate
 
 class PuzzleListViewModel(private val repo: PuzzleRepository, private val handle: SavedStateHandle) : ViewModel() {
     /** Niveau choisi (1 à 4), ou null pour tous les niveaux. Conservé si l'écran est recréé. */
@@ -64,13 +70,28 @@ class PuzzleListViewModel(private val repo: PuzzleRepository, private val handle
         viewModelScope.launch { repo.seedFromAssets() }
     }
 
-    /** Génère une grille aléatoire (niveau, thème facultatif) puis appelle [onReady] avec son identifiant. */
-    fun generate(level: Int, theme: Theme?, zen: Boolean, onReady: (String) -> Unit) {
+    /** Badges, série et grille du jour, recalculés à chaque score enregistré. */
+    val progression: StateFlow<Progression?> = repo.observeScores().map { Progression.of(it) }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
+    /** Thème de la grille du jour (affiché sur la carte). */
+    val daily = Daily(LocalDate.now())
+
+    fun openDaily(onReady: (String) -> Unit) = launchOpen(onReady) { repo.openDaily(daily) }
+
+    /** Ouvre la grille d'un code partagé. Renvoie false si le code est invalide. */
+    fun openCode(text: String, onReady: (String) -> Unit): Boolean {
+        val code = PuzzleCode.parse(text) ?: return false
+        launchOpen(onReady) { repo.openCode(code) }
+        return true
+    }
+
+    private fun launchOpen(onReady: (String) -> Unit, block: suspend () -> String) {
         if (_generating.value) return
         _generating.value = true
         viewModelScope.launch {
             try {
-                onReady(repo.generate(level, theme, zen))
+                onReady(block())
             } catch (e: GenerationException) {
                 _error.value = "La génération a échoué, réessaie."
             } finally {
@@ -78,6 +99,10 @@ class PuzzleListViewModel(private val repo: PuzzleRepository, private val handle
             }
         }
     }
+
+    /** Génère une grille aléatoire (niveau, thème facultatif) puis appelle [onReady] avec son identifiant. */
+    fun generate(level: Int, theme: Theme?, zen: Boolean, onReady: (String) -> Unit) =
+        launchOpen(onReady) { repo.generate(level, theme, zen) }
 
     companion object {
         val Factory = viewModelFactory {
@@ -98,6 +123,10 @@ data class GameUi(
     val flashing: Set<Pos> = emptySet(),
     /** Mode zen : ni chrono ni score. */
     val zen: Boolean = false,
+    /** Code de partage de la grille (null pour les anciennes grilles). */
+    val code: PuzzleCode? = null,
+    /** Badges gagnés avec cette grille (affichés sur l'écran de victoire). */
+    val newBadges: List<Badge> = emptyList(),
 )
 
 /** Les sons joués pendant la partie (si le son est activé dans les réglages). */
@@ -115,7 +144,7 @@ class GameViewModel(private val repo: PuzzleRepository, handle: SavedStateHandle
     init {
         viewModelScope.launch {
             val zen = repo.isZen(puzzleId)
-            _ui.value = repo.loadGame(puzzleId)?.let { GameUi(it, zen = zen) }
+            _ui.value = repo.loadGame(puzzleId)?.let { GameUi(it, zen = zen, code = PuzzleCode.fromPuzzleId(puzzleId)) }
             // Sauvegarde automatique, hors ligne, à chaque modification.
             _ui.filterNotNull().drop(1).debounce(500).collect { repo.saveProgress(it.game) }
         }
@@ -130,7 +159,12 @@ class GameViewModel(private val repo: PuzzleRepository, handle: SavedStateHandle
             val result = Scoring.result(after)
             _ui.value = before.copy(game = after, showErrors = false, victory = result)
             // En mode zen, pas de score enregistré.
-            if (!before.zen) viewModelScope.launch { repo.recordScore(after, result) }
+            if (!before.zen) viewModelScope.launch {
+                val had = repo.badges()
+                repo.recordScore(after, result)
+                val gained = (repo.badges() - had).sortedBy { it.ordinal }
+                if (gained.isNotEmpty()) _ui.update { it?.copy(newBadges = gained) }
+            }
         } else {
             _ui.value = before.copy(game = after, showErrors = false)
         }
@@ -192,6 +226,9 @@ class GameViewModel(private val repo: PuzzleRepository, handle: SavedStateHandle
 }
 
 class RecordsViewModel(private val repo: PuzzleRepository) : ViewModel() {
+    val progression: StateFlow<Progression?> = repo.observeScores().map { Progression.of(it) }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
     fun top(level: Int): Flow<List<ScoreEntity>> = repo.observeTopScores(level)
     val stats: StateFlow<List<LevelStats>> = repo.observeStats()
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())

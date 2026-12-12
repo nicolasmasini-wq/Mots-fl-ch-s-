@@ -63,6 +63,10 @@ import fr.motsfleches.core.Pos
 import fr.motsfleches.core.Scoring
 import fr.motsfleches.core.Theme
 import kotlinx.coroutines.delay
+import fr.motsfleches.core.Badge
+import fr.motsfleches.core.PuzzleCode
+import android.content.Context
+import android.content.Intent
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -115,6 +119,9 @@ fun GameScreen(
                 actions = {
                     if (current != null) {
                         if (current.zen) ZenChip() else TimerChip(current.game)
+                        current.code?.let { code ->
+                            TextButton(onClick = { shareCode(context, code) }) { Text("📤", fontSize = 18.sp) }
+                        }
                     }
                     TextButton(onClick = onSettings) { Text("⚙", color = Color.White, fontSize = 20.sp) }
                 },
@@ -145,6 +152,8 @@ fun GameScreen(
                 result = result,
                 zen = current.zen,
                 mystery = game.puzzle.mystery?.word,
+                newBadges = current.newBadges,
+                onShare = current.code?.let { code -> { shareCode(context, code) } },
                 onNewPuzzle = { vm.dismissVictory(); onNewPuzzle(level, game.puzzle.theme) },
                 onBackToList = { vm.dismissVictory(); onBack() },
                 onClose = vm::dismissVictory,
@@ -392,6 +401,8 @@ private fun VictoryDialog(
     result: Scoring.Result,
     zen: Boolean,
     mystery: String?,
+    newBadges: List<Badge>,
+    onShare: (() -> Unit)?,
     onNewPuzzle: () -> Unit,
     onBackToList: () -> Unit,
     onClose: () -> Unit,
@@ -426,6 +437,11 @@ private fun VictoryDialog(
                     Spacer(Modifier.height(8.dp))
                     Text("Mot mystère : $mystery", fontWeight = FontWeight.Bold, color = Palette.mystery)
                 }
+                if (newBadges.isNotEmpty()) {
+                    Spacer(Modifier.height(10.dp))
+                    Text(if (newBadges.size == 1) "Nouveau badge !" else "Nouveaux badges !", fontWeight = FontWeight.Bold, color = Palette.gold)
+                    newBadges.forEach { b -> Text("${b.emoji} ${b.label}", fontSize = 18.sp, color = Palette.ink) }
+                }
             }
         },
         // Le joueur choisit la suite : rien ne démarre tout seul.
@@ -439,6 +455,11 @@ private fun VictoryDialog(
                 }
                 TextButton(onClick = onNewPuzzle, enabled = armed, modifier = Modifier.fillMaxWidth()) {
                     Text("Nouvelle grille du même niveau")
+                }
+                if (onShare != null) {
+                    TextButton(onClick = onShare, enabled = armed, modifier = Modifier.fillMaxWidth()) {
+                        Text("📤 Défier un ami sur cette grille")
+                    }
                 }
             }
         },
@@ -471,4 +492,15 @@ private fun Key(label: String, modifier: Modifier, onClick: () -> Unit) {
             Text(label, fontSize = 19.sp, fontWeight = FontWeight.SemiBold, color = Palette.ink)
         }
     }
+}
+
+/** Partage le code de la grille (SMS, WhatsApp, mail…) : l'ami le tape dans « Nouvelle grille ». */
+fun shareCode(context: Context, code: PuzzleCode) {
+    val text = "Je te défie aux mots fléchés ! Ouvre l'appli, touche « Nouvelle grille » puis « J'ai un code » " +
+        "et tape : ${code.text}"
+    val send = Intent(Intent.ACTION_SEND).apply {
+        type = "text/plain"
+        putExtra(Intent.EXTRA_TEXT, text)
+    }
+    context.startActivity(Intent.createChooser(send, "Partager la grille"))
 }

@@ -54,6 +54,11 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Switch
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.ui.text.input.KeyboardCapitalization
+import fr.motsfleches.app.data.Progression
+import fr.motsfleches.core.Daily
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -62,6 +67,9 @@ fun PuzzleListScreen(
     onRecords: () -> Unit,
     onSettings: () -> Unit,
     onStats: () -> Unit,
+    onBadges: () -> Unit,
+    showTutorial: Boolean,
+    onTutorialDone: () -> Unit,
     vm: PuzzleListViewModel = viewModel(factory = PuzzleListViewModel.Factory),
 ) {
     val puzzles by vm.puzzles.collectAsStateWithLifecycle()
@@ -69,13 +77,23 @@ fun PuzzleListScreen(
     val generating by vm.generating.collectAsStateWithLifecycle()
     val error by vm.error.collectAsStateWithLifecycle()
     val lastUnfinished by vm.lastUnfinished.collectAsStateWithLifecycle()
+    val progression by vm.progression.collectAsStateWithLifecycle()
     var askLevel by remember { mutableStateOf(false) }
+    var askCode by remember { mutableStateOf(false) }
 
+    if (showTutorial) TutorialDialog(onDone = onTutorialDone)
     if (askLevel) {
         NewPuzzleDialog(
             initialLevel = level ?: 1,
             onCreate = { lvl, theme, zen -> askLevel = false; vm.generate(lvl, theme, zen, onOpen) },
+            onCode = { askLevel = false; askCode = true },
             onDismiss = { askLevel = false },
+        )
+    }
+    if (askCode) {
+        CodeDialog(
+            onSubmit = { text -> vm.openCode(text) { id -> askCode = false; onOpen(id) } },
+            onDismiss = { askCode = false },
         )
     }
     error?.let { msg ->
@@ -92,6 +110,7 @@ fun PuzzleListScreen(
             TopAppBar(
                 title = { Text("Mots fléchés", style = MaterialTheme.typography.headlineSmall) },
                 actions = {
+                    TextButton(onClick = onBadges) { Text("🎖", fontSize = 20.sp) }
                     TextButton(onClick = onRecords) { Text("🏆", fontSize = 20.sp) }
                     TextButton(onClick = onStats) { Text("📊", fontSize = 20.sp) }
                     TextButton(onClick = onSettings) { Text("⚙", color = Color.White, fontSize = 20.sp) }
@@ -116,7 +135,9 @@ fun PuzzleListScreen(
         },
     ) { padding ->
         Column(Modifier.padding(padding)) {
-            lastUnfinished?.let { p -> ContinueCard(p, onOpen) }
+            DailyCard(vm.daily, progression, onPlay = { vm.openDaily(onOpen) })
+            lastUnfinished?.takeIf { !it.id.startsWith(Daily.ID_PREFIX) || progression?.today == null }
+                ?.let { p -> ContinueCard(p, onOpen) }
             LevelPicker(level, onSelect = vm::selectLevel)
             val list = puzzles
             when {
@@ -157,7 +178,12 @@ private fun ContinueCard(p: PuzzleSummary, onOpen: (String) -> Unit) {
 
 /** Nouvelle grille : choix du niveau, du thème (ou sans thème) et du mode zen. */
 @Composable
-private fun NewPuzzleDialog(initialLevel: Int, onCreate: (Int, Theme?, Boolean) -> Unit, onDismiss: () -> Unit) {
+private fun NewPuzzleDialog(
+    initialLevel: Int,
+    onCreate: (Int, Theme?, Boolean) -> Unit,
+    onCode: () -> Unit,
+    onDismiss: () -> Unit,
+) {
     var lvl by rememberSaveable { mutableIntStateOf(initialLevel) }
     var themeName by rememberSaveable { mutableStateOf<String?>(null) }
     var zen by rememberSaveable { mutableStateOf(false) }
@@ -204,9 +230,77 @@ private fun NewPuzzleDialog(initialLevel: Int, onCreate: (Int, Theme?, Boolean) 
                     }
                     Switch(checked = zen, onCheckedChange = { zen = it })
                 }
+                Spacer(Modifier.height(4.dp))
+                OutlinedButton(onClick = onCode, modifier = Modifier.fillMaxWidth()) {
+                    Text("🔑 J'ai un code")
+                }
             }
         },
         confirmButton = { Button(onClick = { onCreate(lvl, theme, zen) }) { Text("Créer la grille") } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text("Annuler") } },
+    )
+}
+
+/** Grille du jour : la même pour tout le monde, avec la série de jours réussis. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun DailyCard(daily: Daily, progression: Progression?, onPlay: () -> Unit) {
+    val done = progression?.today
+    val streak = progression?.currentStreak ?: 0
+    val theme = daily.code.theme
+    Card(
+        onClick = onPlay,
+        colors = CardDefaults.cardColors(containerColor = Palette.mystery),
+        modifier = Modifier.fillMaxWidth().padding(start = 12.dp, end = 12.dp, top = 10.dp),
+    ) {
+        Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text("📅", fontSize = 28.sp)
+            Spacer(Modifier.width(12.dp))
+            Column(Modifier.weight(1f)) {
+                Text("Grille du jour", fontWeight = FontWeight.Bold, color = Color.White, fontSize = 18.sp)
+                Text(
+                    (if (theme == null) "🎲 Sans thème" else "${theme.emoji} ${theme.label}") + " · " + LEVEL_NAMES.getValue(Daily.LEVEL),
+                    color = Color.White,
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+                Text(
+                    if (streak > 0) "🔥 Série : $streak jour" + (if (streak > 1) "s" else "") else "Lance ta série de jours !",
+                    color = Color.White,
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+            }
+            if (done != null) {
+                Text("★".repeat(done.stars) + "☆".repeat(3 - done.stars), color = Palette.gold, fontSize = 22.sp)
+            } else {
+                Text("Jouer ›", color = Color.White, fontWeight = FontWeight.Bold)
+            }
+        }
+    }
+}
+
+/** Saisie du code d'une grille partagée par un ami. */
+@Composable
+private fun CodeDialog(onSubmit: (String) -> Boolean, onDismiss: () -> Unit) {
+    var text by rememberSaveable { mutableStateOf("") }
+    var invalid by remember { mutableStateOf(false) }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("Grille d'un ami") },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text("Tape le code reçu, par exemple 21-K7Q2M9.")
+                OutlinedTextField(
+                    value = text,
+                    onValueChange = { text = it.uppercase(); invalid = false },
+                    singleLine = true,
+                    isError = invalid,
+                    label = { Text("Code") },
+                    keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters),
+                )
+                if (invalid) Text("Ce code n'existe pas. Vérifie-le.", color = MaterialTheme.colorScheme.error)
+            }
+        },
+        confirmButton = { Button(onClick = { invalid = !onSubmit(text) }) { Text("Jouer") } },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Annuler") } },
     )
 }

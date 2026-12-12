@@ -130,6 +130,12 @@ interface ScoreDao {
     @Insert
     suspend fun insert(score: ScoreEntity)
 
+    @Query("SELECT * FROM scores ORDER BY finishedAt")
+    fun observeAll(): Flow<List<ScoreEntity>>
+
+    @Query("SELECT * FROM scores ORDER BY finishedAt")
+    suspend fun all(): List<ScoreEntity>
+
     /** Les meilleurs scores d'un niveau. */
     @Query("SELECT * FROM scores WHERE level = :level ORDER BY score DESC, seconds ASC LIMIT :limit")
     fun observeTop(level: Int, limit: Int): Flow<List<ScoreEntity>>

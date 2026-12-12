@@ -4,11 +4,15 @@ import android.content.Context
 import fr.motsfleches.app.sync.RemoteCatalog
 import fr.motsfleches.core.Dictionary
 import fr.motsfleches.core.GameState
-import fr.motsfleches.core.PuzzleGenerator
 import fr.motsfleches.core.Puzzle
 import fr.motsfleches.core.PuzzleParser
 import fr.motsfleches.core.Scoring
 import fr.motsfleches.core.Theme
+import fr.motsfleches.core.Badge
+import fr.motsfleches.core.Daily
+import fr.motsfleches.core.PuzzleCode
+import fr.motsfleches.core.PuzzleDto
+import java.time.LocalDate
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -34,24 +38,37 @@ class PuzzleRepository(
     private var seeded = false
 
     /** Dictionnaire du générateur, chargé une seule fois (à la première génération). */
-    private val generator by lazy { PuzzleGenerator(Dictionary.loadDefault()) }
+    private val dictionary by lazy { Dictionary.loadDefault() }
 
     /**
      * Génère une grille aléatoire du niveau demandé, entièrement hors ligne, l'enregistre
-     * et renvoie son identifiant.
+     * et renvoie son identifiant. Chaque grille a un code de partage (voir [PuzzleCode]).
      */
-    suspend fun generate(level: Int, theme: Theme? = null, zen: Boolean = false): String {
-        val now = System.currentTimeMillis()
-        val number = now % 100_000
-        val title = if (theme == null) "Grille aléatoire n° $number" else "${theme.emoji} ${theme.label} n° $number"
-        val dto = withContext(Dispatchers.Default) {
-            generator.generateDto(level, id = "gen-$level-$now", title = title, theme = theme)
-        }
+    suspend fun generate(level: Int, theme: Theme? = null, zen: Boolean = false): String =
+        openCode(PuzzleCode.random(level, theme), zen)
+
+    /** Ouvre la grille d'un code (la crée si elle n'existe pas encore sur ce téléphone). */
+    suspend fun openCode(code: PuzzleCode, zen: Boolean = false): String =
+        ensure(code.puzzleId, code.level, zen) { code.generate(dictionary) }
+
+    /** Ouvre la grille du jour (la même pour tout le monde), en la créant si besoin. */
+    suspend fun openDaily(daily: Daily = Daily(LocalDate.now())): String =
+        ensure(daily.puzzleId, Daily.LEVEL, zen = false) { daily.generate(dictionary) }
+
+    private suspend fun ensure(id: String, level: Int, zen: Boolean, make: () -> PuzzleDto): String {
+        if (withContext(Dispatchers.IO) { puzzleDao.get(id) } != null) return id
+        val dto = withContext(Dispatchers.Default) { make() }
         withContext(Dispatchers.IO) {
+            val now = System.currentTimeMillis()
             puzzleDao.insertAll(listOf(PuzzleEntity(dto.id, dto.title, level, PuzzleParser.toJson(dto), "generated", now, zen)))
         }
-        return dto.id
+        return id
     }
+
+    /** Tous les scores (pour les badges et la série de grilles du jour). */
+    fun observeScores(): Flow<List<ScoreEntity>> = scoreDao.observeAll()
+
+    suspend fun badges(): Set<Badge> = withContext(Dispatchers.IO) { Progression.of(scoreDao.all()).badges }
 
     fun observeSummaries(): Flow<List<PuzzleSummary>> = puzzleDao.observeSummaries()
 

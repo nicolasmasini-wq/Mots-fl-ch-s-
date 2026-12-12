@@ -30,7 +30,13 @@ class MainActivity : ComponentActivity() {
                             onRecords = { nav.navigate("records") },
                             onSettings = { nav.navigate("settings") },
                             onStats = { nav.navigate("stats") },
+                            onBadges = { nav.navigate("badges") },
+                            showTutorial = !settings.tutorialSeen,
+                            onTutorialDone = { app.settings.update { it.copy(tutorialSeen = true) } },
                         )
+                    }
+                    composable("badges") {
+                        BadgesScreen(onBack = { nav.popBackStack() })
                     }
                     composable("stats") {
                         StatsScreen(onBack = { nav.popBackStack() })

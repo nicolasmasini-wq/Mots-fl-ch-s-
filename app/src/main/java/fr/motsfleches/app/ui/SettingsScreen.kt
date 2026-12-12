@@ -118,6 +118,11 @@ fun SettingsScreen(settings: Settings, onChange: ((Settings) -> Settings) -> Uni
                     Switch(checked = settings.vibration, onCheckedChange = { on -> onChange { it.copy(vibration = on) } })
                 }
             }
+            Section("Aide") {
+                TextButton(onClick = { onChange { it.copy(tutorialSeen = false) }; onBack() }) {
+                    Text("📖 Revoir le tutoriel")
+                }
+            }
         }
     }
 }

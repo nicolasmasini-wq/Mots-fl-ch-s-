@@ -69,7 +69,7 @@ Il contient environ 1 760 mots. Plus il est riche, plus les grilles sont variée
 
 « Nouvelle grille » propose un niveau puis un thème : 🎬 Cinéma, ⚽ Sport, 🌍 Géographie, 🍳 Cuisine,
 🎓 Culture générale, ou 🎲 Sans thème. Les mots du thème (fichier
-`core/src/main/resources/fr/motsfleches/core/themes.tsv`, environ 140 à 170 par thème) sont placés en
+`core/src/main/resources/fr/motsfleches/core/themes.tsv`, environ 650 à 700 par thème) sont placés en
 priorité avec une définition propre au thème, et le mot mystère est pris dans le thème. Le reste de la
 grille est complété avec le dictionnaire général.
 
@@ -96,3 +96,12 @@ La grille d'exemple est de niveau 1 : il faudra des grilles des niveaux 2 à 4.
 
 Toucher une case la sélectionne, la toucher à nouveau change de sens. Toucher une définition
 sélectionne son mot. Clavier AZERTY intégré, boutons « Vérifier » et « Révéler la lettre ».
+
+## Grille du jour, codes de partage et badges
+
+- **Grille du jour** (`core/Daily.kt`) : calculée hors ligne à partir de la date, donc la même pour tout le
+  monde ; niveau Moyen, thème qui tourne chaque jour. La série (`Streak`) compte les jours réussis d'affilée.
+- **Code de partage** (`core/PuzzleCode.kt`) : « 21-K7Q2M9 » = niveau 2, thème 1 (Cinéma), graine du générateur.
+  Le même code redonne la même grille sur un téléphone qui a la même version de l'appli.
+- **Badges** (`core/Badges.kt`) : calculés à partir des scores enregistrés, rien d'autre à stocker.
+- **Tutoriel** au premier lancement, à revoir depuis les réglages.
