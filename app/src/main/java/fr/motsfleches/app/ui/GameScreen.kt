@@ -63,9 +63,16 @@ import fr.motsfleches.core.Pos
 import fr.motsfleches.core.Scoring
 import fr.motsfleches.core.Theme
 import kotlinx.coroutines.delay
-import androidx.compose.foundation.gestures.detectTransformGestures
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.calculatePan
+import androidx.compose.foundation.gestures.calculateZoom
+import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.isImeVisible
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.runtime.mutableFloatStateOf
@@ -90,7 +97,7 @@ import fr.motsfleches.core.PuzzleCode
 import android.content.Context
 import android.content.Intent
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun GameScreen(
     onBack: () -> Unit,
@@ -178,7 +185,7 @@ fun GameScreen(
             Modifier.fillMaxSize().padding(padding).consumeWindowInsets(padding).imePadding()
                 .padding(horizontal = 8.dp, vertical = 6.dp),
         ) {
-            MysteryBar(game)
+            MysteryBar(game, compact = systemKeyboard && WindowInsets.isImeVisible)
             PuzzleGrid(
                 game, errors + current.flashing, current.flashing,
                 onTap = { vm.tap(it); openKeyboard() },
@@ -292,9 +299,32 @@ private fun TimerChip(game: GameState) {
 
 /** Le mot mystère : une case numérotée par lettre, remplie au fur et à mesure. */
 @Composable
-private fun MysteryBar(game: GameState) {
+private fun MysteryBar(game: GameState, compact: Boolean = false) {
     val mystery = game.puzzle.mystery ?: return
     val letters = game.mysteryLetters
+    if (compact) {
+        // Clavier ouvert : version sur une ligne, pour laisser de la place à la grille.
+        Surface(color = MaterialTheme.colorScheme.secondaryContainer, shape = RoundedCornerShape(10.dp), modifier = Modifier.fillMaxWidth()) {
+            Row(Modifier.padding(horizontal = 8.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text(mystery.hint, style = MaterialTheme.typography.labelMedium, color = Palette.ink, maxLines = 1, modifier = Modifier.weight(1f))
+                Spacer(Modifier.width(6.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+                    letters.forEachIndexed { i, ch ->
+                        Box(
+                            Modifier.size(22.dp)
+                                .background(if (ch != null) Palette.mystery else Palette.cell, RoundedCornerShape(4.dp))
+                                .border(1.dp, Palette.mystery, RoundedCornerShape(4.dp)),
+                            contentAlignment = Alignment.Center,
+                        ) {
+                            if (ch != null) Text("$ch", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                            else Text("${i + 1}", color = Palette.mystery, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+                        }
+                    }
+                }
+            }
+        }
+        return
+    }
     Surface(color = MaterialTheme.colorScheme.secondaryContainer, shape = RoundedCornerShape(12.dp), modifier = Modifier.fillMaxWidth()) {
         Column(Modifier.padding(8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Text(
@@ -338,13 +368,30 @@ private fun PuzzleGrid(
     var offset by remember { mutableStateOf(Offset.Zero) }
     BoxWithConstraints(
         modifier.fillMaxWidth().clipToBounds().pointerInput(Unit) {
-            detectTransformGestures { _, pan, zoom, _ ->
-                val newScale = (scale * zoom).coerceIn(1f, 3f)
-                val maxX = size.width * (newScale - 1f) / 2f
-                val maxY = size.height * (newScale - 1f) / 2f
-                offset = if (newScale <= 1f) Offset.Zero
-                else Offset((offset.x + pan.x).coerceIn(-maxX, maxX), (offset.y + pan.y).coerceIn(-maxY, maxY))
-                scale = newScale
+            // Les gestes sont lus avant les cases (passe « Initial ») : sinon le clic des cases
+            // annule le geste. Deux doigts = zoom ; un doigt qui glisse = déplacement si agrandie.
+            awaitEachGesture {
+                awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
+                var dragged = 0f
+                do {
+                    val event = awaitPointerEvent(PointerEventPass.Initial)
+                    val fingers = event.changes.count { it.pressed }
+                    val zoom = event.calculateZoom()
+                    val pan = event.calculatePan()
+                    dragged += pan.getDistance()
+                    val pinching = fingers >= 2
+                    val panning = fingers == 1 && scale > 1.01f && dragged > viewConfiguration.touchSlop
+                    if (pinching || panning) {
+                        val newScale = if (pinching) (scale * zoom).coerceIn(1f, 3f) else scale
+                        val maxX = size.width * (newScale - 1f) / 2f
+                        val maxY = size.height * (newScale - 1f) / 2f
+                        offset = if (newScale <= 1.01f) Offset.Zero
+                        else Offset((offset.x + pan.x).coerceIn(-maxX, maxX), (offset.y + pan.y).coerceIn(-maxY, maxY))
+                        scale = newScale
+                        // Le geste n'est pas un clic sur une case.
+                        event.changes.forEach { it.consume() }
+                    }
+                } while (event.changes.any { it.pressed })
             }
         },
         contentAlignment = Alignment.Center,
