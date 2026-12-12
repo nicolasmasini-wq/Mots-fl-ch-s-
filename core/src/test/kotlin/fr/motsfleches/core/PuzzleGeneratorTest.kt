@@ -52,7 +52,7 @@ class PuzzleGeneratorTest {
                 p.clues.forEach { c ->
                     val e = known.getValue(c.answer)
                     assertTrue(e.level in cfg.wordLevels)
-                    assertTrue(c.text in e.clues)
+                    assertTrue(c.text in e.clues + e.hardClues)
                 }
                 assertTrue(GameState(p).puzzle.letterPositions.isNotEmpty())
             }

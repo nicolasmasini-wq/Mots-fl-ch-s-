@@ -17,10 +17,10 @@ object Scoring {
     data class Result(val score: Int, val stars: Int, val seconds: Int, val revealed: Int)
 
     fun targetSeconds(level: Int): Int = when (level) {
-        1 -> 4 * 60
-        2 -> 7 * 60
-        3 -> 10 * 60
-        else -> 14 * 60
+        1 -> 7 * 60
+        2 -> 10 * 60
+        3 -> 15 * 60
+        else -> 20 * 60
     }
 
     /** Secondes restantes au compte à rebours (0 une fois le temps cible dépassé). */

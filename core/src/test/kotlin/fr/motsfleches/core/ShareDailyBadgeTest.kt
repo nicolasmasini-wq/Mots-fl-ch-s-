@@ -56,3 +56,25 @@ class ShareDailyBadgeTest {
         assertEquals(Theme.GEO, Badge.themeOf(PuzzleCode(1, Theme.GEO, 5).puzzleId, "?"))
     }
 }
+
+class HardLevelTest {
+    @Test fun `les niveaux difficiles utilisent des définitions subtiles`() {
+        val dictionary = Dictionary.loadDefault()
+        for (level in 3..4) {
+            var hard = 0; var total = 0; var rare = 0
+            repeat(5) { i ->
+                val p = PuzzleGenerator(dictionary, Random(100L + i)).generate(level)
+                val known = dictionary.entries.associateBy { it.word }
+                p.clues.forEach { c ->
+                    total++
+                    val e = known.getValue(c.answer)
+                    if (c.text in e.hardClues) hard++
+                    if (e.level >= 3) rare++
+                }
+                if (i == 0) println("HARD niveau $level : " + p.clues.take(12).joinToString(" ; ") { "${it.answer}=${it.text}" })
+            }
+            println("HARD niveau $level : ${hard * 100 / total} % de définitions difficiles, ${rare * 100 / total} % de mots rares")
+            assertTrue(hard > 0)
+        }
+    }
+}

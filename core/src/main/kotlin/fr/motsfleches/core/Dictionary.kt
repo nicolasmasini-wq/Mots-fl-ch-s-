@@ -18,9 +18,17 @@ data class WordEntry(
     val level: Int,
     val clues: List<String>,
     val themeClues: Map<Theme, List<String>> = emptyMap(),
+    /** Définitions plus subtiles, pour les niveaux Difficile et Expert. */
+    val hardClues: List<String> = emptyList(),
 ) {
-    /** Définitions à utiliser pour une grille du thème donné (générales si le mot n'en a pas). */
-    fun cluesFor(theme: Theme?): List<String> = theme?.let { themeClues[it] }?.takeIf { it.isNotEmpty() } ?: clues
+    /**
+     * Définitions à utiliser pour une grille du thème donné (générales si le mot n'en a pas).
+     * Avec [hard], les définitions difficiles passent devant les définitions générales.
+     */
+    fun cluesFor(theme: Theme?, hard: Boolean = false): List<String> =
+        theme?.let { themeClues[it] }?.takeIf { it.isNotEmpty() }
+            ?: hardClues.takeIf { hard && it.isNotEmpty() }
+            ?: clues
 
     fun inTheme(theme: Theme?) = theme != null && themeClues.containsKey(theme)
 }
@@ -40,11 +48,13 @@ class Dictionary(entries: List<WordEntry>) {
         .map { (word, list) ->
             val themes = list.flatMap { it.themeClues.entries }.groupBy({ it.key }, { it.value })
                 .mapValues { (_, v) -> v.flatten().distinct() }
+            val hard = list.flatMap { it.hardClues }.distinct()
             WordEntry(
                 word,
                 list.minOf { it.level },
-                list.flatMap { it.clues }.distinct().ifEmpty { themes.values.flatten().distinct() },
+                list.flatMap { it.clues }.distinct().ifEmpty { hard }.ifEmpty { themes.values.flatten().distinct() },
                 themes,
+                hard,
             )
         }
 
@@ -57,7 +67,8 @@ class Dictionary(entries: List<WordEntry>) {
         fun loadDefault(): Dictionary {
             fun read(name: String) =
                 Dictionary::class.java.getResourceAsStream(name)!!.bufferedReader().use { it.readText() }
-            return Dictionary(parseEntries(read("dictionnaire.tsv")) + parseThemeEntries(read("themes.tsv")))
+            val hard = parseEntries(read("difficile.tsv")).map { WordEntry(it.word, it.level, emptyList(), hardClues = it.clues) }
+            return Dictionary(parseEntries(read("dictionnaire.tsv")) + parseThemeEntries(read("themes.tsv")) + hard)
         }
 
         fun parse(text: String): Dictionary = Dictionary(parseEntries(text))
