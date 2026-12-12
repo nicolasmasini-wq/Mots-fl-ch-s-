@@ -118,6 +118,16 @@ fun SettingsScreen(settings: Settings, onChange: ((Settings) -> Settings) -> Uni
                     Switch(checked = settings.vibration, onCheckedChange = { on -> onChange { it.copy(vibration = on) } })
                 }
             }
+            Section("Clavier") {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        if (settings.systemKeyboard) "⌨️ Clavier du téléphone" else "🔤 Clavier AZERTY de l'appli",
+                        modifier = Modifier.weight(1f),
+                        style = MaterialTheme.typography.bodyLarge,
+                    )
+                    Switch(checked = settings.systemKeyboard, onCheckedChange = { on -> onChange { it.copy(systemKeyboard = on) } })
+                }
+            }
             Section("Aide") {
                 TextButton(onClick = { onChange { it.copy(tutorialSeen = false) }; onBack() }) {
                     Text("📖 Revoir le tutoriel")

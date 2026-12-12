@@ -63,6 +63,26 @@ import fr.motsfleches.core.Pos
 import fr.motsfleches.core.Scoring
 import fr.motsfleches.core.Theme
 import kotlinx.coroutines.delay
+import androidx.compose.foundation.gestures.detectTransformGestures
+import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
+import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.KeyboardCapitalization
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.TextFieldValue
+import androidx.compose.ui.zIndex
 import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.ui.draw.shadow
 import fr.motsfleches.core.Badge
@@ -78,6 +98,8 @@ fun GameScreen(
     onSettings: () -> Unit,
     soundEnabled: Boolean,
     vibrationEnabled: Boolean,
+    /** Clavier du téléphone (par défaut) ou clavier AZERTY intégré. */
+    systemKeyboard: Boolean,
     vm: GameViewModel = viewModel(factory = GameViewModel.Factory),
 ) {
     val ui by vm.ui.collectAsStateWithLifecycle()
@@ -142,12 +164,33 @@ fun GameScreen(
         }
         val game = current.game
         val errors = if (current.showErrors) game.errors() else emptySet()
-        Column(Modifier.fillMaxSize().padding(padding).padding(horizontal = 8.dp, vertical = 6.dp)) {
+        // Clavier du téléphone : un champ invisible reçoit les lettres, une par une.
+        val focus = remember { FocusRequester() }
+        val keyboard = LocalSoftwareKeyboardController.current
+        fun openKeyboard() {
+            if (!systemKeyboard || game.isSolved) return
+            runCatching { focus.requestFocus() }
+            keyboard?.show()
+        }
+        LaunchedEffect(systemKeyboard) { if (systemKeyboard) { delay(300); openKeyboard() } }
+        LaunchedEffect(current.victory != null) { if (current.victory != null) keyboard?.hide() }
+        Column(
+            Modifier.fillMaxSize().padding(padding).consumeWindowInsets(padding).imePadding()
+                .padding(horizontal = 8.dp, vertical = 6.dp),
+        ) {
             MysteryBar(game)
-            PuzzleGrid(game, errors + current.flashing, current.flashing, onTap = vm::tap, modifier = Modifier.weight(1f).padding(vertical = 6.dp))
+            PuzzleGrid(
+                game, errors + current.flashing, current.flashing,
+                onTap = { vm.tap(it); openKeyboard() },
+                modifier = Modifier.weight(1f).padding(vertical = 6.dp),
+            )
             ClueBar(game.currentClue, solved = game.isSolved)
             Toolbar(game = game, zen = current.zen, vm = vm)
-            AzertyKeyboard(onLetter = vm::type, onBackspace = vm::backspace)
+            if (systemKeyboard) {
+                SystemKeyboardInput(focus, onLetter = vm::type, onBackspace = vm::backspace)
+            } else {
+                AzertyKeyboard(onLetter = vm::type, onBackspace = vm::backspace)
+            }
         }
         current.victory?.let { result ->
             VictoryDialog(
@@ -290,9 +333,37 @@ private fun PuzzleGrid(
 ) {
     val puzzle = game.puzzle
     val word = game.currentClue?.cells.orEmpty().toSet()
-    BoxWithConstraints(modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+    // Zoom à deux doigts (jusqu'à ×3), puis déplacement au doigt une fois la grille agrandie.
+    var scale by remember { mutableFloatStateOf(1f) }
+    var offset by remember { mutableStateOf(Offset.Zero) }
+    BoxWithConstraints(
+        modifier.fillMaxWidth().clipToBounds().pointerInput(Unit) {
+            detectTransformGestures { _, pan, zoom, _ ->
+                val newScale = (scale * zoom).coerceIn(1f, 3f)
+                val maxX = size.width * (newScale - 1f) / 2f
+                val maxY = size.height * (newScale - 1f) / 2f
+                offset = if (newScale <= 1f) Offset.Zero
+                else Offset((offset.x + pan.x).coerceIn(-maxX, maxX), (offset.y + pan.y).coerceIn(-maxY, maxY))
+                scale = newScale
+            }
+        },
+        contentAlignment = Alignment.Center,
+    ) {
         val cell: Dp = minOf(maxWidth / puzzle.width, maxHeight / puzzle.height)
-        Column(Modifier.border(2.dp, Palette.ink)) {
+        if (scale > 1.01f) {
+            Surface(
+                shape = RoundedCornerShape(50),
+                color = Palette.ink.copy(alpha = 0.85f),
+                modifier = Modifier.align(Alignment.TopEnd).padding(4.dp).zIndex(1f)
+                    .clickable { scale = 1f; offset = Offset.Zero },
+            ) { Text("↺ Taille normale", color = Color.White, fontSize = 13.sp, modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)) }
+        }
+        Column(
+            Modifier.graphicsLayer {
+                scaleX = scale; scaleY = scale
+                translationX = offset.x; translationY = offset.y
+            }.border(2.dp, Palette.ink),
+        ) {
             for (r in 0 until puzzle.height) Row {
                 for (c in 0 until puzzle.width) {
                     val pos = Pos(r, c)
@@ -475,6 +546,33 @@ private fun VictoryDialog(
                 }
             }
         },
+    )
+}
+
+/**
+ * Saisie avec le clavier du téléphone : un champ invisible qui garde toujours un espace.
+ * Chaque lettre tapée est envoyée à la grille ; effacer l'espace = touche « effacer ».
+ * Type « mot de passe » : ni correcteur ni suggestions.
+ */
+@Composable
+private fun SystemKeyboardInput(focus: FocusRequester, onLetter: (Char) -> Unit, onBackspace: () -> Unit) {
+    val empty = TextFieldValue(" ", TextRange(1))
+    var value by remember { mutableStateOf(empty) }
+    BasicTextField(
+        value = value,
+        onValueChange = { v ->
+            if (v.text.isEmpty()) onBackspace()
+            else v.text.filter { it != ' ' }.forEach { ch -> GameState.normalize(ch)?.let(onLetter) }
+            value = empty
+        },
+        singleLine = true,
+        keyboardOptions = KeyboardOptions(
+            capitalization = KeyboardCapitalization.Characters,
+            autoCorrectEnabled = false,
+            keyboardType = KeyboardType.Password,
+            imeAction = ImeAction.Done,
+        ),
+        modifier = Modifier.size(1.dp).alpha(0f).focusRequester(focus),
     )
 }
 

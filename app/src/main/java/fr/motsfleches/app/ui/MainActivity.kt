@@ -55,6 +55,7 @@ class MainActivity : ComponentActivity() {
                             onSettings = { nav.navigate("settings") },
                             soundEnabled = settings.sound,
                             vibrationEnabled = settings.vibration,
+                            systemKeyboard = settings.systemKeyboard,
                         )
                     }
                     composable("records") {

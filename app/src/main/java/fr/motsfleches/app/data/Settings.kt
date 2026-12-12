@@ -17,6 +17,8 @@ data class Settings(
     val vibration: Boolean = true,
     /** Le tutoriel a déjà été montré (il s'affiche au premier lancement). */
     val tutorialSeen: Boolean = false,
+    /** Clavier du téléphone (vrai) ou clavier AZERTY intégré à l'appli (faux). */
+    val systemKeyboard: Boolean = true,
 )
 
 /** Réglages du joueur, gardés sur le téléphone (SharedPreferences). */
@@ -31,6 +33,7 @@ class SettingsRepository(context: Context) {
         sound = prefs.getBoolean("sound", true),
         vibration = prefs.getBoolean("vibration", true),
         tutorialSeen = prefs.getBoolean("tutorialSeen", false),
+        systemKeyboard = prefs.getBoolean("systemKeyboard", true),
     )
 
     fun update(transform: (Settings) -> Settings) {
@@ -41,6 +44,7 @@ class SettingsRepository(context: Context) {
             .putBoolean("sound", s.sound)
             .putBoolean("vibration", s.vibration)
             .putBoolean("tutorialSeen", s.tutorialSeen)
+            .putBoolean("systemKeyboard", s.systemKeyboard)
             .apply()
         _settings.value = s
     }
