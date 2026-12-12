@@ -14,8 +14,8 @@ android {
         applicationId = "fr.motsfleches.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 9
-        versionName = "0.7.0"
+        versionCode = 10
+        versionName = "0.7.1"
         // Adresse du serveur de grilles. Vide = mode 100 % hors ligne (grilles embarquées seulement).
         buildConfigField("String", "PUZZLE_SERVER_URL", "\"\"")
     }

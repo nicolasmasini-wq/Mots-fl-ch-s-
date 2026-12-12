@@ -63,6 +63,8 @@ import fr.motsfleches.core.Pos
 import fr.motsfleches.core.Scoring
 import fr.motsfleches.core.Theme
 import kotlinx.coroutines.delay
+import androidx.compose.foundation.layout.defaultMinSize
+import androidx.compose.ui.draw.shadow
 import fr.motsfleches.core.Badge
 import fr.motsfleches.core.PuzzleCode
 import android.content.Context
@@ -328,13 +330,23 @@ private fun PuzzleGrid(
 private fun LetterCellView(letter: Char?, number: Int?, background: Color, color: Color, size: Dp, modifier: Modifier) {
     Box(modifier.background(background)) {
         if (number != null) {
-            // Numéro de la lettre du mot mystère, dans un coin rond.
+            // Numéro de la lettre du mot mystère : étiquette en relief dans le coin (style « F »).
+            val tag = RoundedCornerShape(bottomEnd = size * 0.18f)
             Box(
-                Modifier.align(Alignment.TopStart).padding(1.dp).size(size * 0.36f)
-                    .background(Palette.mystery, RoundedCornerShape(50)),
+                Modifier.align(Alignment.TopStart)
+                    .defaultMinSize(minWidth = size * 0.34f, minHeight = size * 0.38f)
+                    .shadow(2.dp, tag)
+                    .background(Palette.mystery, tag)
+                    .padding(horizontal = 2.dp),
                 contentAlignment = Alignment.Center,
             ) {
-                Text("$number", color = Color.White, fontSize = (size.value * 0.2f).sp, fontWeight = FontWeight.Bold)
+                Text(
+                    "$number",
+                    color = Color.White,
+                    fontSize = (size.value * 0.29f).sp,
+                    lineHeight = (size.value * 0.32f).sp,
+                    fontWeight = FontWeight.ExtraBold,
+                )
             }
         }
         Text(
