@@ -47,6 +47,11 @@ class MainActivity : ComponentActivity() {
                             onNewPuzzle = { level, theme ->
                                 // Enchaîner : nouvelle grille du même niveau et du même thème.
                                 scope.launch {
+                                    if (!app.gate.check(level, theme)) {
+                                        // Limite gratuite atteinte : retour à l'accueil, qui affiche l'offre Premium.
+                                        nav.popBackStack("list", inclusive = false)
+                                        return@launch
+                                    }
                                     runCatching { app.repository.generate(level, theme) }.onSuccess { id ->
                                         nav.navigate("game/$id") { popUpTo("list") }
                                     }

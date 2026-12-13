@@ -59,6 +59,7 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import fr.motsfleches.app.data.Progression
 import fr.motsfleches.core.Daily
+import fr.motsfleches.app.billing.Access
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -84,10 +85,15 @@ fun PuzzleListScreen(
     var askCode by remember { mutableStateOf(false) }
 
     if (showTutorial) TutorialDialog(onDone = onTutorialDone)
+    val premium = premiumManager()
+    val offer by premium.offer.collectAsStateWithLifecycle()
+    val premiumState by premium.state.collectAsStateWithLifecycle()
+    offer?.let { reason -> PremiumOfferDialog(reason, onDismiss = premium::dismissOffer) }
     if (askLevel) {
         NewPuzzleDialog(
             initialLevel = level ?: 1,
             initialTheme = askTheme,
+            premium = premiumState.premium,
             onCreate = { lvl, theme, zen -> askLevel = false; vm.generate(lvl, theme, zen, onOpen) },
             onCode = { askLevel = false; askCode = true },
             onDismiss = { askLevel = false },
@@ -190,6 +196,7 @@ private fun ContinueCard(p: PuzzleSummary, onOpen: (String) -> Unit) {
 private fun NewPuzzleDialog(
     initialLevel: Int,
     initialTheme: Theme?,
+    premium: Boolean,
     onCreate: (Int, Theme?, Boolean) -> Unit,
     onCode: () -> Unit,
     onDismiss: () -> Unit,
@@ -212,7 +219,7 @@ private fun NewPuzzleDialog(
                         FilterChip(
                             selected = l == chosen,
                             onClick = { lvl = l },
-                            label = { Text("$l") },
+                            label = { Text(if (premium || Access.levelFree(l)) "$l" else "$l 🔒") },
                             colors = FilterChipDefaults.filterChipColors(
                                 selectedContainerColor = Palette.level(l),
                                 selectedLabelColor = Color.White,
@@ -221,6 +228,12 @@ private fun NewPuzzleDialog(
                     }
                 }
                 Text(LEVEL_NAMES.getValue(chosen), color = Palette.level(chosen), fontWeight = FontWeight.SemiBold)
+                if (!premium) {
+                    Text(
+                        "🔒 = Premium. Version gratuite : ${Access.FREE_PER_DAY} grilles par jour, plus la grille du jour.",
+                        style = MaterialTheme.typography.bodySmall,
+                    )
+                }
                 Spacer(Modifier.height(4.dp))
                 Text("Thème", style = MaterialTheme.typography.titleMedium)
                 FilterChip(
@@ -232,7 +245,7 @@ private fun NewPuzzleDialog(
                     FilterChip(
                         selected = t == theme,
                         onClick = { themeName = t.name },
-                        label = { Text("${t.emoji} ${t.label}") },
+                        label = { Text("${t.emoji} ${t.label}" + if (premium || Access.themeFree(t)) "" else " 🔒") },
                     )
                 }
                 Spacer(Modifier.height(4.dp))

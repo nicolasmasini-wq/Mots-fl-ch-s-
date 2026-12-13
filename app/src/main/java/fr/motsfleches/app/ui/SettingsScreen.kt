@@ -36,6 +36,8 @@ import androidx.compose.ui.unit.sp
 import fr.motsfleches.app.data.CellTheme
 import fr.motsfleches.app.data.NightMode
 import fr.motsfleches.app.data.Settings
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -126,6 +128,23 @@ fun SettingsScreen(settings: Settings, onChange: ((Settings) -> Settings) -> Uni
                         style = MaterialTheme.typography.bodyLarge,
                     )
                     Switch(checked = settings.systemKeyboard, onCheckedChange = { on -> onChange { it.copy(systemKeyboard = on) } })
+                }
+            }
+            Section("Premium") {
+                val premium = premiumManager()
+                val state by premium.state.collectAsStateWithLifecycle()
+                val context = androidx.compose.ui.platform.LocalContext.current
+                if (state.premium) {
+                    Text("⭐ Premium activé. Merci !", style = MaterialTheme.typography.bodyLarge)
+                } else {
+                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        PREMIUM_BENEFITS.forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
+                        androidx.compose.material3.Button(
+                            enabled = state.storeReady && state.price != null,
+                            onClick = { context.findActivity()?.let { premium.buy(it) } },
+                        ) { Text("Débloquer pour ${state.price ?: "3,99 €"}") }
+                        TextButton(onClick = premium::restore) { Text("Restaurer mon achat") }
+                    }
                 }
             }
             Section("Aide") {

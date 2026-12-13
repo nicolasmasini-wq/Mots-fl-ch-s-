@@ -42,7 +42,11 @@ import fr.motsfleches.core.Daily
 import fr.motsfleches.core.PuzzleCode
 import java.time.LocalDate
 
-class PuzzleListViewModel(private val repo: PuzzleRepository, private val handle: SavedStateHandle) : ViewModel() {
+class PuzzleListViewModel(
+    private val repo: PuzzleRepository,
+    private val handle: SavedStateHandle,
+    private val gate: fr.motsfleches.app.billing.Gate,
+) : ViewModel() {
     /** Niveau choisi (1 à 4), ou null pour tous les niveaux. Conservé si l'écran est recréé. */
     val level: StateFlow<Int?> = handle.getStateFlow<Int?>(KEY_LEVEL, null)
 
@@ -82,16 +86,16 @@ class PuzzleListViewModel(private val repo: PuzzleRepository, private val handle
     /** Ouvre la grille d'un code partagé. Renvoie false si le code est invalide. */
     fun openCode(text: String, onReady: (String) -> Unit): Boolean {
         val code = PuzzleCode.parse(text) ?: return false
-        launchOpen(onReady) { repo.openCode(code) }
+        launchOpen(onReady) { if (gate.check(code.level, code.theme, code.puzzleId)) repo.openCode(code) else null }
         return true
     }
 
-    private fun launchOpen(onReady: (String) -> Unit, block: suspend () -> String) {
+    private fun launchOpen(onReady: (String) -> Unit, block: suspend () -> String?) {
         if (_generating.value) return
         _generating.value = true
         viewModelScope.launch {
             try {
-                onReady(block())
+                block()?.let(onReady)
             } catch (e: GenerationException) {
                 _error.value = "La génération a échoué, réessaie."
             } finally {
@@ -102,12 +106,13 @@ class PuzzleListViewModel(private val repo: PuzzleRepository, private val handle
 
     /** Génère une grille aléatoire (niveau, thème facultatif) puis appelle [onReady] avec son identifiant. */
     fun generate(level: Int, theme: Theme?, zen: Boolean, onReady: (String) -> Unit) =
-        launchOpen(onReady) { repo.generate(level, theme, zen) }
+        launchOpen(onReady) { if (gate.check(level, theme)) repo.generate(level, theme, zen) else null }
 
     companion object {
         val Factory = viewModelFactory {
             initializer {
-                PuzzleListViewModel((this[APPLICATION_KEY] as MotsFlechesApp).repository, createSavedStateHandle())
+                val app = this[APPLICATION_KEY] as MotsFlechesApp
+                PuzzleListViewModel(app.repository, createSavedStateHandle(), app.gate)
             }
         }
         private const val KEY_LEVEL = "level"

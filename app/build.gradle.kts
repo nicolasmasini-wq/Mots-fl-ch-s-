@@ -8,14 +8,14 @@ plugins {
 
 android {
     namespace = "fr.motsfleches.app"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "fr.motsfleches.app"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 16
-        versionName = "1.1.0"
+        targetSdk = 36
+        versionCode = 17
+        versionName = "1.2.0"
         // Adresse du serveur de grilles. Vide = mode 100 % hors ligne (grilles embarquées seulement).
         buildConfigField("String", "PUZZLE_SERVER_URL", "\"\"")
     }
@@ -29,11 +29,23 @@ android {
             keyAlias = "androiddebugkey"
             keyPassword = "android"
         }
+        // Clé d'upload Google Play : lue dans les secrets GitHub (jamais dans le dépôt).
+        val uploadStore = System.getenv("UPLOAD_KEYSTORE_FILE")
+        if (uploadStore != null) {
+            create("upload") {
+                storeFile = file(uploadStore)
+                storePassword = System.getenv("UPLOAD_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("UPLOAD_KEY_ALIAS") ?: "upload"
+                keyPassword = System.getenv("UPLOAD_KEYSTORE_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
         release {
-            isMinifyEnabled = true
+            // Sans réduction de code pour la première sortie : plus sûr (pas de classe supprimée par erreur).
+            isMinifyEnabled = false
+            signingConfig = signingConfigs.findByName("upload")
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
@@ -69,4 +81,5 @@ dependencies {
     implementation(libs.androidx.work.runtime.ktx)
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.billing)
 }

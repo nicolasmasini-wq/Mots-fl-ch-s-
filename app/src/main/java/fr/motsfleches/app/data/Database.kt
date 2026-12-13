@@ -112,6 +112,10 @@ interface PuzzleDao {
     @Query("SELECT id FROM puzzles")
     suspend fun allIds(): List<String>
 
+    /** Grilles créées depuis [since] (hors grilles du jour), pour la limite gratuite. */
+    @Query("SELECT COUNT(*) FROM puzzles WHERE source = 'generated' AND addedAt >= :since AND id NOT LIKE 'daily-%'")
+    suspend fun countGeneratedSince(since: Long): Int
+
     @Insert(onConflict = OnConflictStrategy.IGNORE)
     suspend fun insertAll(puzzles: List<PuzzleEntity>)
 }

@@ -65,6 +65,15 @@ class PuzzleRepository(
         return id
     }
 
+    /** Nombre de grilles créées aujourd'hui (hors grille du jour). */
+    suspend fun generatedToday(): Int = withContext(Dispatchers.IO) {
+        val start = LocalDate.now().atStartOfDay(java.time.ZoneId.systemDefault()).toInstant().toEpochMilli()
+        puzzleDao.countGeneratedSince(start)
+    }
+
+    /** Vrai si la grille de ce code est déjà sur le téléphone (la rouvrir ne compte pas dans la limite). */
+    suspend fun exists(id: String): Boolean = withContext(Dispatchers.IO) { puzzleDao.get(id) != null }
+
     /** Tous les scores (pour les badges et la série de grilles du jour). */
     fun observeScores(): Flow<List<ScoreEntity>> = scoreDao.observeAll()
 
