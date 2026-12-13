@@ -134,7 +134,7 @@ class ThemeTest {
     @Test fun `chaque thème a des mots et donne des grilles thématiques`() {
         for (theme in Theme.entries) {
             assertTrue("Trop peu de mots pour $theme", dictionary.themeSize(theme) >= 60)
-            for (level in Puzzle.DIFFICULTY_LEVELS) {
+            for (level in if (theme == Theme.ADOS) Theme.ADOS_LEVELS else Puzzle.DIFFICULTY_LEVELS) {
                 val gen = PuzzleGenerator(dictionary, Random(theme.ordinal * 10L + level))
                 val t0 = System.nanoTime()
                 val dto = gen.generateDto(level, "t", "t", theme)

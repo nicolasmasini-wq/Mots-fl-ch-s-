@@ -14,7 +14,8 @@ class ShareDailyBadgeTest {
     @Test fun `un code se relit et redonne la même grille`() {
         val rnd = Random(7)
         repeat(50) {
-            val code = PuzzleCode.random(rnd.nextInt(1, 5), (listOf(null) + Theme.entries).random(rnd), rnd)
+            val theme = (listOf(null) + Theme.entries).random(rnd)
+            val code = PuzzleCode.random(rnd.nextInt(1, if (theme == Theme.ADOS) 4 else 5), theme, rnd)
             assertEquals(code, PuzzleCode.parse(code.text))
             assertEquals(code, PuzzleCode.parse(" " + code.text.lowercase().replace("-", " ") + " "))
             assertEquals(code, PuzzleCode.fromPuzzleId(code.puzzleId))

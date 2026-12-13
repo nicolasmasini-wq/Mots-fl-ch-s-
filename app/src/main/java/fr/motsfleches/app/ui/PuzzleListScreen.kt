@@ -79,12 +79,15 @@ fun PuzzleListScreen(
     val lastUnfinished by vm.lastUnfinished.collectAsStateWithLifecycle()
     val progression by vm.progression.collectAsStateWithLifecycle()
     var askLevel by remember { mutableStateOf(false) }
+    /** Thème présélectionné dans « Nouvelle grille » (Ados depuis le bouton de l'espace Ados). */
+    var askTheme by remember { mutableStateOf<Theme?>(null) }
     var askCode by remember { mutableStateOf(false) }
 
     if (showTutorial) TutorialDialog(onDone = onTutorialDone)
     if (askLevel) {
         NewPuzzleDialog(
             initialLevel = level ?: 1,
+            initialTheme = askTheme,
             onCreate = { lvl, theme, zen -> askLevel = false; vm.generate(lvl, theme, zen, onOpen) },
             onCode = { askLevel = false; askCode = true },
             onDismiss = { askLevel = false },
@@ -123,7 +126,7 @@ fun PuzzleListScreen(
         },
         floatingActionButton = {
             ExtendedFloatingActionButton(
-                onClick = { if (!generating) askLevel = true },
+                onClick = { if (!generating) { askTheme = null; askLevel = true } },
                 containerColor = Palette.mystery,
                 contentColor = Color.White,
                 icon = {
@@ -136,6 +139,12 @@ fun PuzzleListScreen(
     ) { padding ->
         Column(Modifier.padding(padding)) {
             DailyCard(vm.daily, progression, onPlay = { vm.openDaily(onOpen) })
+            OutlinedButton(
+                onClick = { if (!generating) { askTheme = Theme.ADOS; askLevel = true } },
+                modifier = Modifier.fillMaxWidth().padding(start = 12.dp, end = 12.dp, top = 8.dp),
+            ) {
+                Text("${Theme.ADOS.emoji} Espace Ados 13-16 ans · 3 niveaux", fontWeight = FontWeight.SemiBold)
+            }
             lastUnfinished?.takeIf { !it.id.startsWith(Daily.ID_PREFIX) || progression?.today == null }
                 ?.let { p -> ContinueCard(p, onOpen) }
             LevelPicker(level, onSelect = vm::selectLevel)
@@ -180,14 +189,18 @@ private fun ContinueCard(p: PuzzleSummary, onOpen: (String) -> Unit) {
 @Composable
 private fun NewPuzzleDialog(
     initialLevel: Int,
+    initialTheme: Theme?,
     onCreate: (Int, Theme?, Boolean) -> Unit,
     onCode: () -> Unit,
     onDismiss: () -> Unit,
 ) {
     var lvl by rememberSaveable { mutableIntStateOf(initialLevel) }
-    var themeName by rememberSaveable { mutableStateOf<String?>(null) }
+    var themeName by rememberSaveable { mutableStateOf(initialTheme?.name) }
     var zen by rememberSaveable { mutableStateOf(false) }
     val theme = Theme.entries.firstOrNull { it.name == themeName }
+    // L'espace Ados n'a que 3 niveaux.
+    val levels = if (theme == Theme.ADOS) Theme.ADOS_LEVELS else Puzzle.DIFFICULTY_LEVELS
+    val chosen = lvl.coerceIn(levels.first, levels.last)
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text("Nouvelle grille", style = MaterialTheme.typography.headlineSmall) },
@@ -195,9 +208,9 @@ private fun NewPuzzleDialog(
             Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text("Niveau", style = MaterialTheme.typography.titleMedium)
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Puzzle.DIFFICULTY_LEVELS.forEach { l ->
+                    levels.forEach { l ->
                         FilterChip(
-                            selected = l == lvl,
+                            selected = l == chosen,
                             onClick = { lvl = l },
                             label = { Text("$l") },
                             colors = FilterChipDefaults.filterChipColors(
@@ -207,7 +220,7 @@ private fun NewPuzzleDialog(
                         )
                     }
                 }
-                Text(LEVEL_NAMES.getValue(lvl), color = Palette.level(lvl), fontWeight = FontWeight.SemiBold)
+                Text(LEVEL_NAMES.getValue(chosen), color = Palette.level(chosen), fontWeight = FontWeight.SemiBold)
                 Spacer(Modifier.height(4.dp))
                 Text("Thème", style = MaterialTheme.typography.titleMedium)
                 FilterChip(
@@ -236,7 +249,7 @@ private fun NewPuzzleDialog(
                 }
             }
         },
-        confirmButton = { Button(onClick = { onCreate(lvl, theme, zen) }) { Text("Créer la grille") } },
+        confirmButton = { Button(onClick = { onCreate(chosen, theme, zen) }) { Text("Créer la grille") } },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Annuler") } },
     )
 }

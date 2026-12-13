@@ -1,4 +1,4 @@
-# Thème (CINEMA, SPORT, GEO, CUISINE, CULTURE, ANIMAUX)	mot	niveau	définitions dans ce thème, séparées par |
+# Thème (CINEMA, SPORT, GEO, CUISINE, CULTURE, ANIMAUX, ADOS)	mot	niveau	définitions dans ce thème, séparées par |
 CINEMA	FILM	1	Il passe sur grand écran|Il passe au cinéma
 CINEMA	ACTEUR	1	Il joue un rôle
 CINEMA	ACTRICE	1	Elle joue un rôle
@@ -3865,3 +3865,356 @@ ANIMAUX	LUCANE	3	Cerf-volant des bois
 ANIMAUX	CIRON	3	Animal minuscule
 ANIMAUX	ACARIEN	3	Petit animal de la poussière
 ANIMAUX	LIMULE	3	Crabe fer à cheval
+ADOS	COLLEGE	1	De la 6e à la 3e
+ADOS	LYCEE	1	Après le collège
+ADOS	BREVET	1	Examen de 3e
+ADOS	BAC	1	Examen de terminale
+ADOS	PROF	1	Il fait cours
+ADOS	PROFS	1	Ils notent les copies
+ADOS	ELEVE	1	Il est en classe
+ADOS	CLASSE	1	Salle de cours
+ADOS	COURS	1	Leçon en classe
+ADOS	DEVOIRS	1	Travail à la maison
+ADOS	DEVOIR	1	Contrôle surveillé
+ADOS	CONTROLE	1	Interro
+ADOS	INTERRO	1	Contrôle surprise
+ADOS	NOTE	1	Sur 20
+ADOS	NOTES	1	Elles font la moyenne
+ADOS	MOYENNE	1	Total divisé par le nombre de notes
+ADOS	BULLETIN	1	Il arrive chaque trimestre
+ADOS	TRIMESTRE	2	Trois mois de cours
+ADOS	CANTINE	1	On y mange à midi
+ADOS	SELF	1	Cantine en libre-service
+ADOS	RECRE	1	Pause dans la cour
+ADOS	COUR	1	Lieu de la récré
+ADOS	CASIER	2	Pour ranger ses affaires
+ADOS	CARTABLE	1	Sac d'école
+ADOS	SAC	1	À dos pour les cours
+ADOS	TROUSSE	1	Elle range les stylos
+ADOS	STYLO	1	Pour écrire
+ADOS	FEUTRE	1	Pour colorier
+ADOS	REGLE	1	Pour tracer droit
+ADOS	COMPAS	2	Pour tracer des cercles
+ADOS	EQUERRE	2	Pour l'angle droit
+ADOS	GOMME	1	Elle efface
+ADOS	COPIE	1	Feuille rendue au prof
+ADOS	CAHIER	1	Pour prendre des notes
+ADOS	CLASSEUR	1	Pour ranger les feuilles
+ADOS	AGENDA	1	Pour noter ses devoirs
+ADOS	PRONOTE	2	Application des notes
+ADOS	ENT	2	Espace numérique de travail
+ADOS	EMPLOI	1	... du temps
+ADOS	HORAIRE	2	Heure de cours
+ADOS	SONNERIE	1	Fin du cours
+ADOS	CPE	2	Il gère la vie scolaire
+ADOS	PION	2	Surveillant, familier
+ADOS	SURVEILLANT	2	Il surveille l'étude
+ADOS	PERMANENCE	2	Heure sans cours
+ADOS	PERM	1	Permanence familière
+ADOS	COLLE	1	Retenue
+ADOS	RETENUE	2	Punition du mercredi
+ADOS	EXCLU	2	Renvoyé de cours
+ADOS	DELEGUE	2	Élu de la classe
+ADOS	CONSEIL	2	... de classe
+ADOS	STAGE	1	Découverte du monde du travail en 3e
+ADOS	ORAL	1	Épreuve parlée
+ADOS	EXPOSE	1	Présentation en classe
+ADOS	DICTEE	1	Exercice d'orthographe
+ADOS	MATHS	1	Matière des nombres
+ADOS	FRANCAIS	1	Matière de la langue
+ADOS	HISTOIRE	1	Matière du passé
+ADOS	GEO	1	Matière des cartes
+ADOS	ANGLAIS	1	Langue vivante 1
+ADOS	ESPAGNOL	1	Langue de Madrid
+ADOS	ALLEMAND	2	Langue de Berlin
+ADOS	LATIN	2	Langue morte
+ADOS	SVT	1	Sciences de la vie et de la Terre
+ADOS	PHYSIQUE	1	Matière des forces
+ADOS	CHIMIE	1	Matière des réactions
+ADOS	TECHNO	1	Matière des objets techniques
+ADOS	EPS	1	Sport à l'école
+ADOS	ARTS	1	Arts plastiques
+ADOS	MUSIQUE	1	Matière des notes… de musique
+ADOS	PHILO	2	Matière de terminale
+ADOS	SPECIALITE	2	Matière choisie au lycée
+ADOS	CALCUL	1	Opération
+ADOS	EQUATION	1	Égalité à résoudre
+ADOS	FRACTION	1	Un sur deux, par exemple
+ADOS	THEOREME	2	Pythagore en a un
+ADOS	ATOME	1	Petite particule
+ADOS	CELLULE	1	Unité du vivant
+ADOS	VOLCAN	1	Il entre en éruption
+ADOS	SEISME	2	Tremblement de terre
+ADOS	CARTE	1	On la colorie en géo
+ADOS	FRISE	2	... chronologique
+ADOS	EPOQUE	1	Période de l'histoire
+ADOS	GUERRE	1	Conflit
+ADOS	EMPIRE	2	Napoléon en avait un
+ADOS	ROMAN	1	Livre au programme
+ADOS	POESIE	1	Récitation en vers
+ADOS	FABLE	1	La Fontaine en a écrit
+ADOS	CONJUGAISON	2	Les temps des verbes
+ADOS	VERBE	1	Mot d'action
+ADOS	ACCORD	1	Règle de grammaire
+ADOS	TABLETTE	1	Écran tactile
+ADOS	ORDI	1	Ordinateur
+ADOS	PC	1	Ordinateur
+ADOS	PORTABLE	1	Téléphone mobile
+ADOS	TEL	1	Portable familier
+ADOS	SMARTPHONE	1	Téléphone intelligent
+ADOS	ECRAN	1	On le fixe trop longtemps
+ADOS	CHARGEUR	1	Pour la batterie
+ADOS	BATTERIE	1	Elle se vide vite
+ADOS	WIFI	1	Connexion sans fil
+ADOS	CODE	1	Mot de passe chiffré|... de la route
+ADOS	PIN	2	Code du téléphone
+ADOS	APPLI	1	Programme du téléphone
+ADOS	APP	1	Application, en abrégé
+ADOS	NOTIF	1	Alerte sur l'écran
+ADOS	MESSAGE	1	Texto
+ADOS	SMS	1	Message texte
+ADOS	TEXTO	1	SMS
+ADOS	EMOJI	1	Petit visage dans un message
+ADOS	SMILEY	1	Émoticône
+ADOS	GIF	2	Image animée
+ADOS	MEME	2	Image drôle partagée
+ADOS	SELFIE	1	Photo de soi
+ADOS	STORY	1	Publication de 24 heures
+ADOS	POST	1	Publication en ligne
+ADOS	LIKE	1	Pouce levé
+ADOS	LIKES	1	Ils mesurent le succès d'un post
+ADOS	ABONNE	1	Il suit un compte
+ADOS	FOLLOWER	2	Abonné, en anglais
+ADOS	PROFIL	1	Page personnelle
+ADOS	PSEUDO	1	Nom d'utilisateur
+ADOS	AVATAR	1	Image de profil
+ADOS	COMPTE	1	On le crée sur un réseau
+ADOS	RESEAU	1	... social
+ADOS	HASHTAG	1	Mot précédé d'un dièse
+ADOS	VIRAL	2	Partagé partout
+ADOS	BUZZ	1	Succès soudain en ligne
+ADOS	TENDANCE	1	Ce qui est à la mode
+ADOS	TREND	2	Tendance en anglais
+ADOS	VIDEO	1	Film court
+ADOS	VLOG	2	Journal en vidéo
+ADOS	YOUTUBE	1	Plateforme de vidéos
+ADOS	YOUTUBEUR	1	Créateur de vidéos
+ADOS	STREAM	1	Diffusion en direct
+ADOS	STREAMER	2	Il joue en direct
+ADOS	LIVE	1	En direct
+ADOS	REPLAY	2	À revoir plus tard
+ADOS	PODCAST	1	Émission à écouter
+ADOS	CASQUE	1	Pour écouter sans gêner
+ADOS	ECOUTEUR	1	Dans l'oreille
+ADOS	PLAYLIST	1	Liste de morceaux
+ADOS	MORCEAU	1	Titre de musique
+ADOS	SON	1	Musique, familier
+ADOS	ALBUM	1	Disque d'un artiste
+ADOS	CLIP	1	Vidéo d'une chanson
+ADOS	RAP	1	Musique parlée
+ADOS	RAPPEUR	1	Il pose sur un beat
+ADOS	BEAT	2	Rythme du rap
+ADOS	POP	1	Musique populaire
+ADOS	ROCK	1	Musique à guitares
+ADOS	KPOP	2	Pop coréenne
+ADOS	ELECTRO	2	Musique électronique
+ADOS	CONCERT	1	Spectacle musical
+ADOS	FESTIVAL	1	Plusieurs concerts en plein air
+ADOS	FAN	1	Admirateur
+ADOS	IDOLE	1	Star adorée
+ADOS	STAR	1	Célébrité
+ADOS	TUBE	1	Chanson à succès
+ADOS	REFRAIN	1	Il revient dans la chanson
+ADOS	KARAOKE	1	On chante sur la musique
+ADOS	DANSE	1	Mouvements en musique
+ADOS	JEU	1	... vidéo
+ADOS	JEUX	1	... vidéo
+ADOS	CONSOLE	1	Pour jouer à la télé
+ADOS	MANETTE	1	On la tient pour jouer
+ADOS	GAMER	1	Joueur de jeux vidéo
+ADOS	NIVEAU	1	On le passe dans un jeu
+ADOS	BOSS	1	Ennemi final
+ADOS	VIE	1	Il en reste trois
+ADOS	SCORE	1	Total de points
+ADOS	POINTS	1	Ils font le score
+ADOS	PARTIE	1	Une ... de jeu
+ADOS	EQUIPE	1	Groupe de joueurs
+ADOS	SKIN	2	Tenue dans un jeu
+ADOS	BUG	1	Erreur de programme
+ADOS	LAG	2	Ralentissement en ligne
+ADOS	SERVEUR	2	Ordinateur du jeu en ligne
+ADOS	PSEUDOS	3	Noms de joueurs
+ADOS	MANGA	1	BD japonaise
+ADOS	ANIME	1	Dessin animé japonais
+ADOS	BD	1	Bande dessinée
+ADOS	COMICS	2	BD américaine
+ADOS	SERIE	1	Fiction en épisodes
+ADOS	SAISON	1	Ensemble d'épisodes
+ADOS	EPISODE	1	Partie d'une série
+ADOS	SPOILER	1	Il gâche la fin
+ADOS	FILM	1	On le voit au ciné
+ADOS	CINE	1	Salle de film
+ADOS	POPCORN	1	On le grignote au ciné
+ADOS	SUPER	1	...-héros
+ADOS	HEROS	1	Personnage principal
+ADOS	SAGA	1	Longue série
+ADOS	SPORT	1	Activité physique
+ADOS	FOOT	1	Sport à onze
+ADOS	BASKET	1	Sport au panier
+ADOS	HAND	1	Handball
+ADOS	TENNIS	1	Sport de raquette
+ADOS	JUDO	1	Art martial
+ADOS	DANSEUR	2	Il danse
+ADOS	SKATE	1	Planche à roulettes
+ADOS	TROTTINETTE	1	Engin à guidon
+ADOS	TROTT	2	Trottinette familière
+ADOS	VELO	1	Bicyclette
+ADOS	ROLLER	1	Patin à roulettes
+ADOS	PISCINE	1	Pour nager
+ADOS	MATCH	1	Rencontre sportive
+ADOS	CLUB	1	Association sportive
+ADOS	COACH	1	Entraîneur
+ADOS	MAILLOT	1	Tenue d'équipe
+ADOS	BASKETS	1	Chaussures de sport
+ADOS	SNEAKERS	2	Baskets en anglais
+ADOS	SWEAT	1	Pull à capuche
+ADOS	HOODIE	2	Sweat à capuche
+ADOS	CAPUCHE	1	Elle couvre la tête
+ADOS	JEAN	1	Pantalon en toile
+ADOS	CASQUETTE	1	Chapeau à visière
+ADOS	LOOK	1	Style vestimentaire
+ADOS	STYLE	1	Façon de s'habiller|Allure
+ADOS	MODE	1	Tendance vestimentaire
+ADOS	COPAIN	1	Ami
+ADOS	COPINE	1	Amie
+ADOS	POTE	1	Ami, familier
+ADOS	POTES	1	Bande d'amis
+ADOS	BANDE	1	Groupe d'amis
+ADOS	AMI	1	Camarade
+ADOS	AMIE	1	Camarade
+ADOS	BFF	2	Meilleur ami pour la vie
+ADOS	CRUSH	2	Coup de cœur secret
+ADOS	SOIREE	1	Fête du soir
+ADOS	FETE	1	Célébration
+ADOS	ANNIV	1	Anniversaire
+ADOS	GATEAU	1	Il a des bougies
+ADOS	BOUGIE	1	On la souffle
+ADOS	CADEAU	1	Présent
+ADOS	SORTIE	1	Balade entre amis
+ADOS	WEEKEND	1	Samedi et dimanche
+ADOS	VACANCES	1	Pas de cours
+ADOS	COLO	1	Colonie de vacances
+ADOS	CAMP	1	Séjour sous tente
+ADOS	VOYAGE	1	Déplacement
+ADOS	FRERE	1	Garçon de la famille
+ADOS	SOEUR	1	Fille de la famille
+ADOS	PARENTS	1	Papa et maman
+ADOS	DARON	2	Père, en argot
+ADOS	DARONNE	2	Mère, en argot
+ADOS	FAMILLE	1	Les siens
+ADOS	ARGENT	1	... de poche
+ADOS	POCHE	1	Argent de ...
+ADOS	PIZZA	1	Galette italienne
+ADOS	BURGER	1	Hamburger
+ADOS	KEBAB	1	Sandwich à la broche
+ADOS	TACOS	1	Galette garnie
+ADOS	FRITES	1	Avec le burger
+ADOS	SODA	1	Boisson pétillante
+ADOS	GOUTER	1	Pause de 16 heures
+ADOS	SNACK	2	En-cas
+ADOS	CHIPS	1	Grignotage croustillant
+ADOS	BONBON	1	Friandise
+ADOS	NUTELLA	1	Pâte à tartiner
+ADOS	CREPE	1	Galette sucrée
+ADOS	SUSHI	1	Spécialité japonaise
+ADOS	COOL	1	Sympa
+ADOS	SYMPA	1	Agréable
+ADOS	TOP	1	Excellent
+ADOS	GENIAL	1	Super
+ADOS	OUF	1	Fou, en verlan
+ADOS	BOF	1	Pas terrible
+ADOS	GRAVE	1	Très, chez les jeunes
+ADOS	TROP	1	Très
+ADOS	CHILL	2	Détendu
+ADOS	STRESS	1	Angoisse avant l'examen
+ADOS	FLEMME	1	Envie de ne rien faire
+ADOS	SEUM	2	Dégoût, en argot
+ADOS	KIFFER	2	Aimer beaucoup
+ADOS	VERLAN	2	Argot à l'envers
+ADOS	ARGOT	2	Langage familier
+ADOS	LOL	1	Mort de rire en ligne
+ADOS	MDR	1	Mort de rire
+ADOS	SALUT	1	Bonjour familier
+ADOS	COUCOU	1	Petit bonjour
+ADOS	BISOU	1	Petit baiser
+ADOS	CIAO	1	Au revoir
+ADOS	OK	1	D'accord
+ADOS	DACCORD	2	OK
+ADOS	OUAIS	1	Oui familier
+ADOS	BLAGUE	1	Histoire drôle
+ADOS	RIRE	1	Éclater de ...
+ADOS	FOU	1	... rire
+ADOS	HUMOUR	1	Sens du comique
+ADOS	DEFI	1	Challenge
+ADOS	CHALLENGE	1	Défi en ligne
+ADOS	QUIZ	1	Jeu de questions
+ADOS	ENIGME	1	Devinette
+ADOS	ESCAPE	2	... game
+ADOS	ROBOT	1	Machine programmée
+ADOS	CODER	1	Écrire un programme
+ADOS	DRONE	1	Engin volant télécommandé
+ADOS	CLIMAT	1	Il se réchauffe
+ADOS	PLANETE	1	La Terre en est une
+ADOS	ECOLO	1	Écologiste
+ADOS	RECYCLER	1	Trier pour réutiliser
+ADOS	TRI	1	... sélectif
+ADOS	VEGAN	2	Sans produit animal
+ADOS	BIO	1	Agriculture sans pesticides
+ADOS	SANTE	1	Bonne forme
+ADOS	SOMMEIL	1	Repos de la nuit
+ADOS	REVEIL	1	Il sonne le matin
+ADOS	DODO	1	Sommeil familier
+ADOS	GRASSE	2	... matinée
+ADOS	MATINEE	2	Grasse ...
+ADOS	BUS	1	Transport scolaire
+ADOS	METRO	1	Train souterrain
+ADOS	SCOOTER	1	Deux-roues à moteur
+ADOS	PERMIS	1	On le passe à 17 ans
+ADOS	VILLE	1	Lieu urbain
+ADOS	PARC	1	Espace vert
+ADOS	SKATEPARC	3	Lieu de glisse
+ADOS	STADE	1	Terrain de sport
+ADOS	MALL	3	Centre commercial
+ADOS	CENTRE	1	... commercial
+ADOS	SHOPPING	1	Faire les magasins
+ADOS	SOLDES	1	Prix réduits
+ADOS	PANIER	1	... en ligne
+ADOS	LIVRAISON	2	Colis à la maison
+ADOS	COLIS	1	Paquet livré
+ADOS	LIVRE	1	Il se lit
+ADOS	LECTURE	1	Action de lire
+ADOS	BIBLI	1	Bibliothèque familière
+ADOS	CDI	1	Bibliothèque du collège
+ADOS	EXAMEN	1	Épreuve
+ADOS	REVISIONS	2	Avant l'examen
+ADOS	FICHE	1	... de révision
+ADOS	RESUME	1	Version courte
+ADOS	MEMOIRE	1	Elle retient
+ADOS	CERVEAU	1	Il réfléchit
+ADOS	IDEE	1	Pensée
+ADOS	PROJET	1	Plan pour l'avenir
+ADOS	METIER	1	Futur travail
+ADOS	AVENIR	1	Le futur
+ADOS	REVE	1	Projet secret
+ADOS	TALENT	1	Don
+ADOS	SUCCES	1	Réussite
+ADOS	ECHEC	1	Raté
+ADOS	CONFIANCE	2	... en soi
+ADOS	EMOTION	1	Sentiment
+ADOS	TIMIDE	1	Réservé
+ADOS	STRESSE	2	Angoissé
+ADOS	FIER	1	Content de soi
+ADOS	JALOUX	1	Envieux
+ADOS	COLERE	1	Énervement
+ADOS	JOIE	1	Bonheur
+ADOS	ENNUI	1	Lassitude

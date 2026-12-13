@@ -9,6 +9,14 @@ enum class Theme(val label: String, val emoji: String) {
     CULTURE("Culture générale", "🎓"),
     // Nouveaux thèmes : toujours à la fin (l'ordre sert aux codes de partage).
     ANIMAUX("Animaux", "🐾"),
+    /** Espace Ados : 3 niveaux, vocabulaire du collège et du lycée, sans mots rares ni pièges. */
+    ADOS("Ados 13-16 ans", "🎒"),
+    ;
+
+    companion object {
+        /** Niveaux proposés dans l'espace Ados. */
+        val ADOS_LEVELS = 1..3
+    }
 }
 
 /**

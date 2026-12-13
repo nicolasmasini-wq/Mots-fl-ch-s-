@@ -36,6 +36,18 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
     )
 
     companion object {
+        /**
+         * Réglages pour un niveau et un thème. Espace Ados (niveaux 1 à 3) : pas de mots rares,
+         * pas de définitions piégeuses, pour des grilles adaptées aux 13-16 ans.
+         */
+        fun configFor(level: Int, theme: Theme?): LevelConfig {
+            val base = configFor(level)
+            if (theme != Theme.ADOS) return base
+            require(level in Theme.ADOS_LEVELS) { "Niveau Ados $level hors de 1 à 3" }
+            val maxWordLevel = if (level == 3) 3 else 2
+            return base.copy(wordLevels = 1..maxWordLevel, rareBonus = 0.0, hardClues = false)
+        }
+
         fun configFor(level: Int): LevelConfig = when (level) {
             // Niveaux relevés d'un cran (retours des testeurs) : le niveau 1 est l'ancien niveau 2.
             1 -> LevelConfig(8, 10, maxWordLength = 6, clueDensity = 0.12, wordLevels = 1..2, maxShortShare = 0.25)
@@ -72,7 +84,7 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
         id: String = "gen-$level-${random.nextInt(1_000_000)}",
         title: String? = null,
         theme: Theme? = null,
-    ): PuzzleDto = generate(configFor(level), level, id, title ?: "Grille aléatoire · niveau $level", theme)
+    ): PuzzleDto = generate(configFor(level, theme), level, id, title ?: "Grille aléatoire · niveau $level", theme)
 
     private fun generate(config: LevelConfig, level: Int, id: String, title: String, theme: Theme?): PuzzleDto {
         // Les mots du thème sont admis un niveau au-dessus de celui de la grille, pour en avoir assez.
@@ -270,7 +282,7 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
                         (if (e.level >= preferredLevel - 1) 0.5 else 0.0) -
                         config.rareBonus * (e.level - 1) / 3.0 -
                         (if (config.hardClues && e.hardClues.isNotEmpty()) config.rareBonus * 0.6 else 0.0) -
-                        (if (e.inTheme(theme)) 1.5 else 0.0)
+                        (if (e.inTheme(theme)) 1.5 + config.rareBonus * 1.6 else 0.0)
                 }
                 .sortedBy { it.second }
                 .map { it.first }
@@ -316,7 +328,7 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
             if (needed.any { (ch, n) -> (byLetter[ch]?.size ?: 0) < n }) continue
             val pools = byLetter.mapValues { it.value.shuffled(random).toMutableList() }
             val cells = entry.word.map { ch -> pools.getValue(ch).removeAt(0) }
-            return MysteryDto(entry.word, entry.cluesFor(theme, configFor(level).hardClues).random(random), cells.map { listOf(it.row, it.col) })
+            return MysteryDto(entry.word, entry.cluesFor(theme, configFor(level, theme).hardClues).random(random), cells.map { listOf(it.row, it.col) })
         }
         return null
     }
@@ -336,7 +348,7 @@ class PuzzleGenerator(private val dictionary: Dictionary, private val random: Ra
         val clues = slots.mapIndexed { i, slot ->
             val entry = words[i]
             slot.cells.forEachIndexed { k, p -> grid[p.row].setCharAt(p.col, entry.word[k]) }
-            ClueDto(slot.clueCell.row, slot.clueCell.col, slot.direction, entry.cluesFor(theme, configFor(level).hardClues).random(random))
+            ClueDto(slot.clueCell.row, slot.clueCell.col, slot.direction, entry.cluesFor(theme, configFor(level, theme).hardClues).random(random))
         }
         val dto = PuzzleDto(
             id, title, level, grid.map { it.toString() }, clues, pickMystery(grid, words, level, theme), theme?.name,

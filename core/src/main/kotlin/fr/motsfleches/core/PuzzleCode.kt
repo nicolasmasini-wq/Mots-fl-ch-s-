@@ -65,6 +65,7 @@ data class PuzzleCode(val level: Int, val theme: Theme?, val seed: Long) {
                 if (v < 0) return null
                 seed = seed * 32 + v
             }
+            if (theme == Theme.ADOS && level !in Theme.ADOS_LEVELS) return null
             return PuzzleCode(level, theme, seed)
         }
 
