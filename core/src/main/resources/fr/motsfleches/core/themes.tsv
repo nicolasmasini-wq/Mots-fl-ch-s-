@@ -1,4 +1,4 @@
-# Thème (CINEMA, SPORT, GEO, CUISINE, CULTURE)	mot	niveau	définitions dans ce thème, séparées par |
+# Thème (CINEMA, SPORT, GEO, CUISINE, CULTURE, ANIMAUX)	mot	niveau	définitions dans ce thème, séparées par |
 CINEMA	FILM	1	Il passe sur grand écran|Il passe au cinéma
 CINEMA	ACTEUR	1	Il joue un rôle
 CINEMA	ACTRICE	1	Elle joue un rôle
@@ -3356,3 +3356,512 @@ CULTURE	BAC	1	Examen de fin de lycée
 CULTURE	DIPLOME	1	Titre universitaire
 CULTURE	DOCTEUR	2	Titre de thèse
 CULTURE	THESE	2	Travail de doctorat
+ANIMAUX	CHAT	1	Il miaule
+ANIMAUX	CHIEN	1	Il aboie
+ANIMAUX	CHATON	1	Petit chat
+ANIMAUX	CHIOT	1	Petit chien
+ANIMAUX	LAPIN	1	Il a de longues oreilles
+ANIMAUX	LIEVRE	1	Lapin des champs
+ANIMAUX	SOURIS	1	Elle a peur du chat
+ANIMAUX	RAT	1	Gros rongeur
+ANIMAUX	HAMSTER	1	Rongeur en cage
+ANIMAUX	COBAYE	2	Cochon d'Inde
+ANIMAUX	FURET	2	Petit carnivore joueur
+ANIMAUX	CHEVAL	1	Il hennit
+ANIMAUX	PONEY	1	Petit cheval
+ANIMAUX	JUMENT	1	Femelle du cheval
+ANIMAUX	POULAIN	1	Petit du cheval
+ANIMAUX	ANE	1	Il brait
+ANIMAUX	MULET	2	Fils d'âne et de jument
+ANIMAUX	VACHE	1	Elle meugle
+ANIMAUX	VEAU	1	Petit de la vache
+ANIMAUX	TAUREAU	1	Mâle de la vache
+ANIMAUX	BOEUF	1	Taureau castré
+ANIMAUX	MOUTON	1	Il bêle
+ANIMAUX	BREBIS	1	Femelle du mouton
+ANIMAUX	AGNEAU	1	Petit de la brebis
+ANIMAUX	BELIER	2	Mâle de la brebis
+ANIMAUX	CHEVRE	1	Elle donne du lait à fromage
+ANIMAUX	BOUC	1	Mâle de la chèvre
+ANIMAUX	CHEVREAU	2	Petit de la chèvre
+ANIMAUX	COCHON	1	Il grogne
+ANIMAUX	PORC	1	Cochon
+ANIMAUX	TRUIE	2	Femelle du cochon
+ANIMAUX	PORCELET	2	Petit cochon
+ANIMAUX	POULE	1	Elle pond des œufs
+ANIMAUX	COQ	1	Il chante le matin
+ANIMAUX	POUSSIN	1	Petit de la poule
+ANIMAUX	CANARD	1	Il fait coin-coin
+ANIMAUX	CANE	2	Femelle du canard
+ANIMAUX	CANETON	2	Petit canard
+ANIMAUX	OIE	1	Grand oiseau de basse-cour
+ANIMAUX	JARS	3	Mâle de l'oie
+ANIMAUX	DINDE	1	Volaille de Noël
+ANIMAUX	DINDON	2	Mâle de la dinde
+ANIMAUX	PINTADE	2	Volaille tachetée
+ANIMAUX	PIGEON	1	Oiseau des villes
+ANIMAUX	COLOMBE	1	Oiseau de la paix
+ANIMAUX	LION	1	Roi des animaux
+ANIMAUX	LIONNE	1	Femelle du lion
+ANIMAUX	TIGRE	1	Grand félin rayé
+ANIMAUX	PANTHERE	1	Félin noir ou tacheté
+ANIMAUX	LEOPARD	2	Félin tacheté
+ANIMAUX	GUEPARD	1	Félin le plus rapide
+ANIMAUX	JAGUAR	2	Félin d'Amérique
+ANIMAUX	PUMA	2	Couguar|Lion des montagnes
+ANIMAUX	LYNX	2	Félin aux oreilles pointues
+ANIMAUX	OCELOT	3	Petit félin d'Amérique
+ANIMAUX	SERVAL	3	Félin d'Afrique
+ANIMAUX	CARACAL	3	Lynx du désert
+ANIMAUX	ELEPHANT	1	Il a une trompe
+ANIMAUX	GIRAFE	1	Elle a un long cou
+ANIMAUX	ZEBRE	1	Cheval rayé
+ANIMAUX	HIPPO	1	Hippopotame familier
+ANIMAUX	RHINO	2	Rhinocéros familier
+ANIMAUX	GORILLE	1	Grand singe
+ANIMAUX	SINGE	1	Il grimpe aux arbres
+ANIMAUX	CHIMPANZE	2	Singe intelligent
+ANIMAUX	ORANGOUTAN	3	Singe roux
+ANIMAUX	BABOUIN	2	Singe à museau de chien
+ANIMAUX	MACAQUE	2	Singe d'Asie
+ANIMAUX	OUISTITI	2	Petit singe
+ANIMAUX	LEMURIEN	3	Primate de Madagascar
+ANIMAUX	GNOU	2	Antilope d'Afrique
+ANIMAUX	GAZELLE	1	Antilope gracieuse
+ANIMAUX	ANTILOPE	2	Ruminant rapide
+ANIMAUX	IMPALA	3	Antilope sauteuse
+ANIMAUX	BUFFLE	2	Bovin sauvage
+ANIMAUX	BISON	2	Bovin d'Amérique
+ANIMAUX	YAK	2	Bovin du Tibet
+ANIMAUX	ZEBU	3	Bœuf à bosse
+ANIMAUX	CHAMEAU	1	Il a deux bosses
+ANIMAUX	DROMADAIRE	2	Il a une bosse
+ANIMAUX	LAMA	1	Il crache dans les Andes
+ANIMAUX	ALPAGA	2	Cousin du lama
+ANIMAUX	OURS	1	Il hiberne
+ANIMAUX	OURSON	1	Petit ours
+ANIMAUX	PANDA	1	Ours noir et blanc
+ANIMAUX	KOALA	1	Il mange de l'eucalyptus
+ANIMAUX	KANGOUROU	1	Il a une poche
+ANIMAUX	WOMBAT	3	Marsupial australien
+ANIMAUX	LOUP	1	Il hurle à la lune
+ANIMAUX	LOUVE	2	Femelle du loup
+ANIMAUX	RENARD	1	Rusé de la fable
+ANIMAUX	FENNEC	2	Renard du désert
+ANIMAUX	CHACAL	2	Canidé charognard
+ANIMAUX	HYENE	2	Elle ricane
+ANIMAUX	COYOTE	2	Loup des prairies
+ANIMAUX	BLAIREAU	2	Il creuse des terriers
+ANIMAUX	HERISSON	1	Il a des piquants
+ANIMAUX	TAUPE	1	Elle creuse sous terre
+ANIMAUX	MARMOTTE	1	Elle siffle en montagne
+ANIMAUX	ECUREUIL	1	Il cache des noisettes
+ANIMAUX	CASTOR	1	Il construit des barrages
+ANIMAUX	LOUTRE	2	Elle nage dans la rivière
+ANIMAUX	BELETTE	2	Petit carnivore
+ANIMAUX	HERMINE	2	Belette blanche
+ANIMAUX	VISON	3	Fourrure précieuse
+ANIMAUX	MOUFETTE	2	Elle sent mauvais
+ANIMAUX	RATON	2	... laveur
+ANIMAUX	TATOU	3	Il a une carapace
+ANIMAUX	PARESSEUX	2	Il est très lent
+ANIMAUX	FOURMILIER	3	Il mange des fourmis
+ANIMAUX	CHAUVESOURIS	2	Mammifère volant
+ANIMAUX	CERF	1	Il a des bois
+ANIMAUX	BICHE	1	Femelle du cerf
+ANIMAUX	FAON	2	Petit de la biche
+ANIMAUX	CHEVREUIL	2	Petit cervidé
+ANIMAUX	DAIM	2	Cervidé tacheté
+ANIMAUX	ELAN	2	Grand cervidé du Nord
+ANIMAUX	RENNE	1	Il tire le traîneau
+ANIMAUX	ORIGNAL	3	Élan du Canada
+ANIMAUX	SANGLIER	1	Cochon sauvage
+ANIMAUX	LAIE	3	Femelle du sanglier
+ANIMAUX	MARCASSIN	2	Petit sanglier
+ANIMAUX	CHAMOIS	2	Il grimpe en montagne
+ANIMAUX	BOUQUETIN	2	Chèvre des sommets
+ANIMAUX	MOUFLON	3	Mouton sauvage
+ANIMAUX	BALEINE	1	Plus grand animal
+ANIMAUX	DAUPHIN	1	Il saute dans les vagues
+ANIMAUX	ORQUE	2	Baleine tueuse
+ANIMAUX	CACHALOT	2	Baleine à dents
+ANIMAUX	PHOQUE	1	Il vit sur la banquise
+ANIMAUX	OTARIE	2	Lion de mer
+ANIMAUX	MORSE	2	Il a des défenses
+ANIMAUX	REQUIN	1	Prédateur des mers
+ANIMAUX	RAIE	2	Poisson plat à queue
+ANIMAUX	THON	1	Gros poisson
+ANIMAUX	SAUMON	1	Il remonte les rivières
+ANIMAUX	TRUITE	1	Poisson de rivière
+ANIMAUX	CARPE	1	Poisson d'étang
+ANIMAUX	BROCHET	2	Poisson carnassier
+ANIMAUX	PERCHE	2	Poisson d'eau douce
+ANIMAUX	ANGUILLE	2	Poisson serpent
+ANIMAUX	MURENE	3	Anguille de mer
+ANIMAUX	SARDINE	1	Petit poisson
+ANIMAUX	HARENG	2	Poisson du Nord
+ANIMAUX	MORUE	2	Cabillaud
+ANIMAUX	SOLE	2	Poisson plat
+ANIMAUX	MEROU	3	Gros poisson des rochers
+ANIMAUX	ESPADON	2	Poisson épée
+ANIMAUX	POISSON	1	Il vit dans l'eau
+ANIMAUX	NEMO	1	Poisson-clown célèbre
+ANIMAUX	HIPPOCAMPE	2	Cheval de mer
+ANIMAUX	MEDUSE	1	Elle pique
+ANIMAUX	PIEUVRE	1	Elle a huit bras
+ANIMAUX	POULPE	2	Pieuvre
+ANIMAUX	CALMAR	2	Céphalopode
+ANIMAUX	SEICHE	2	Elle a un os
+ANIMAUX	CRABE	1	Il marche de côté
+ANIMAUX	HOMARD	2	Crustacé à pinces
+ANIMAUX	CREVETTE	1	Petit crustacé
+ANIMAUX	LANGOUSTE	2	Crustacé sans pinces
+ANIMAUX	ETOILE	1	... de mer
+ANIMAUX	OURSIN	2	Boule à piquants
+ANIMAUX	CORAIL	2	Animal des récifs
+ANIMAUX	EPONGE	3	Animal marin poreux
+ANIMAUX	HUITRE	1	Coquillage à perle
+ANIMAUX	MOULE	1	Coquillage noir
+ANIMAUX	ESCARGOT	1	Il porte sa maison
+ANIMAUX	LIMACE	1	Escargot sans coquille
+ANIMAUX	TORTUE	1	Elle est très lente
+ANIMAUX	LEZARD	1	Il se chauffe au soleil
+ANIMAUX	SERPENT	1	Reptile sans pattes
+ANIMAUX	VIPERE	1	Serpent venimeux
+ANIMAUX	COBRA	1	Serpent à capuchon
+ANIMAUX	PYTHON	2	Serpent constricteur
+ANIMAUX	BOA	1	Serpent étouffeur
+ANIMAUX	CROCO	1	Crocodile familier
+ANIMAUX	CAIMAN	2	Crocodile d'Amérique
+ANIMAUX	ALLIGATOR	2	Crocodile américain
+ANIMAUX	IGUANE	2	Grand lézard
+ANIMAUX	CAMELEON	1	Il change de couleur
+ANIMAUX	GECKO	2	Lézard grimpeur
+ANIMAUX	VARAN	3	Grand lézard
+ANIMAUX	GRENOUILLE	1	Elle coasse
+ANIMAUX	CRAPAUD	1	Batracien verruqueux
+ANIMAUX	TETARD	2	Bébé grenouille
+ANIMAUX	SALAMANDRE	3	Amphibien tacheté
+ANIMAUX	TRITON	3	Amphibien à crête
+ANIMAUX	OISEAU	1	Il a des plumes
+ANIMAUX	AIGLE	1	Rapace royal
+ANIMAUX	FAUCON	2	Rapace rapide
+ANIMAUX	VAUTOUR	2	Rapace charognard
+ANIMAUX	CONDOR	2	Vautour des Andes
+ANIMAUX	BUSE	2	Rapace des champs
+ANIMAUX	HIBOU	1	Il hulule
+ANIMAUX	CHOUETTE	1	Rapace de nuit
+ANIMAUX	MOINEAU	1	Petit oiseau des villes
+ANIMAUX	MERLE	1	Oiseau noir
+ANIMAUX	PIE	1	Oiseau bavard
+ANIMAUX	CORBEAU	1	Oiseau noir de la fable
+ANIMAUX	CORNEILLE	2	Cousine du corbeau
+ANIMAUX	GEAI	3	Oiseau des bois bleu
+ANIMAUX	ROUGEGORGE	2	Oiseau à la gorge rouge
+ANIMAUX	MESANGE	2	Petit passereau
+ANIMAUX	PINSON	2	Gai comme un ...
+ANIMAUX	CANARI	1	Oiseau jaune en cage
+ANIMAUX	PERROQUET	1	Il répète
+ANIMAUX	PERRUCHE	1	Petit perroquet
+ANIMAUX	ARA	2	Grand perroquet
+ANIMAUX	TOUCAN	2	Oiseau au gros bec
+ANIMAUX	COLIBRI	2	Plus petit oiseau
+ANIMAUX	HIRONDELLE	1	Elle fait le printemps
+ANIMAUX	CIGOGNE	1	Elle apporte les bébés
+ANIMAUX	HERON	2	Échassier gris
+ANIMAUX	FLAMANT	1	Oiseau rose
+ANIMAUX	PELICAN	2	Il a une poche sous le bec
+ANIMAUX	CYGNE	1	Oiseau blanc gracieux
+ANIMAUX	MOUETTE	1	Oiseau des ports
+ANIMAUX	GOELAND	2	Grande mouette
+ANIMAUX	ALBATROS	2	Grand oiseau marin
+ANIMAUX	MANCHOT	1	Il vit en Antarctique
+ANIMAUX	PINGOUIN	1	Oiseau noir et blanc
+ANIMAUX	AUTRUCHE	1	Plus grand oiseau
+ANIMAUX	EMEU	3	Grand oiseau d'Australie
+ANIMAUX	KIWI	2	Oiseau sans ailes
+ANIMAUX	PAON	1	Il fait la roue
+ANIMAUX	FAISAN	2	Gibier à plumes
+ANIMAUX	PERDRIX	2	Gibier des champs
+ANIMAUX	CAILLE	2	Petit gibier
+ANIMAUX	PIVERT	2	Il tape sur les arbres
+ANIMAUX	COUCOU	1	Il pond chez les autres
+ANIMAUX	ROSSIGNOL	2	Il chante la nuit
+ANIMAUX	ETOURNEAU	3	Oiseau en nuées
+ANIMAUX	VANNEAU	3	Oiseau des champs
+ANIMAUX	INSECTE	1	Il a six pattes
+ANIMAUX	FOURMI	1	Travailleuse de la fable
+ANIMAUX	ABEILLE	1	Elle fait le miel
+ANIMAUX	GUEPE	1	Elle pique en été
+ANIMAUX	FRELON	2	Grosse guêpe
+ANIMAUX	BOURDON	2	Grosse abeille
+ANIMAUX	MOUCHE	1	Elle vole partout
+ANIMAUX	MOUSTIQUE	1	Il pique la nuit
+ANIMAUX	PAPILLON	1	Ailes colorées
+ANIMAUX	CHENILLE	1	Future papillon
+ANIMAUX	COCCINELLE	1	Bête à bon Dieu
+ANIMAUX	SCARABEE	2	Insecte à carapace
+ANIMAUX	CRIQUET	2	Sauterelle
+ANIMAUX	SAUTERELLE	1	Elle saute
+ANIMAUX	GRILLON	2	Il chante dans l'herbe
+ANIMAUX	CIGALE	1	Elle chante l'été
+ANIMAUX	LIBELLULE	1	Elle vole sur l'étang
+ANIMAUX	TERMITE	2	Il mange le bois
+ANIMAUX	PUCE	1	Elle saute sur le chien
+ANIMAUX	POU	1	Il vit dans les cheveux
+ANIMAUX	TIQUE	2	Petit parasite
+ANIMAUX	ARAIGNEE	1	Elle tisse sa toile
+ANIMAUX	SCORPION	1	Il a un dard
+ANIMAUX	MILLEPATTE	2	Il a beaucoup de pattes
+ANIMAUX	VER	1	... de terre
+ANIMAUX	LOMBRIC	3	Ver de terre
+ANIMAUX	SANGSUE	3	Ver suceur
+ANIMAUX	PATTE	1	Elle sert à marcher
+ANIMAUX	PATTES	1	Quatre pour le chien
+ANIMAUX	QUEUE	1	Elle remue
+ANIMAUX	MUSEAU	1	Nez de l'animal
+ANIMAUX	TRUFFE	2	Nez du chien
+ANIMAUX	GROIN	2	Nez du cochon
+ANIMAUX	BEC	1	Bouche d'oiseau
+ANIMAUX	AILE	1	Elle sert à voler
+ANIMAUX	PLUME	1	Elle couvre l'oiseau
+ANIMAUX	POIL	1	Il couvre le chat
+ANIMAUX	FOURRURE	1	Pelage épais
+ANIMAUX	PELAGE	2	Poils de l'animal
+ANIMAUX	CRINIERE	1	Elle orne le lion
+ANIMAUX	CORNE	1	Le rhinocéros en a une
+ANIMAUX	BOIS	2	Cornes du cerf
+ANIMAUX	DEFENSE	2	Dent d'éléphant
+ANIMAUX	TROMPE	1	Nez de l'éléphant
+ANIMAUX	GRIFFE	1	Ongle du chat
+ANIMAUX	SABOT	1	Pied du cheval
+ANIMAUX	NAGEOIRE	1	Elle fait nager
+ANIMAUX	ECAILLE	2	Elle couvre le poisson
+ANIMAUX	CARAPACE	1	Maison de la tortue
+ANIMAUX	COQUILLE	1	Maison de l'escargot
+ANIMAUX	DARD	2	Aiguillon
+ANIMAUX	CROC	2	Dent pointue
+ANIMAUX	CROCS	2	Dents du loup
+ANIMAUX	BOSSE	1	Le chameau en a deux
+ANIMAUX	POCHE	1	Le kangourou en a une
+ANIMAUX	NID	1	Maison de l'oiseau
+ANIMAUX	TERRIER	1	Maison du lapin
+ANIMAUX	TANIERE	2	Maison de l'ours
+ANIMAUX	RUCHE	1	Maison des abeilles
+ANIMAUX	ETABLE	1	Maison des vaches
+ANIMAUX	ECURIE	1	Maison des chevaux
+ANIMAUX	BERGERIE	2	Maison des moutons
+ANIMAUX	POULAILLER	1	Maison des poules
+ANIMAUX	NICHE	1	Maison du chien
+ANIMAUX	CLAPIER	3	Cage à lapins
+ANIMAUX	VOLIERE	2	Grande cage à oiseaux
+ANIMAUX	AQUARIUM	1	Maison des poissons
+ANIMAUX	ZOO	1	Parc aux animaux
+ANIMAUX	FERME	1	Animaux de la campagne
+ANIMAUX	TROUPEAU	1	Groupe de moutons
+ANIMAUX	MEUTE	2	Groupe de loups
+ANIMAUX	ESSAIM	2	Groupe d'abeilles
+ANIMAUX	BANC	2	Groupe de poissons
+ANIMAUX	HARDE	3	Groupe de cerfs
+ANIMAUX	NUEE	3	Groupe d'oiseaux
+ANIMAUX	COLONIE	2	Groupe de fourmis
+ANIMAUX	PORTEE	2	Petits nés ensemble
+ANIMAUX	MEUGLER	2	Crier comme la vache
+ANIMAUX	ABOYER	1	Crier comme le chien
+ANIMAUX	MIAULER	1	Crier comme le chat
+ANIMAUX	BELER	2	Crier comme le mouton
+ANIMAUX	HENNIR	2	Crier comme le cheval
+ANIMAUX	RUGIR	2	Crier comme le lion
+ANIMAUX	BARRIR	3	Crier comme l'éléphant
+ANIMAUX	COASSER	3	Crier comme la grenouille
+ANIMAUX	HULULER	3	Crier comme le hibou
+ANIMAUX	GROGNER	2	Crier comme le cochon
+ANIMAUX	SIFFLER	2	Crier comme le serpent
+ANIMAUX	RONRON	1	Bruit du chat content
+ANIMAUX	OUAF	1	Cri du chien
+ANIMAUX	MEUH	1	Cri de la vache
+ANIMAUX	MIAOU	1	Cri du chat
+ANIMAUX	CUI	2	Cri d'oisillon
+ANIMAUX	PIOU	2	Cri du poussin
+ANIMAUX	NAGER	1	Avancer dans l'eau
+ANIMAUX	VOLER	1	Se déplacer dans l'air
+ANIMAUX	RAMPER	1	Avancer comme le serpent
+ANIMAUX	TROTTER	2	Allure du cheval
+ANIMAUX	GALOP	1	Course du cheval
+ANIMAUX	HIBERNER	2	Dormir tout l'hiver
+ANIMAUX	MUER	2	Changer de peau
+ANIMAUX	PONDRE	1	Faire des œufs
+ANIMAUX	COUVER	2	Tenir les œufs au chaud
+ANIMAUX	OEUF	1	La poule le pond
+ANIMAUX	LARVE	2	Jeune insecte
+ANIMAUX	CHRYSALIDE	3	Avant le papillon
+ANIMAUX	COCON	2	Enveloppe de chenille
+ANIMAUX	PROIE	1	Animal chassé
+ANIMAUX	PREDATEUR	2	Animal chasseur
+ANIMAUX	CARNIVORE	1	Il mange de la viande
+ANIMAUX	HERBIVORE	1	Il mange de l'herbe
+ANIMAUX	OMNIVORE	2	Il mange de tout
+ANIMAUX	MAMMIFERE	1	Il allaite ses petits
+ANIMAUX	REPTILE	1	Animal à écailles
+ANIMAUX	RONGEUR	1	Il ronge
+ANIMAUX	RAPACE	2	Oiseau chasseur
+ANIMAUX	FELIN	1	De la famille du chat
+ANIMAUX	CANIDE	3	De la famille du chien
+ANIMAUX	PRIMATE	2	De la famille du singe
+ANIMAUX	BATRACIEN	3	Grenouille ou crapaud
+ANIMAUX	CETACE	3	Baleine ou dauphin
+ANIMAUX	VEGETARIEN	3	Qui ne mange pas de viande
+ANIMAUX	ESPECE	2	Groupe d'animaux semblables
+ANIMAUX	SAVANE	1	Domaine du lion
+ANIMAUX	JUNGLE	1	Domaine du tigre
+ANIMAUX	BANQUISE	1	Domaine de l'ours blanc
+ANIMAUX	VETO	1	Docteur des animaux
+ANIMAUX	DRESSEUR	2	Il éduque les animaux
+ANIMAUX	SOIGNEUR	2	Il nourrit les animaux du zoo
+ANIMAUX	BERGER	1	Il garde les moutons
+ANIMAUX	CAVALIER	1	Il monte à cheval
+ANIMAUX	SELLE	1	On s'assoit dessus à cheval
+ANIMAUX	LAISSE	1	Pour promener le chien
+ANIMAUX	COLLIER	1	Autour du cou du chien
+ANIMAUX	GAMELLE	1	Bol du chien
+ANIMAUX	OS	1	Le chien l'aime
+ANIMAUX	CROQUETTE	1	Repas du chat
+ANIMAUX	FOIN	1	Herbe sèche des chevaux
+ANIMAUX	PAILLE	1	Litière des animaux
+ANIMAUX	LITIERE	2	Pour le chat
+ANIMAUX	CAGE	1	Pour l'oiseau
+ANIMAUX	BOCAL	1	Pour le poisson rouge
+ANIMAUX	BAMBI	1	Faon célèbre
+ANIMAUX	SIMBA	1	Lionceau célèbre
+ANIMAUX	LIONCEAU	1	Petit du lion
+ANIMAUX	TIGRON	3	Petit du tigre
+ANIMAUX	ELEPHANTEAU	2	Petit de l'éléphant
+ANIMAUX	GIRAFON	3	Petit de la girafe
+ANIMAUX	OISILLON	1	Petit oiseau
+ANIMAUX	RENARDEAU	2	Petit du renard
+ANIMAUX	LOUVETEAU	2	Petit du loup
+ANIMAUX	CHATTE	1	Femelle du chat
+ANIMAUX	CHIENNE	1	Femelle du chien
+ANIMAUX	LAPINE	2	Femelle du lapin
+ANIMAUX	HASE	3	Femelle du lièvre
+ANIMAUX	ANESSE	2	Femelle de l'âne
+ANIMAUX	GUENON	2	Femelle du singe
+ANIMAUX	TIGRESSE	2	Femelle du tigre
+ANIMAUX	DOGUE	3	Gros chien
+ANIMAUX	CANICHE	1	Chien frisé
+ANIMAUX	CABOT	3	Chien, familier
+ANIMAUX	TOUTOU	1	Chien, pour les enfants
+ANIMAUX	MATOU	1	Chat mâle
+ANIMAUX	MINOU	1	Petit chat
+ANIMAUX	MINET	2	Chat, familier
+ANIMAUX	BASSET	2	Chien aux pattes courtes
+ANIMAUX	LABRADOR	1	Chien guide
+ANIMAUX	HUSKY	2	Chien de traîneau
+ANIMAUX	CARLIN	2	Petit chien au nez écrasé
+ANIMAUX	TECKEL	2	Chien saucisse
+ANIMAUX	DALMATIEN	1	Chien tacheté
+ANIMAUX	BOXER	2	Chien ou sportif
+ANIMAUX	SIAMOIS	2	Chat aux yeux bleus
+ANIMAUX	PERSAN	2	Chat à poils longs
+ANIMAUX	ANGORA	2	Chat ou lapin à poils longs
+ANIMAUX	CHARTREUX	3	Chat gris
+ANIMAUX	DODO	2	Oiseau disparu
+ANIMAUX	MAMMOUTH	1	Éléphant disparu
+ANIMAUX	DINO	1	Dinosaure familier
+ANIMAUX	TREX	2	Dinosaure carnivore
+ANIMAUX	RAPTOR	2	Dinosaure rapide
+ANIMAUX	YETI	2	Abominable homme des neiges
+ANIMAUX	LICORNE	1	Cheval à corne
+ANIMAUX	PHENIX	2	Oiseau qui renaît
+ANIMAUX	DRAGON	1	Il crache du feu
+ANIMAUX	SPHINX	3	Lion à tête humaine
+ANIMAUX	GRIFFON	3	Aigle-lion légendaire
+ANIMAUX	HYDRE	3	Serpent à plusieurs têtes
+ANIMAUX	OKAPI	3	Girafe des forêts
+ANIMAUX	TAPIR	3	Animal à petite trompe
+ANIMAUX	PECARI	3	Cochon d'Amérique
+ANIMAUX	COATI	3	Raton d'Amérique
+ANIMAUX	NASIQUE	3	Singe au long nez
+ANIMAUX	GIBBON	3	Singe aux longs bras
+ANIMAUX	MANDRILL	3	Singe au museau coloré
+ANIMAUX	SURICATE	2	Il se tient debout
+ANIMAUX	MANGOUSTE	3	Elle chasse les serpents
+ANIMAUX	GERBOISE	3	Rongeur sauteur du désert
+ANIMAUX	LOIR	3	Il dort beaucoup
+ANIMAUX	MULOT	3	Souris des champs
+ANIMAUX	CAMPAGNOL	3	Petit rongeur des champs
+ANIMAUX	CHINCHILLA	3	Rongeur à fourrure douce
+ANIMAUX	AXOLOTL	3	Amphibien qui sourit
+ANIMAUX	LAMANTIN	3	Vache de mer
+ANIMAUX	DUGONG	3	Sirène des mers chaudes
+ANIMAUX	NARVAL	3	Licorne des mers
+ANIMAUX	BELUGA	3	Baleine blanche
+ANIMAUX	PIRANHA	2	Poisson aux dents pointues
+ANIMAUX	BARRACUDA	3	Poisson prédateur
+ANIMAUX	MARLIN	3	Poisson à rostre
+ANIMAUX	MANTA	3	Grande raie
+ANIMAUX	LAMPROIE	3	Poisson suceur
+ANIMAUX	GOUJON	3	Petit poisson de rivière
+ANIMAUX	GARDON	3	Poisson blanc
+ANIMAUX	TANCHE	3	Poisson de vase
+ANIMAUX	SILURE	3	Énorme poisson-chat
+ANIMAUX	ESTURGEON	3	Poisson du caviar
+ANIMAUX	CABILLAUD	2	Morue fraîche
+ANIMAUX	MAQUEREAU	2	Poisson rayé
+ANIMAUX	LOTTE	3	Poisson à grosse tête
+ANIMAUX	BAUDROIE	3	Lotte de mer
+ANIMAUX	DORADE	2	Poisson grillé
+ANIMAUX	BAR	2	Loup de mer
+ANIMAUX	ROUGET	3	Petit poisson rouge
+ANIMAUX	CONGRE	3	Anguille de mer
+ANIMAUX	ECREVISSE	2	Homard de rivière
+ANIMAUX	BERNARD	2	...-l'ermite
+ANIMAUX	ERMITE	2	Bernard-l'...
+ANIMAUX	BIGORNEAU	3	Petit coquillage
+ANIMAUX	PALOURDE	3	Coquillage à sable
+ANIMAUX	COQUE	2	Petit coquillage
+ANIMAUX	NAUTILE	3	Céphalopode à coquille
+ANIMAUX	ANEMONE	2	... de mer
+ANIMAUX	PLANCTON	2	Nourriture de la baleine
+ANIMAUX	KRILL	3	Petites crevettes des baleines
+ANIMAUX	COLVERT	2	Canard sauvage
+ANIMAUX	SARCELLE	3	Petit canard
+ANIMAUX	EIDER	3	Canard à duvet
+ANIMAUX	MACAREUX	3	Perroquet de mer
+ANIMAUX	FOU	2	... de Bassan
+ANIMAUX	CORMORAN	2	Oiseau pêcheur noir
+ANIMAUX	BUTOR	3	Héron des marais
+ANIMAUX	GRUE	2	Oiseau migrateur
+ANIMAUX	OUTARDE	3	Grand oiseau des plaines
+ANIMAUX	IBIS	3	Oiseau sacré d'Égypte
+ANIMAUX	MARABOUT	3	Cigogne d'Afrique
+ANIMAUX	CALAO	3	Oiseau au gros bec
+ANIMAUX	LORIOT	3	Oiseau jaune
+ANIMAUX	FAUVETTE	3	Petit oiseau chanteur
+ANIMAUX	ALOUETTE	2	Gentille ...
+ANIMAUX	BERGERONNETTE	3	Oiseau qui hoche la queue
+ANIMAUX	GRIVE	3	Saoul comme une ...
+ANIMAUX	SITTELLE	3	Oiseau grimpeur
+ANIMAUX	TOURTERELLE	2	Colombe roucoulante
+ANIMAUX	CRECERELLE	3	Petit faucon
+ANIMAUX	EPERVIER	3	Rapace des bois
+ANIMAUX	MILAN	3	Rapace à queue fourchue
+ANIMAUX	BALBUZARD	3	Aigle pêcheur
+ANIMAUX	GERFAUT	3	Grand faucon
+ANIMAUX	DUC	3	Grand hibou
+ANIMAUX	EFFRAIE	3	Chouette blanche
+ANIMAUX	HULOTTE	3	Chouette des bois
+ANIMAUX	FRELONS	3	Grosses guêpes
+ANIMAUX	TAON	3	Grosse mouche piqueuse
+ANIMAUX	PHASME	3	Insecte brindille
+ANIMAUX	MANTE	2	... religieuse
+ANIMAUX	CAFARD	2	Blatte
+ANIMAUX	BLATTE	3	Cafard
+ANIMAUX	PUNAISE	2	Insecte qui sent mauvais
+ANIMAUX	DORYPHORE	3	Ravageur de pommes de terre
+ANIMAUX	HANNETON	3	Gros insecte de mai
+ANIMAUX	LUCIOLE	2	Insecte lumineux
+ANIMAUX	LUCANE	3	Cerf-volant des bois
+ANIMAUX	CIRON	3	Animal minuscule
+ANIMAUX	ACARIEN	3	Petit animal de la poussière
+ANIMAUX	LIMULE	3	Crabe fer à cheval

@@ -1850,3 +1850,1224 @@ TERRIER	2	Abri du lapin
 TISANE	1	Infusion
 TOILETTE	1	Lavabo|Tenue
 TRÉSORS	2	Richesses cachées
+ABRI	1	Il protège de la pluie
+ACCORD	1	Entente
+ACIER	1	Fer allié
+ADIEU	1	Au revoir définitif
+AFFAIRE	1	Bonne occasion
+AGENDA	1	Carnet de rendez-vous
+AGILE	1	Souple et vif
+AIGU	2	Pointu ou perçant
+AIMANT	1	Il attire le fer
+AINE	2	Le plus âgé des enfants
+AJOUT	2	Supplément
+ALARME	1	Signal de danger
+ALBUM	1	Recueil de photos
+ALLEE	1	Chemin bordé d'arbres
+ALLURE	2	Vitesse ou prestance
+ALPAGE	3	Pâturage de montagne
+AMANDE	1	Fruit sec
+AMBRE	2	Résine dorée
+AMENDE	2	Contravention
+AMER	1	Pas sucré
+AMORCE	2	Début ou appât
+AMPOULE	1	Elle éclaire ou fait mal au pied
+ANCRE	1	Elle retient le bateau
+ANGE	1	Être céleste
+ANNEAU	1	Bague simple
+ANNEE	1	Douze mois
+ANORAK	2	Veste imperméable
+ANTENNE	1	Elle capte les ondes
+APPEL	1	Coup de téléphone
+APPUI	2	Soutien
+ARBRE	1	Il a des branches
+ARCHE	2	Voûte ou bateau de Noé
+ARDOISE	2	Pierre de toit
+ARENE	2	Lieu de combats
+ARGENT	1	Métal ou monnaie
+ARMOIRE	1	Meuble à vêtements
+AROME	2	Parfum
+ARRET	1	Halte
+ASSIETTE	1	On y mange
+ASTUCE	1	Truc malin
+ATELIER	1	Lieu de travail
+ATOUT	2	Carte maîtresse
+AUBE	1	Lever du jour
+AUBERGE	2	Petit hôtel
+AUDACE	2	Hardiesse
+AURORE	2	Début du jour
+AUTEL	2	Table d'église
+AUTOCAR	2	Grand bus
+AVARE	1	Il garde son argent
+AVENIR	1	Le futur
+AVERSE	1	Pluie soudaine
+AVION	1	Il vole
+AVIS	1	Opinion
+BADGE	2	Insigne
+BAGAGE	1	Valise
+BAGUE	1	Bijou du doigt
+BAIGNOIRE	1	Pour prendre un bain
+BAISSE	2	Diminution
+BALAI	1	Pour nettoyer le sol
+BALCON	1	Terrasse en hauteur
+BALEINE	1	Géant des mers
+BALLE	1	Elle rebondit
+BANANE	1	Fruit jaune
+BANDE	1	Ruban ou groupe
+BANQUE	1	Elle garde l'argent
+BARQUE	1	Petit bateau
+BARRE	1	Tige rigide
+BASSIN	2	Pièce d'eau
+BATEAU	1	Il flotte
+BATON	1	Morceau de bois
+BEIGNET	2	Pâte frite
+BERCEAU	1	Lit de bébé
+BETON	1	Matériau de construction
+BEURRE	1	Il se tartine
+BIJOU	1	Ornement précieux
+BILLET	1	Ticket ou monnaie
+BISCUIT	1	Gâteau sec
+BLAGUE	1	Plaisanterie
+BLANC	1	Couleur de la neige
+BLESSURE	2	Plaie
+BLEU	1	Couleur du ciel
+BLOC	1	Masse compacte
+BLOND	1	Couleur de cheveux
+BOIRE	1	Avaler un liquide
+BOITE	1	Récipient fermé
+BONBON	1	Friandise
+BONHEUR	1	Joie durable
+BONNET	1	Il couvre la tête
+BORD	1	Limite
+BOTTE	1	Chaussure haute
+BOUCHE	1	Elle parle
+BOUGIE	1	Elle éclaire
+BOULE	1	Sphère
+BOUQUET	1	Gerbe de fleurs
+BOURSE	2	Petit sac d'argent
+BOUTEILLE	1	Récipient en verre
+BOUTON	1	Il ferme la chemise
+BRANCHE	1	Partie d'arbre
+BRAVE	1	Courageux
+BREF	1	Court
+BRIQUE	1	Elle construit les murs
+BRISE	1	Petit vent
+BROSSE	1	Pour les cheveux
+BRUIT	1	Son
+BRUME	1	Léger brouillard
+BRUN	1	Marron foncé
+BUREAU	1	Lieu de travail
+CABANE	1	Petite maison de bois
+CADEAU	1	Présent
+CADRE	1	Il entoure le tableau
+CAFE	1	Boisson noire
+CAGE	1	Pour enfermer
+CAHIER	1	Pour écrire
+CAILLOU	1	Petite pierre
+CALME	1	Tranquille
+CAMION	1	Gros véhicule
+CAMP	1	Campement
+CANAL	1	Cours d'eau artificiel
+CANAPE	1	Siège pour plusieurs
+CANNE	1	Bâton de marche
+CANOT	2	Petite embarcation
+CAPE	1	Manteau sans manches
+CARNET	1	Petit cahier
+CARREAU	1	Vitre ou carte
+CARTE	1	Plan ou lettre
+CASQUE	1	Il protège la tête
+CAVE	1	Sous-sol
+CEINTURE	1	Elle tient le pantalon
+CERCLE	1	Rond
+CERISE	1	Fruit rouge
+CERVEAU	1	Siège de la pensée
+CHAISE	1	Siège
+CHALET	1	Maison de montagne
+CHAMBRE	1	Pièce pour dormir
+CHAMP	1	Terre cultivée
+CHANCE	1	Hasard heureux
+CHANT	1	Musique de la voix
+CHAPEAU	1	Il couvre la tête
+CHARBON	2	Combustible noir
+CHARIOT	1	Pour les courses
+CHAUD	1	Pas froid
+CHEMIN	1	Petite route
+CHEMINEE	1	Pour le feu de bois
+CHEMISE	1	Vêtement boutonné
+CHENE	1	Arbre aux glands
+CHER	1	Coûteux
+CHEVEU	1	Il pousse sur la tête
+CIEL	1	Il est bleu
+CINEMA	1	Salle obscure
+CIRQUE	1	Spectacle sous chapiteau
+CISEAUX	1	Pour couper
+CITRON	1	Agrume acide
+CLAIR	1	Lumineux
+CLASSE	1	Salle de cours
+CLOCHE	1	Elle sonne
+CLOU	1	On le plante
+COEUR	1	Il bat
+COFFRE	1	Malle
+COIN	1	Angle
+COLERE	1	Fureur
+COLLINE	1	Petite montagne
+COMPTE	1	Calcul
+CONTE	1	Histoire
+CORDE	1	Elle se tend
+CORPS	1	Tête, tronc et membres
+COTE	1	Bord de mer
+COTON	1	Fibre blanche
+COU	1	Il porte la tête
+COUDE	1	Articulation du bras
+COULEUR	1	Rouge ou bleu
+COUP	1	Choc
+COUR	1	Espace de récréation
+COURSE	1	Compétition
+COUSSIN	1	Petit oreiller
+COUTEAU	1	Pour couper
+CRAIE	1	Pour le tableau
+CRAYON	1	Pour dessiner
+CREME	1	Onctueuse
+CREUX	1	Vide dedans
+CRI	1	Son fort
+CROIX	1	Signe +
+CROUTE	2	Extérieur du pain
+CUIR	1	Peau tannée
+CUISINE	1	Pièce des repas
+DANSE	1	Mouvement en musique
+DATE	1	Jour précis
+DE	1	Cube à points
+DEBUT	1	Commencement
+DEFI	1	Challenge
+DEGRE	2	Unité de température
+DENT	1	Elle mord
+DESERT	1	Étendue de sable
+DESSIN	1	Image au crayon
+DETTE	2	Argent dû
+DEVOIR	1	Obligation
+DIAMANT	1	Pierre précieuse
+DIRE	1	Parler
+DISQUE	1	Rond plat
+DOIGT	1	Cinq par main
+DOME	2	Coupole
+DON	1	Talent ou cadeau
+DOUCHE	1	Pluie de salle de bains
+DOUX	1	Pas rugueux
+DRAP	1	Linge de lit
+DROIT	1	Pas courbé
+DROLE	1	Amusant
+ECHARPE	1	Elle entoure le cou
+ECHELLE	1	Pour grimper
+ECLAIR	1	Lumière d'orage
+ECOLE	1	On y apprend
+ECRAN	1	On le regarde
+EFFORT	1	Travail pénible
+EGLISE	1	Lieu de culte
+ELEVE	1	Il apprend
+EMPLOI	1	Travail
+ENCRE	1	Liquide d'écriture
+ENFANT	1	Jeune humain
+ENIGME	2	Devinette
+ENVIE	1	Désir
+EPAULE	1	Haut du bras
+EPEE	1	Arme à lame
+EPICE	1	Elle relève le goût
+EPINE	1	Pique de rose
+ERREUR	1	Faute
+ESCALIER	1	Marches
+ESPOIR	1	Attente confiante
+ESPRIT	1	Intelligence
+ESSAI	1	Tentative
+ETAGE	1	Niveau d'immeuble
+ETANG	1	Petit lac
+ETOFFE	2	Tissu
+ETOILE	1	Elle brille la nuit
+ETUDE	1	Apprentissage
+EXAMEN	1	Épreuve
+FABLE	1	Récit moral
+FACE	1	Visage
+FACILE	1	Pas dur
+FAIM	1	Envie de manger
+FALAISE	1	Côte abrupte
+FAMILLE	1	Parents et enfants
+FARINE	1	Poudre de blé
+FATIGUE	1	Besoin de repos
+FAUTE	1	Erreur
+FEE	1	Être magique
+FENETRE	1	Elle s'ouvre sur dehors
+FER	1	Métal
+FERME	1	Exploitation agricole
+FETE	1	Célébration
+FEUILLE	1	Elle tombe en automne
+FICELLE	1	Petite corde
+FIERTE	2	Orgueil
+FIGURE	1	Visage
+FILLE	1	Enfant féminin
+FIOLE	2	Petit flacon
+FLAMME	1	Langue de feu
+FLECHE	1	Elle indique la direction
+FLEUR	1	Elle éclot
+FLEUVE	1	Il va à la mer
+FOIRE	1	Grand marché
+FOLIE	1	Démence
+FONTAINE	1	Elle coule
+FORET	1	Bois étendu
+FORME	1	Silhouette
+FORT	1	Robuste
+FOSSE	2	Trou creusé
+FOUR	1	Pour cuire
+FOURCHE	2	Outil à dents
+FRAIS	1	Un peu froid
+FRERE	1	Garçon de la famille
+FRITE	1	Bâtonnet de pomme de terre
+FROID	1	Pas chaud
+FROMAGE	1	Fait avec du lait
+FRONT	1	Haut du visage
+FRUIT	1	Il pousse sur l'arbre
+FUMEE	1	Elle sort de la cheminée
+FUSEE	1	Elle va dans l'espace
+GAGNER	1	Remporter
+GALET	1	Caillou de plage
+GANT	1	Il habille la main
+GARAGE	1	Abri de voiture
+GARE	1	Station de trains
+GATEAU	1	Pâtisserie
+GAUCHE	1	Contraire de droite
+GEANT	1	Très grand
+GELEE	2	Givre ou confiture
+GENOU	1	Articulation de la jambe
+GENRE	1	Sorte
+GENS	1	Personnes
+GESTE	1	Mouvement
+GIVRE	2	Gelée blanche
+GLACE	1	Eau gelée
+GLOBE	1	Sphère
+GOMME	1	Elle efface
+GORGE	1	Gosier
+GOUTTE	1	Petite quantité de liquide
+GRAIN	1	Petite graine
+GRAINE	1	Elle germe
+GRAND	1	De haute taille
+GRAS	1	Plein de graisse
+GRATIN	2	Plat doré
+GRENIER	1	Sous le toit
+GRILLE	1	Clôture ou tableau de jeu
+GRIS	1	Couleur de la souris
+GROS	1	Épais
+GROTTE	1	Caverne
+GUERRE	1	Conflit armé
+GUIDE	1	Il montre le chemin
+HABIT	1	Vêtement
+HACHE	1	Pour couper le bois
+HALL	2	Entrée
+HAMAC	2	Lit suspendu
+HARPE	2	Instrument à cordes
+HASARD	1	Chance
+HAUT	1	Élevé
+HERBE	1	Elle pousse au jardin
+HEROS	1	Personnage courageux
+HEURE	1	Soixante minutes
+HIVER	1	Saison froide
+HOMME	1	Être humain
+HONTE	1	Gêne
+HORLOGE	1	Elle donne l'heure
+HOTEL	1	On y dort en voyage
+HUILE	1	Corps gras
+HUMEUR	1	État d'esprit
+IDEE	1	Pensée
+IMAGE	1	Dessin ou photo
+ISSUE	2	Sortie
+IVOIRE	2	Matière des défenses
+JAMBE	1	Membre inférieur
+JARDIN	1	Lieu des fleurs
+JAUNE	1	Couleur du citron
+JETON	2	Pièce de jeu
+JOIE	1	Bonheur
+JOUET	1	Pour jouer
+JOUR	1	Contraire de nuit
+JUGE	1	Il rend la justice
+JUPE	1	Vêtement féminin
+JUS	1	Boisson de fruits
+LAINE	1	Poil du mouton
+LAIT	1	Boisson blanche
+LAMPE	1	Elle éclaire
+LANGUE	1	Organe du goût
+LARME	1	Elle coule quand on pleure
+LAVABO	1	Évier de salle de bains
+LECON	1	Cours
+LEGER	1	Pas lourd
+LENT	1	Pas rapide
+LETTRE	1	Courrier
+LEVRE	1	Bord de la bouche
+LIBRE	1	Pas prisonnier
+LIGNE	1	Trait
+LIME	2	Outil à ongles
+LINGE	1	Vêtements à laver
+LIRE	1	Déchiffrer un texte
+LISSE	1	Sans aspérité
+LIVRE	1	Il se lit
+LOIN	1	Pas près
+LONG	1	Étendu
+LOUP	1	Il hurle
+LOURD	1	Pesant
+LUNE	1	Satellite de la Terre
+LUNETTES	1	Elles corrigent la vue
+LUXE	1	Richesse
+MACHINE	1	Appareil
+MAGASIN	1	Boutique
+MAGIE	1	Tour de passe-passe
+MAIN	1	Cinq doigts
+MAIRE	1	Chef de la commune
+MAISON	1	On y habite
+MALADE	1	Pas en bonne santé
+MALLE	1	Grand coffre
+MANCHE	1	Partie de vêtement
+MANTEAU	1	Vêtement chaud
+MARAIS	2	Terrain humide
+MARCHE	1	Pas ou escalier
+MARDI	1	Jour de la semaine
+MARE	1	Petit étang
+MARIN	1	Homme de mer
+MARRON	1	Couleur ou fruit
+MASQUE	1	Il cache le visage
+MATIN	1	Début du jour
+MEDAILLE	1	Récompense
+MELON	1	Fruit d'été
+MEMOIRE	1	Souvenir
+MENTON	1	Bas du visage
+MERCI	1	Mot de politesse
+MERE	1	Maman
+METAL	1	Fer ou cuivre
+METEO	1	Prévisions du temps
+METRO	1	Train souterrain
+MIEL	1	Fait par les abeilles
+MINUTE	1	Soixante secondes
+MIROIR	1	Il reflète
+MODE	1	Tendance
+MONDE	1	Terre entière
+MONNAIE	1	Pièces
+MONTAGNE	1	Grand relief
+MONTRE	1	Elle donne l'heure
+MORCEAU	1	Bout
+MOTEUR	1	Il fait avancer
+MOUCHOIR	1	Pour le nez
+MOULIN	1	Il moud le grain
+MOUSSE	1	Écume ou dessert
+MUSEE	1	Il expose
+MUSIQUE	1	Art des sons
+NAGE	1	Natation
+NAPPE	1	Elle couvre la table
+NEIGE	1	Elle tombe en hiver
+NEUF	1	Tout nouveau
+NEZ	1	Il sent
+NOEUD	1	Lien serré
+NOIR	1	Sans lumière
+NOIX	1	Fruit à coque
+NOM	1	Il désigne
+NORD	1	Point cardinal
+NOTE	1	Appréciation
+NUAGE	1	Il cache le soleil
+NUIT	1	Le soleil est couché
+NUMERO	1	Chiffre
+OCEAN	1	Vaste mer
+ODEUR	1	Parfum
+OEIL	1	Il voit
+OISEAU	1	Il vole
+OMBRE	1	Zone sans soleil
+ONCLE	1	Frère du père
+ONGLE	1	Bout du doigt
+ORAGE	1	Tonnerre et éclairs
+ORANGE	1	Agrume
+ORDRE	1	Commandement
+OREILLE	1	Elle entend
+OS	1	Squelette
+OUTIL	1	Instrument
+PAGE	1	Feuille de livre
+PAILLE	1	Tige sèche
+PAIN	1	Baguette
+PAIRE	1	Deux
+PAIX	1	Contraire de guerre
+PALAIS	1	Château
+PANIER	1	Corbeille
+PAPIER	1	On écrit dessus
+PARC	1	Jardin public
+PAROLE	1	Mot
+PARTIE	1	Morceau
+PASSAGE	1	Couloir
+PATE	1	Mélange de farine
+PATIN	2	... à glace
+PAYS	1	Nation
+PEAU	1	Elle couvre le corps
+PECHE	1	Fruit ou loisir
+PEINE	1	Chagrin
+PELLE	1	Pour creuser
+PENSEE	1	Idée
+PERE	1	Papa
+PERLE	1	Bijou de l'huître
+PETALE	2	Partie de fleur
+PETIT	1	Pas grand
+PHARE	1	Il guide les bateaux
+PHOTO	1	Image
+PIANO	1	Instrument à touches
+PIECE	1	Salle ou monnaie
+PIED	1	Il marche
+PIERRE	1	Roche
+PILE	1	Batterie
+PINCEAU	1	Pour peindre
+PIPE	2	Pour fumer
+PIQUE	1	Couleur de cartes
+PISTE	1	Chemin de course
+PLACE	1	Endroit
+PLAGE	1	Bord de mer
+PLAINE	1	Terrain plat
+PLAN	1	Carte
+PLANCHE	1	Morceau de bois plat
+PLANTE	1	Végétal
+PLAT	1	Assiette ou sans relief
+PLATRE	2	Pour un bras cassé
+PLEIN	1	Rempli
+PLUIE	1	Eau du ciel
+POCHE	1	Petit sac cousu
+POELE	1	Pour frire
+POEME	1	Texte en vers
+POIDS	1	Masse
+POING	1	Main fermée
+POINT	1	Petit rond
+POIRE	1	Fruit
+POISSON	1	Il nage
+POMME	1	Fruit rouge ou vert
+PONT	1	Il traverse la rivière
+PORTE	1	Elle s'ouvre
+POSTE	1	Bureau du courrier
+POUCE	1	Gros doigt
+POUDRE	1	Poussière fine
+POULE	1	Elle pond
+PRINCE	1	Fils du roi
+PRIX	1	Coût ou récompense
+PROFIL	2	Vu de côté
+PROMESSE	2	Engagement
+PUITS	1	Trou d'eau
+PULL	1	Tricot
+PUZZLE	1	Jeu de pièces
+QUAI	1	Bord de gare ou de port
+QUART	1	Un quatrième
+RACINE	1	Partie souterraine
+RADIO	1	Poste à ondes
+RAISIN	1	Fruit de la vigne
+RAME	1	Aviron
+RANG	1	Ligne
+RAPIDE	1	Vite
+RAYON	1	Trait de lumière
+RECIT	1	Histoire
+REGLE	1	Loi ou outil
+REINE	1	Femme du roi
+REPAS	1	Moment à table
+REPOS	1	Détente
+REVE	1	Songe
+RICHE	1	Fortuné
+RIDEAU	1	Il cache la fenêtre
+RIRE	1	Exprimer la joie
+RIVAGE	2	Bord de l'eau
+RIVIERE	1	Cours d'eau
+ROBE	1	Vêtement féminin
+ROCHER	1	Grosse pierre
+ROND	1	Circulaire
+ROSE	1	Fleur
+ROUE	1	Elle tourne
+ROUGE	1	Couleur du sang
+ROUTE	1	Voie
+RUBAN	1	Bande de tissu
+RUCHE	1	Maison des abeilles
+RUSE	1	Astuce
+SABLE	1	Il est sur la plage
+SAISON	1	Printemps ou été
+SALADE	1	Laitue
+SALLE	1	Pièce
+SALON	1	Pièce de réception
+SANG	1	Liquide rouge
+SAPIN	1	Arbre de Noël
+SAUT	1	Bond
+SAVON	1	Pour se laver
+SCENE	1	Plateau de théâtre
+SEAU	1	Récipient à anse
+SECRET	1	Caché
+SEL	1	Il assaisonne
+SEMAINE	1	Sept jours
+SENS	1	Direction
+SIGNE	1	Marque
+SILENCE	1	Absence de bruit
+SINGE	1	Il imite
+SIROP	1	Liquide sucré
+SOEUR	1	Fille de la famille
+SOIF	1	Envie de boire
+SOIR	1	Fin du jour
+SOLEIL	1	Astre du jour
+SOMMET	1	Haut de la montagne
+SON	1	Bruit
+SONGE	2	Rêve
+SORT	1	Destin
+SOUPE	1	Potage
+SOURCE	1	Naissance de rivière
+SOURIRE	1	Expression joyeuse
+SPORT	1	Activité physique
+STADE	1	Terrain de sport
+STYLO	1	Pour écrire
+SUCRE	1	Il adoucit
+SUD	1	Point cardinal
+TABLE	1	Meuble à pieds
+TACHE	1	Salissure
+TAILLE	1	Hauteur
+TAPIS	1	Il couvre le sol
+TARTE	1	Gâteau plat
+TASSE	1	Pour le café
+TAXI	1	Voiture avec chauffeur
+TEMPS	1	Durée ou météo
+TENTE	1	Abri de camping
+TERRE	1	Notre planète
+TETE	1	Haut du corps
+TEXTE	1	Écrit
+THEATRE	1	Lieu de spectacle
+TIGE	1	Elle porte la fleur
+TIMBRE	1	Sur l'enveloppe
+TISSU	1	Étoffe
+TITRE	1	Nom d'un livre
+TOILE	1	Tissu ou tableau
+TOIT	1	Haut de la maison
+TOMATE	1	Fruit rouge
+TONNERRE	1	Bruit d'orage
+TORCHE	2	Lampe
+TOUR	1	Bâtiment haut
+TRAIN	1	Il roule sur des rails
+TRESOR	1	Richesse cachée
+TRIANGLE	1	Trois côtés
+TROU	1	Ouverture
+TUBE	1	Cylindre creux
+TUILE	1	Couvre le toit
+USINE	1	Fabrique
+VACHE	1	Elle donne du lait
+VAGUE	1	Elle déferle
+VALISE	1	Bagage
+VALLEE	1	Entre deux montagnes
+VASE	1	Pour les fleurs
+VELO	1	Deux roues
+VENT	1	Air en mouvement
+VENTRE	1	Abdomen
+VERRE	1	Pour boire
+VERT	1	Couleur de l'herbe
+VESTE	1	Petit manteau
+VIANDE	1	Steak
+VILLAGE	1	Petite commune
+VILLE	1	Grande commune
+VIOLON	1	Instrument à archet
+VISAGE	1	Figure
+VITRE	1	Carreau
+VOILE	1	Elle pousse le bateau
+VOISIN	1	Il habite à côté
+VOIX	1	Son de la parole
+VOYAGE	1	Déplacement
+VRAI	1	Exact
+ZERO	1	Rien
+ABOI	3	Aux ... : en détresse
+ABOLIR	2	Supprimer une loi
+ABONNE	2	Il reçoit le journal
+ABORD	2	D'... : en premier
+ABOYEUR	3	Crieur
+ABSENT	1	Pas là
+ACCENT	1	Façon de parler
+ACCES	2	Entrée
+ACCROC	2	Déchirure
+ACHAT	1	Emplette
+ACOMPTE	2	Avance sur paiement
+ACTEUR	1	Il joue
+ADAGE	3	Maxime
+ADEPTE	2	Partisan
+ADROIT	2	Habile
+AFFUT	3	À l'... : aux aguets
+AGACER	2	Énerver
+AGRAFE	2	Petite attache
+AGREABLE	1	Plaisant
+AIGLON	2	Petit de l'aigle
+AILERON	2	Bout d'aile
+AIMABLE	1	Gentil
+AISANCE	2	Facilité
+AJONC	3	Arbuste épineux
+ALBATRE	3	Pierre blanche
+ALENTOUR	2	Aux environs
+ALERTE	1	Signal d'urgence
+ALIBI	2	Preuve d'absence
+ALLEGRE	3	Plein d'entrain
+ALLUMER	1	Faire de la lumière
+ALOUETTE	2	Oiseau des champs
+AMARRE	3	Câble de bateau
+AMATEUR	1	Non professionnel
+AMIRAL	2	Chef de flotte
+AMITIE	1	Affection
+AMPLEUR	2	Importance
+ANCETRE	2	Aïeul
+ANECDOTE	2	Petite histoire
+ANGOISSE	2	Inquiétude
+ANIMAL	1	Être vivant
+ANNONCE	1	Avis public
+ANORMAL	2	Pas normal
+ANTIQUE	2	Très ancien
+APAISER	2	Calmer
+APERCU	2	Idée générale
+APOGEE	3	Point culminant
+APPAREIL	1	Machine
+APPETIT	1	Envie de manger
+APPLAUDIR	1	Battre des mains
+APTE	3	Capable
+ARBITRE	1	Juge de match
+ARCHIVE	2	Document ancien
+ARDENT	2	Brûlant
+ARGILE	2	Terre glaise
+ARGOT	2	Langue populaire
+ARMEE	1	Troupes
+ARRIERE	2	Derrière
+ARROSER	1	Mouiller les plantes
+ASILE	2	Refuge
+ASPECT	2	Apparence
+ASSAUT	2	Attaque
+ASSEZ	1	Suffisamment
+ASSIS	1	Pas debout
+ATLAS	2	Recueil de cartes
+ATTELAGE	3	Chevaux attelés
+ATTENTE	1	Patience
+ATTRAIT	2	Charme
+AUBAINE	3	Bonne affaire
+AUDIENCE	2	Public
+AUSTERE	3	Sévère
+AUTOMNE	1	Saison des feuilles mortes
+AUTRUI	3	Les autres
+AVANCE	1	En ... : en avance
+AVENTURE	1	Péripétie
+AVEUGLE	1	Qui ne voit pas
+AVIRON	2	Rame
+AVOINE	2	Céréale des chevaux
+BACLER	2	Faire vite et mal
+BAGNE	3	Prison de forçats
+BAGOU	3	Facilité de parole
+BAIE	2	Fruit ou golfe
+BAILLER	2	Ouvrir la bouche de sommeil
+BALADE	1	Promenade
+BALAFRE	3	Cicatrice
+BALANCE	1	Pour peser
+BALISE	2	Repère
+BALLADE	2	Poème ou chanson
+BANAL	2	Ordinaire
+BANDEAU	2	Il serre le front
+BANQUET	2	Festin
+BARBE	1	Poils du menton
+BARIL	2	Tonneau
+BAROQUE	3	Style chargé
+BARRAGE	2	Il retient l'eau
+BASSE	2	Voix grave
+BATAILLE	1	Combat
+BAVARD	1	Il parle beaucoup
+BAVURE	3	Erreur
+BEAUTE	1	Charme
+BECHE	2	Outil de jardin
+BEFFROI	3	Tour de ville
+BEGAYER	2	Parler en hachant
+BELVEDERE	3	Point de vue
+BENIR	2	Consacrer
+BEQUILLE	2	Appui pour marcher
+BERGE	2	Rive
+BESOGNE	3	Travail
+BESOIN	1	Nécessité
+BETISE	1	Sottise
+BIBELOT	3	Petit objet décoratif
+BICHE	1	Femelle du cerf
+BIDON	2	Récipient
+BIENFAIT	3	Bonne action
+BILAN	2	Résultat
+BIZARRE	1	Étrange
+BLAFARD	3	Pâle
+BLAME	3	Reproche
+BLASON	3	Armoiries
+BLINDE	3	Protégé
+BLOTTI	3	Recroquevillé
+BOBINE	2	Rouleau de fil
+BOCAGE	3	Paysage de haies
+BOLIDE	2	Voiture rapide
+BONTE	2	Gentillesse
+BORNE	2	Limite
+BOSQUET	3	Petit bois
+BOUCLE	1	Anneau ou mèche
+BOUDER	2	Faire la tête
+BOUEE	2	Elle flotte
+BOUILLON	2	Soupe claire
+BOULEAU	2	Arbre à écorce blanche
+BOUSSOLE	2	Elle indique le nord
+BRAISE	2	Charbon ardent
+BRANCARD	3	Civière
+BREBIS	2	Femelle du mouton
+BRETELLE	2	Elle tient le pantalon
+BREVET	2	Diplôme
+BRICOLE	2	Petite chose
+BRIGAND	2	Bandit
+BRILLANT	1	Qui brille
+BRINDILLE	2	Petite branche
+BRIOCHE	1	Viennoiserie
+BROUETTE	1	Petit chariot à une roue
+BRUSQUE	2	Soudain
+BUCHE	1	Morceau de bois
+BUFFET	2	Meuble ou repas
+BUISSON	1	Petit arbuste
+BULLE	1	Boule d'air
+BUTIN	2	Prise de guerre
+CABINE	2	Petite pièce
+CACHET	2	Comprimé ou sceau
+CADENAS	2	Serrure mobile
+CADET	2	Le plus jeune
+CAGOULE	2	Bonnet couvrant
+CAISSE	1	Grande boîte
+CALCUL	1	Opération
+CALEPIN	3	Petit carnet
+CALIN	1	Câlin
+CAMELOT	3	Vendeur ambulant
+CANARD	1	Il fait coin-coin
+CANCRE	2	Mauvais élève
+CANIF	2	Petit couteau
+CANNELLE	2	Épice
+CAPRICE	2	Envie soudaine
+CAPTIF	2	Prisonnier
+CARAFE	2	Pichet
+CARESSE	1	Geste tendre
+CARILLON	2	Cloches
+CARTABLE	1	Sac d'écolier
+CASCADE	1	Chute d'eau
+CASERNE	2	Bâtiment militaire
+CAVALE	3	Fuite
+CEDRE	3	Arbre du Liban
+CELEBRE	1	Connu
+CELLIER	3	Réserve
+CENDRE	2	Reste du feu
+CERCEAU	3	Cercle de jeu
+CERF	1	Animal à bois
+CHAGRIN	1	Peine
+CHAINE	1	Suite d'anneaux
+CHALEUR	1	Température élevée
+CHALOUPE	3	Canot
+CHAMPION	1	Vainqueur
+CHANDAIL	2	Pull
+CHANTIER	2	Lieu de construction
+CHAPELLE	2	Petite église
+CHARADE	3	Devinette
+CHARME	1	Attrait
+CHARRUE	2	Elle laboure
+CHASSE	1	Traque du gibier
+CHATEAU	1	Demeure seigneuriale
+CHAUME	3	Paille de toit
+CHEMINOT	3	Employé du train
+CHENAL	3	Passage navigable
+CHEVET	2	Tête du lit
+CHIFFON	2	Bout de tissu
+CHIMERE	3	Illusion
+CHOEUR	2	Groupe de chanteurs
+CHOMAGE	2	Sans emploi
+CIBLE	1	Objectif
+CIGARE	2	Tabac roulé
+CIME	2	Sommet
+CIMENT	2	Liant de maçon
+CITADELLE	3	Forteresse
+CIVIERE	3	Brancard
+CLAIRON	3	Trompette militaire
+CLAVIER	1	Touches
+CLIMAT	1	Temps habituel
+CLOCHER	2	Tour d'église
+CLOITRE	3	Galerie de monastère
+CLOTURE	2	Barrière
+COCARDE	3	Insigne rond
+COFFRET	2	Petit coffre
+COLLEGE	1	École
+COLOMBE	2	Oiseau de paix
+COLONNE	2	Pilier
+COMBAT	1	Lutte
+COMETE	2	Astre chevelu
+COMIQUE	2	Drôle
+COMPAS	2	Pour tracer des cercles
+COMPLOT	2	Conspiration
+COMPTOIR	2	Bar
+CONCERT	1	Spectacle musical
+CONFORT	1	Bien-être
+CONGE	1	Vacances
+CONSEIL	1	Avis
+CONTRAT	2	Accord écrit
+COPEAU	3	Éclat de bois
+CORBEILLE	2	Panier
+CORDAGE	3	Corde de bateau
+CORNICHE	3	Route en falaise
+CORTEGE	2	Défilé
+COSTUME	1	Habit
+COTEAU	3	Petite colline
+COUETTE	2	Édredon
+COULISSE	2	Derrière la scène
+COUPOLE	3	Dôme
+COURAGE	1	Bravoure
+COURONNE	1	Bijou du roi
+COURRIER	1	Lettres
+COUSIN	1	Fils de l'oncle
+COUVENT	2	Monastère
+CRAQUER	2	Céder
+CRATERE	2	Bouche de volcan
+CRECHE	2	Garderie
+CREPU	3	Très frisé
+CRINIERE	2	Poils du lion
+CRIQUE	2	Petite baie
+CRISTAL	2	Verre fin
+CROQUIS	2	Esquisse
+CRUCHE	2	Pichet
+CUIVRE	2	Métal rouge
+CULTURE	1	Savoir
+CURIEUX	1	Qui veut savoir
+DAMIER	3	Plateau de dames
+DAUPHIN	1	Mammifère marin
+DEBRIS	2	Morceaux
+DECOR	1	Cadre
+DEFAUT	1	Imperfection
+DEFILE	2	Parade
+DEGEL	2	Fonte des glaces
+DELICE	2	Régal
+DELTA	2	Embouchure
+DEMEURE	2	Maison
+DENTELLE	2	Tissu ajouré
+DEPART	1	Envol
+DEPOT	2	Entrepôt
+DERIVE	3	Écart de route
+DESIR	1	Envie
+DESSERT	1	Fin du repas
+DESTIN	1	Sort
+DETOUR	2	Crochet
+DEVISE	2	Monnaie ou maxime
+DIALOGUE	2	Conversation
+DIGUE	2	Barrage
+DILIGENCE	3	Voiture à chevaux
+DOMAINE	2	Propriété
+DOMINO	2	Pièce de jeu
+DONJON	2	Tour du château
+DORURE	3	Couche d'or
+DOUANE	2	Contrôle aux frontières
+DOUCEUR	1	Gentillesse
+DRAGEE	2	Bonbon de baptême
+DRAPEAU	1	Emblème
+DUVET	2	Plumes fines
+EBAUCHE	3	Premier jet
+ECHO	1	Son renvoyé
+ECLAT	2	Brillance
+ECLUSE	2	Passage de canal
+ECORCE	2	Peau d'arbre
+ECRIN	3	Boîte à bijoux
+ECUME	2	Mousse des vagues
+ECUREUIL	1	Rongeur roux
+EFFROI	3	Terreur
+EGOUT	2	Canalisation
+ELAN	2	Impulsion
+ELEGANT	2	Chic
+EMBALLAGE	2	Paquet
+EMBLEME	2	Symbole
+EMEUTE	3	Révolte
+EMPIRE	2	Royaume
+ENCLOS	2	Terrain fermé
+ENGIN	2	Machine
+ENNUI	1	Lassitude
+ENSEIGNE	2	Panneau de boutique
+ENTRAIN	2	Bonne humeur
+ENVOL	2	Départ en vol
+EPAVE	2	Reste de navire
+EPERON	3	Pointe du cavalier
+EPOPEE	2	Récit héroïque
+EPREUVE	1	Test
+EQUIPAGE	2	Marins
+ESCALE	2	Arrêt en voyage
+ESCAPADE	2	Fugue
+ESCARGOT	1	Il bave
+ESSAIM	2	Groupe d'abeilles
+ESTRADE	3	Plate-forme
+ETABLI	3	Table de menuisier
+ETENDARD	3	Drapeau
+ETINCELLE	2	Petite flamme
+ETOILE	1	Astre
+ETRIER	3	Appui du cavalier
+EVASION	2	Fuite
+EVENTAIL	2	Il rafraîchit
+EXIL	2	Bannissement
+EXPLOIT	2	Prouesse
+FACADE	2	Devant d'immeuble
+FAGOT	3	Botte de bois
+FAILLE	3	Fissure
+FAISCEAU	3	Rayon groupé
+FANFARE	2	Orchestre de cuivres
+FANION	3	Petit drapeau
+FARCE	2	Blague
+FARDEAU	2	Charge
+FAUCILLE	3	Outil courbe
+FAVEUR	2	Privilège
+FERVEUR	3	Ardeur
+FESTIN	2	Grand repas
+FIACRE	3	Voiture à cheval
+FIDELE	1	Loyal
+FILON	3	Veine de minerai
+FLACON	2	Petite bouteille
+FLANER	2	Se promener
+FLEAU	3	Calamité
+FLOCON	2	Neige
+FLOTTE	2	Ensemble de navires
+FOLKLORE	3	Traditions
+FONDUE	2	Plat au fromage
+FORGE	2	Atelier du forgeron
+FORTUNE	2	Richesse
+FOUDRE	2	Éclair
+FOUGERE	2	Plante des bois
+FOULARD	2	Écharpe légère
+FRAGILE	1	Cassable
+FRANGE	3	Bordure
+FREGATE	3	Navire de guerre
+FRICHE	3	Terre inculte
+FRISSON	2	Tremblement
+FRONTON	3	Mur de pelote
+FUGUE	2	Escapade
+FUSAIN	3	Charbon à dessin
+GACHETTE	3	Détente
+GALERIE	2	Couloir
+GALON	3	Ruban de grade
+GAMIN	1	Enfant
+GARDIEN	1	Il surveille
+GAZETTE	3	Journal
+GAZON	1	Pelouse
+GENET	3	Arbuste jaune
+GERBE	2	Bouquet
+GIBIER	2	Animaux chassés
+GILET	1	Veste sans manches
+GIROUETTE	2	Elle tourne au vent
+GLAIVE	3	Épée
+GLAND	2	Fruit du chêne
+GLISSADE	2	Dérapage
+GOBELET	2	Verre
+GOELETTE	3	Voilier
+GOUFFRE	2	Abîme
+GOUJAT	3	Malotru
+GOURDE	2	Bouteille de marche
+GRADIN	3	Marche de stade
+GRAVIER	2	Petits cailloux
+GRELE	2	Pluie de glace
+GRELOT	3	Petite cloche
+GRIMACE	1	Visage déformé
+GUENILLE	3	Haillon
+GUERRIER	2	Combattant
+GUET	3	Surveillance
+GUICHET	2	Comptoir
+HAILLON	3	Vêtement déchiré
+HALEINE	2	Souffle
+HAMEAU	2	Petit village
+HANGAR	2	Abri
+HAREM	3	Femmes du sultan
+HARICOT	1	Légume
+HAVRE	3	Refuge
+HERITAGE	2	Succession
+HERMINE	3	Belette blanche
+HOTE	2	Il reçoit
+HOULE	2	Vagues
+HUBLOT	2	Fenêtre de bateau
+HUMOUR	1	Drôlerie
+ICONE	2	Image sainte
+IDOLE	2	Star adorée
+INDICE	1	Piste
+INVITE	1	Convive
+IVRESSE	3	Ébriété
+JADIS	2	Autrefois
+JALOUX	2	Envieux
+JARDINIER	1	Il soigne le jardin
+JAVELOT	2	Lance
+JOYAU	2	Bijou
+JUMEAU	1	Frère du même jour
+JUNGLE	1	Forêt tropicale
+JURON	2	Gros mot
+KIOSQUE	2	Petit abri à journaux
+LABEUR	3	Travail pénible
+LABYRINTHE	2	Dédale
+LAGUNE	2	Étang salé
+LANCE	2	Arme
+LANTERNE	2	Lampe
+LASSO	2	Corde de cow-boy
+LEGENDE	1	Récit merveilleux
+LESSIVE	2	Lavage
+LEVIER	2	Barre de force
+LIERRE	2	Plante grimpante
+LINGOT	2	Barre d'or
+LISIERE	3	Bord de forêt
+LITANIE	3	Longue énumération
+LOGIS	3	Maison
+LOUANGE	3	Éloge
+LUEUR	2	Faible lumière
+LUTIN	2	Petit génie
+MAILLON	2	Anneau de chaîne
+MALICE	2	Espièglerie
+MANEGE	2	Carrousel
+MANIERE	2	Façon
+MARAIS	2	Terre humide
+MARGELLE	3	Bord de puits
+MARMITE	2	Grande casserole
+MASURE	3	Taudis
+MECHE	2	Bout de bougie
+MELODIE	1	Air
+MENACE	2	Danger
+MERVEILLE	2	Prodige
+MESURE	2	Dimension
+METEORE	3	Étoile filante
+MIETTE	2	Petit morceau de pain
+MINARET	3	Tour de mosquée
+MIRACLE	2	Prodige
+MISSION	2	Tâche
+MOISSON	2	Récolte
+MOLLET	2	Arrière de la jambe
+MONARQUE	3	Roi
+MORALE	2	Leçon
+MOSAIQUE	2	Assemblage de pièces
+MOUETTE	2	Oiseau marin
+MOUSSON	3	Pluie d'Asie
+MURMURE	2	Chuchotement
+MYSTERE	1	Énigme
+NAUFRAGE	2	Bateau coulé
+NAVIRE	2	Bateau
+NECTAR	2	Suc des fleurs
+NEVEU	1	Fils du frère
+NICHE	1	Maison du chien
+NOBLE	2	Aristocrate
+NOMADE	2	Sans domicile fixe
+NOSTALGIE	3	Regret du passé
+OASIS	2	Point d'eau du désert
+OBSCUR	2	Sombre
+OFFRANDE	3	Don
+OMBRELLE	2	Parasol
+ONDEE	3	Averse
+ORACLE	3	Prophétie
+ORCHESTRE	2	Musiciens
+ORPHELIN	2	Sans parents
+OTAGE	2	Prisonnier
+OURAGAN	2	Tempête
+PAGAIE	3	Rame courte
+PALETTE	2	Plateau de peintre
+PANACHE	3	Bouquet de plumes
+PANIQUE	2	Peur soudaine
+PARADIS	2	Éden
+PARASOL	2	Ombrelle
+PARFUM	1	Odeur
+PARURE	3	Bijoux
+PASSION	2	Amour vif
+PATRIE	2	Pays natal
+PAVILLON	2	Maison ou drapeau
+PEPITE	2	Morceau d'or
+PERCHE	2	Long bâton
+PERIL	3	Danger
+PERRON	3	Escalier d'entrée
+PIEGE	1	Traquenard
+PILIER	2	Colonne
+PILOTE	1	Conducteur
+PINACLE	3	Sommet
+PIROGUE	3	Canot
+PISTOLET	2	Arme
+PLAINTE	2	Gémissement
+PLUMAGE	2	Plumes
+POIGNEE	2	Manche
+POMMADE	2	Crème
+PORTAIL	2	Grande porte
+POTAGER	2	Jardin de légumes
+POTERIE	2	Objet en terre
+POULIE	3	Roue à corde
+PRAIRIE	1	Champ d'herbe
+PRESAGE	3	Signe
+PRESTIGE	2	Renom
+PROUESSE	3	Exploit
+PRUDENCE	2	Précaution
+PUPITRE	2	Bureau d'élève
+QUETE	2	Recherche
+QUIETUDE	3	Calme
+RACLEE	3	Défaite
+RADEAU	2	Embarcation de fortune
+RAFALE	2	Coup de vent
+RAMEAU	2	Petite branche
+RANCUNE	2	Ressentiment
+RAVIN	2	Petite vallée
+RECOLTE	2	Moisson
+RECUEIL	3	Anthologie
+REFUGE	2	Abri
+REGARD	1	Coup d'œil
+RELIQUE	3	Vestige
+REMPART	2	Muraille
+RENOM	3	Célébrité
+REPAIRE	3	Tanière
+REPLIQUE	2	Réponse
+REPTILE	2	Animal à écailles
+RESEAU	2	Maillage
+RIGOLE	3	Petit canal
+RIVAL	2	Concurrent
+ROCHE	2	Pierre
+ROSEAU	2	Plante des marais
+ROSEE	2	Gouttes du matin
+ROULOTTE	2	Maison à roues
+RUELLE	2	Petite rue
+RUINE	2	Décombres
+RUISSEAU	1	Petit cours d'eau
+SABLIER	2	Il mesure le temps
+SACOCHE	2	Sac
+SAGESSE	2	Raison
+SALUT	1	Bonjour
+SAPHIR	3	Pierre bleue
+SAULE	2	Arbre pleureur
+SAUVAGE	1	Pas domestique
+SCEAU	3	Cachet
+SEJOUR	2	Séjour de vacances
+SENTIER	2	Petit chemin
+SEQUOIA	3	Arbre géant
+SERRE	2	Abri vitré
+SERRURE	2	Elle reçoit la clé
+SIESTE	1	Petit somme
+SIGNAL	2	Avertissement
+SILLON	3	Trace de charrue
+SIRENE	2	Femme-poisson
+SOCLE	3	Support
+SOLDAT	1	Militaire
+SOMMEIL	1	Repos
+SORCIERE	1	Elle a un balai
+SOUFFLE	2	Respiration
+SOULIER	2	Chaussure
+SOURIRE	1	Mimique
+SPECTRE	3	Fantôme
+STATUE	2	Sculpture
+STEPPE	3	Plaine herbeuse
+SUPPLICE	3	Torture
+SURPRISE	1	Étonnement
+TABLEAU	1	Peinture
+TAILLIS	3	Petit bois
+TALISMAN	3	Porte-bonheur
+TAMBOUR	2	Instrument à peau
+TEMPETE	1	Orage violent
+TENDRESSE	2	Affection
+TERRIER	2	Trou de lapin
+TISANE	2	Infusion
+TOISON	3	Laine du mouton
+TONNEAU	2	Barrique
+TORRENT	2	Cours d'eau rapide
+TOURBILLON	2	Remous
+TRAJET	2	Parcours
+TRAPPE	2	Ouverture au sol
+TRAVERSE	3	Raccourci
+TREFLE	2	Plante à trois feuilles
+TRESSE	2	Natte
+TRIBU	2	Clan
+TROMPETTE	2	Cuivre
+TROPHEE	2	Coupe
+TUNNEL	2	Passage souterrain
+UNIVERS	2	Cosmos
+VAISSEAU	2	Navire
+VALLON	3	Petite vallée
+VAPEUR	2	Brume
+VERGER	2	Jardin d'arbres fruitiers
+VERNIS	2	Laque
+VESTIGE	3	Reste
+VIGNE	2	Elle donne le raisin
+VITRAIL	2	Verre coloré
+VOLCAN	1	Montagne de feu
+VOYOU	2	Petit délinquant
+ZEPHYR	3	Vent doux

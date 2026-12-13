@@ -19,7 +19,7 @@ enum class Badge(val emoji: String, val label: String, val description: String) 
     ECLAIR("⚡", "Éclair", "Finir une grille en moins de la moitié du temps"),
     EXPERT("🎯", "Expert", "Terminer une grille Expert"),
     EXPERT_SANS_AIDE("💎", "Maître", "Terminer une grille Expert sans aide"),
-    EXPLORATEUR("🧭", "Explorateur", "Finir une grille de chaque thème"),
+    EXPLORATEUR("🧭", "Explorateur", "Finir une grille dans 5 thèmes différents"),
     JOUR("📅", "Fidèle", "Réussir une grille du jour"),
     SERIE3("🔥", "En feu", "Série de 3 jours"),
     SERIE7("🚀", "Semaine parfaite", "Série de 7 jours"),
@@ -39,7 +39,7 @@ enum class Badge(val emoji: String, val label: String, val description: String) 
             if (grids.any { it.seconds * 2 <= Scoring.targetSeconds(it.level) }) add(ECLAIR)
             if (grids.any { it.level == 4 }) add(EXPERT)
             if (grids.any { it.level == 4 && it.revealed == 0 }) add(EXPERT_SANS_AIDE)
-            if (grids.mapNotNull { it.theme }.toSet().size == Theme.entries.size) add(EXPLORATEUR)
+            if (grids.mapNotNull { it.theme }.toSet().size >= 5) add(EXPLORATEUR)
             if (dailySolved >= 1) add(JOUR)
             if (bestStreak >= 3) add(SERIE3)
             if (bestStreak >= 7) add(SERIE7)

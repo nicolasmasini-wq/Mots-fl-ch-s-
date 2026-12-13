@@ -12,7 +12,7 @@ data class Daily(val date: LocalDate) {
     val code: PuzzleCode
         get() {
             val day = date.toEpochDay()
-            val themes = listOf<Theme?>(null) + Theme.entries
+            val themes = DAILY_THEMES
             val theme = themes[Math.floorMod(day, themes.size.toLong()).toInt()]
             // Graine mélangée pour que deux jours voisins ne se ressemblent pas.
             var x = day * -0x61c8864680b583ebL + 0x5DEECE66DL
@@ -30,6 +30,9 @@ data class Daily(val date: LocalDate) {
 
     companion object {
         const val LEVEL = 2
+
+        /** Rotation des thèmes, figée pour que la grille d'un jour ne change jamais d'une version à l'autre. */
+        private val DAILY_THEMES = listOf(null, Theme.CINEMA, Theme.SPORT, Theme.GEO, Theme.CUISINE, Theme.CULTURE)
         const val ID_PREFIX = "daily-"
 
         fun fromPuzzleId(id: String): Daily? =

@@ -7,6 +7,8 @@ enum class Theme(val label: String, val emoji: String) {
     GEO("Géographie", "🌍"),
     CUISINE("Cuisine", "🍳"),
     CULTURE("Culture générale", "🎓"),
+    // Nouveaux thèmes : toujours à la fin (l'ordre sert aux codes de partage).
+    ANIMAUX("Animaux", "🐾"),
 }
 
 /**
