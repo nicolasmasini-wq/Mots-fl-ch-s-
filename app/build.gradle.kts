@@ -35,7 +35,7 @@ android {
             create("upload") {
                 storeFile = file(uploadStore)
                 storePassword = System.getenv("UPLOAD_KEYSTORE_PASSWORD")
-                keyAlias = System.getenv("UPLOAD_KEY_ALIAS") ?: "upload"
+                keyAlias = System.getenv("UPLOAD_KEY_ALIAS")?.ifBlank { null } ?: "upload"
                 keyPassword = System.getenv("UPLOAD_KEYSTORE_PASSWORD")
             }
         }
