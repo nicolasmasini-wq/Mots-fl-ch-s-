@@ -63,6 +63,10 @@ import fr.motsfleches.core.Pos
 import fr.motsfleches.core.Scoring
 import fr.motsfleches.core.Theme
 import kotlinx.coroutines.delay
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.calculatePan
@@ -185,7 +189,7 @@ fun GameScreen(
             Modifier.fillMaxSize().padding(padding).consumeWindowInsets(padding).imePadding()
                 .padding(horizontal = 8.dp, vertical = 6.dp),
         ) {
-            MysteryBar(game, compact = systemKeyboard && WindowInsets.isImeVisible)
+            MysteryBar(game, compact = systemKeyboard || WindowInsets.isImeVisible)
             PuzzleGrid(
                 game, errors + current.flashing, current.flashing,
                 onTap = { vm.tap(it); openKeyboard() },
@@ -396,7 +400,18 @@ private fun PuzzleGrid(
         },
         contentAlignment = Alignment.Center,
     ) {
-        val cell: Dp = minOf(maxWidth / puzzle.width, maxHeight / puzzle.height)
+        // La grille prend toute la largeur, même quand le clavier du téléphone réduit la hauteur :
+        // si elle est trop haute, elle défile, et la case en cours reste toujours visible.
+        val cell: Dp = minOf(maxWidth / puzzle.width, 56.dp)
+        val scroll = rememberScrollState()
+        val density = LocalDensity.current
+        val viewport = maxHeight
+        LaunchedEffect(game.cursor.row, viewport) {
+            with(density) {
+                val target = (cell * game.cursor.row).toPx() - (viewport.toPx() - cell.toPx()) / 2f
+                scroll.animateScrollTo(target.toInt().coerceIn(0, scroll.maxValue))
+            }
+        }
         if (scale > 1.01f) {
             Surface(
                 shape = RoundedCornerShape(50),
@@ -405,6 +420,10 @@ private fun PuzzleGrid(
                     .clickable { scale = 1f; offset = Offset.Zero },
             ) { Text("↺ Taille normale", color = Color.White, fontSize = 13.sp, modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)) }
         }
+        Box(
+            Modifier.fillMaxWidth().verticalScroll(scroll, enabled = scale <= 1.01f).heightIn(min = viewport),
+            contentAlignment = Alignment.Center,
+        ) {
         Column(
             Modifier.graphicsLayer {
                 scaleX = scale; scaleY = scale
@@ -440,6 +459,7 @@ private fun PuzzleGrid(
                     }
                 }
             }
+        }
         }
     }
 }
