@@ -153,7 +153,7 @@ fun SettingsScreen(settings: Settings, onChange: ((Settings) -> Settings) -> Uni
                 }
             }
             Text(
-                "Mots fléchés · version ${fr.motsfleches.app.BuildConfig.VERSION_NAME}",
+                "Mots Fléchés Infini · version ${fr.motsfleches.app.BuildConfig.VERSION_NAME}",
                 style = MaterialTheme.typography.bodyMedium,
                 color = Palette.inkLight,
                 modifier = Modifier.fillMaxWidth().padding(8.dp),

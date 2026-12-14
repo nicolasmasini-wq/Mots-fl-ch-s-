@@ -117,7 +117,7 @@ fun PuzzleListScreen(
         containerColor = MaterialTheme.colorScheme.background,
         topBar = {
             TopAppBar(
-                title = { Text("Mots fléchés", style = MaterialTheme.typography.headlineSmall) },
+                title = { Text("Mots Fléchés Infini", style = MaterialTheme.typography.headlineSmall) },
                 actions = {
                     TextButton(onClick = onBadges) { Text("🎖", fontSize = 20.sp) }
                     TextButton(onClick = onRecords) { Text("🏆", fontSize = 20.sp) }

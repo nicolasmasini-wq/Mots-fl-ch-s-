@@ -50,7 +50,7 @@ fun PremiumOfferDialog(reason: String, onDismiss: () -> Unit) {
     val context = LocalContext.current
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text("⭐ Mots fléchés Premium") },
+        title = { Text("⭐ Mots Fléchés Infini Premium") },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(reason, fontWeight = FontWeight.SemiBold)
