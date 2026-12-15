@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Icône : une mini-grille 3×3 avec une case de définition fléchée et une case du mot mystère. -->
+<!-- Icône : une mini-grille 3×3 avec une case de définition fléchée, les lettres M, A, F et le signe ∞ (Infini) dans la case orange. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
@@ -19,4 +19,11 @@
     <path android:fillColor="#1F3A5F" android:pathData="M30,30h48v2h-48z M30,76h48v2h-48z M30,30h2v48h-2z M76,30h2v48h-2z M45,30h2v48h-2z M61,30h2v48h-2z M30,45h48v2h-48z M30,61h48v2h-48z" />
     <!-- lettre « A » stylisée dans la case surlignée -->
     <path android:fillColor="#1F3A5F" android:pathData="M51,59l3,-10h2l3,10h-2l-0.8,-2.6h-2.4l-0.8,2.6z M53.7,55.6h1.6l-0.8,-2.8z" />
+    <!-- lettre « M » (case du haut) -->
+    <path android:fillColor="#1F3A5F" android:pathData="M49.5,43V34h2.4l2.1,5l2.1,-5h2.4V43h-2V37.6l-1.7,4h-1.6l-1.7,-4V43z" />
+    <!-- lettre « F » (case de gauche) -->
+    <path android:fillColor="#1F3A5F" android:pathData="M35,58.5V49.5h6.5v2h-4.3v1.8h3.8v2h-3.8v3.2z" />
+    <!-- signe infini dans la case orange -->
+    <path android:strokeColor="#FBF7EF" android:strokeWidth="1.8" android:strokeLineCap="round"
+        android:pathData="M70,70C71.6,67.6 75.6,67.2 75.6,70C75.6,72.8 71.6,72.4 70,70C68.4,67.6 64.4,67.2 64.4,70C64.4,72.8 68.4,72.4 70,70" />
 </vector>
