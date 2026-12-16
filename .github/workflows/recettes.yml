@@ -1,0 +1,89 @@
+name: Livre de recettes
+
+on:
+  push:
+    paths:
+      - 'livre-de-recettes/**'
+      - '.github/workflows/recettes.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    working-directory: livre-de-recettes
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Compiler l'APK de test
+        run: chmod +x gradlew && ./gradlew :app:assembleDebug
+      - name: Renommer l'APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk livre-de-recettes.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: livre-de-recettes-apk
+          path: livre-de-recettes/livre-de-recettes.apk
+      # Lien fixe : https://github.com/<dépôt>/releases/download/recettes-test/livre-de-recettes.apk
+      - name: Publier la dernière version de test
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete recettes-test --yes --cleanup-tag || true
+          gh release create recettes-test livre-de-recettes.apk \
+            --title "Livre de recettes – version de test" \
+            --notes "APK de test compilé automatiquement depuis ${GITHUB_SHA::7}. Télécharge livre-de-recettes.apk et installe-le sur ton téléphone." \
+            --prerelease --target "$GITHUB_SHA"
+
+  # Fichier AAB signé pour Google Play (avec la clé d'upload des secrets du dépôt).
+  play:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Récupérer la clé d'upload
+        id: key
+        env:
+          KEYSTORE: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE" ]; then echo "Pas de clé d'upload : AAB non signé"; echo "signed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "$KEYSTORE" | base64 -d > "$RUNNER_TEMP/upload.jks"
+          echo "signed=true" >> "$GITHUB_OUTPUT"
+      - name: Compiler l'AAB
+        env:
+          UPLOAD_KEYSTORE_FILE: ${{ steps.key.outputs.signed == 'true' && format('{0}/upload.jks', runner.temp) || '' }}
+          UPLOAD_KEYSTORE_PASSWORD: ${{ secrets.UPLOAD_KEYSTORE_PASSWORD }}
+          UPLOAD_KEY_ALIAS: ${{ secrets.UPLOAD_KEY_ALIAS }}
+        run: |
+          [ -z "$UPLOAD_KEYSTORE_FILE" ] && unset UPLOAD_KEYSTORE_FILE
+          chmod +x gradlew
+          ./gradlew :app:bundleRelease
+          cp app/build/outputs/bundle/release/app-release.aab livre-de-recettes.aab
+      - uses: actions/upload-artifact@v4
+        with:
+          name: livre-de-recettes-aab
+          path: livre-de-recettes/livre-de-recettes.aab
+      - name: Publier l'AAB pour Google Play
+        if: steps.key.outputs.signed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete recettes-play --yes --cleanup-tag || true
+          gh release create recettes-play livre-de-recettes.aab \
+            --title "Livre de recettes – fichier pour Google Play" \
+            --notes "AAB signé avec la clé d'upload, à envoyer dans la Play Console. Version compilée depuis ${GITHUB_SHA::7}." \
+            --prerelease --target "$GITHUB_SHA"

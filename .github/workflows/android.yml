@@ -2,6 +2,9 @@ name: Compiler l'APK
 
 on:
   push:
+    paths-ignore:
+      - 'livre-de-recettes/**'
+      - '.github/workflows/recettes.yml'
   workflow_dispatch:
 
 permissions:
