@@ -14,6 +14,12 @@ import fr.motsfleches.app.MotsFlechesApp
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
+    override fun onResume() {
+        super.onResume()
+        // Un code promo utilisé dans le Play Store est pris en compte dès le retour dans l'appli.
+        (application as MotsFlechesApp).premium.restore()
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
