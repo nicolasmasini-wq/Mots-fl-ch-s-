@@ -14,8 +14,8 @@ android {
         applicationId = "fr.motsfleches.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 19
-        versionName = "1.2.2"
+        versionCode = 20
+        versionName = "1.2.3"
         // Adresse du serveur de grilles. Vide = mode 100 % hors ligne (grilles embarquées seulement).
         buildConfigField("String", "PUZZLE_SERVER_URL", "\"\"")
     }
@@ -82,4 +82,6 @@ dependencies {
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.billing)
+    // Force une version récente de Fragment (Play Console signalait l'ancienne, tirée par d'autres bibliothèques).
+    implementation(libs.androidx.fragment)
 }
