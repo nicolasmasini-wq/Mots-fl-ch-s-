@@ -22,7 +22,7 @@ import kotlinx.coroutines.flow.update
 /** Ce qui est gratuit et ce qui demande Premium. */
 object Access {
     /** Grilles gratuites par jour (la grille du jour ne compte pas). */
-    const val FREE_PER_DAY = 3
+    const val FREE_PER_DAY = 5
     val FREE_THEMES = setOf<Theme?>(null, Theme.CULTURE, Theme.ADOS)
 
     fun levelFree(level: Int) = level <= 2
@@ -96,8 +96,10 @@ class PremiumManager(context: Context) {
         }
     }
 
-    /** Revérifie les achats (bouton « Restaurer mon achat » et à chaque lancement). */
+    /** Revérifie les achats (bouton « Restaurer mon achat », au lancement et au retour dans l'appli,
+     *  par exemple après avoir utilisé un code promo dans le Play Store). */
     fun restore() {
+        if (!_state.value.storeReady) return
         val params = QueryPurchasesParams.newBuilder().setProductType(BillingClient.ProductType.INAPP).build()
         client.queryPurchasesAsync(params) { result, purchases ->
             if (result.responseCode == BillingClient.BillingResponseCode.OK) handle(purchases)

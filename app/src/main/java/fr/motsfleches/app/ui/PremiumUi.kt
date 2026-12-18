@@ -57,7 +57,8 @@ fun PremiumOfferDialog(reason: String, onDismiss: () -> Unit) {
                 PREMIUM_BENEFITS.forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
                 if (!state.storeReady || state.price == null) {
                     Text(
-                        "Google Play n'est pas joignable pour l'instant. Vérifie ta connexion internet.",
+                        if (!state.storeReady) "Google Play n'est pas joignable pour l'instant. Vérifie ta connexion internet."
+                        else "Premium n'est pas encore disponible à l'achat. Réessaie un peu plus tard.",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.error,
                     )
