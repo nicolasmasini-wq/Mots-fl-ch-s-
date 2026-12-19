@@ -1,4 +1,4 @@
-# Thème (CINEMA, SPORT, GEO, CUISINE, CULTURE, ANIMAUX, ADOS)	mot	niveau	définitions dans ce thème, séparées par |
+# Thème (CINEMA, SPORT, GEO, CUISINE, CULTURE, ANIMAUX, ADOS, MUSIQUE, FRANCE, NATURE)	mot	niveau	définitions dans ce thème, séparées par |
 CINEMA	FILM	1	Il passe sur grand écran|Il passe au cinéma
 CINEMA	ACTEUR	1	Il joue un rôle
 CINEMA	ACTRICE	1	Elle joue un rôle
@@ -4218,3 +4218,1216 @@ ADOS	JALOUX	1	Envieux
 ADOS	COLERE	1	Énervement
 ADOS	JOIE	1	Bonheur
 ADOS	ENNUI	1	Lassitude
+# --- MUSIQUE ---
+MUSIQUE	DO	1	Première note de la gamme
+MUSIQUE	RÉ	1	Note après do
+MUSIQUE	MI	1	Note après ré
+MUSIQUE	FA	1	Note après mi
+MUSIQUE	SOL	1	Cinquième note|Clé de ...
+MUSIQUE	LA	1	Note du diapason
+MUSIQUE	SI	1	Septième note
+MUSIQUE	UT	3	Ancien nom du do
+MUSIQUE	AIR	1	Mélodie
+MUSIQUE	CHANT	1	Musique de la voix
+MUSIQUE	CHANTER	1	Pousser la chansonnette
+MUSIQUE	CHANSON	1	Couplets et refrain
+MUSIQUE	REFRAIN	1	Il revient entre les couplets
+MUSIQUE	COUPLET	1	Strophe de chanson
+MUSIQUE	NOTE	1	Do, ré ou mi
+MUSIQUE	GAMME	1	Suite de sept notes
+MUSIQUE	ACCORD	1	Notes jouées ensemble
+MUSIQUE	RYTHME	1	Cadence de la musique
+MUSIQUE	TEMPO	2	Vitesse d'exécution
+MUSIQUE	MESURE	2	Division d'une partition|On la bat
+MUSIQUE	SOUPIR	2	Petit silence
+MUSIQUE	PAUSE	2	Silence d'une mesure
+MUSIQUE	BLANCHE	2	Vaut deux noires
+MUSIQUE	NOIRE	2	Vaut deux croches
+MUSIQUE	RONDE	2	Note la plus longue
+MUSIQUE	CROCHE	2	Moitié de noire
+MUSIQUE	DIÈSE	2	Il hausse d'un demi-ton
+MUSIQUE	BÉMOL	2	Il baisse d'un demi-ton
+MUSIQUE	CLÉ	1	Signe en début de portée
+MUSIQUE	PORTÉE	2	Cinq lignes de la partition
+MUSIQUE	PARTITION	1	Musique écrite
+MUSIQUE	SOLFÈGE	2	Lecture des notes
+MUSIQUE	MÉLODIE	1	Suite de notes chantante
+MUSIQUE	HARMONIE	2	Science des accords|Orchestre d'amateurs
+MUSIQUE	SON	1	Ce que l'oreille entend
+MUSIQUE	VOIX	1	Instrument du chanteur
+MUSIQUE	TÉNOR	2	Voix d'homme aiguë
+MUSIQUE	BASSE	2	Voix grave|Guitare grave
+MUSIQUE	ALTO	2	Voix féminine grave|Grand violon
+MUSIQUE	SOPRANO	2	Voix la plus aiguë
+MUSIQUE	BARYTON	3	Voix d'homme moyenne
+MUSIQUE	DUO	1	Chant à deux
+MUSIQUE	TRIO	1	Ensemble de trois
+MUSIQUE	QUATUOR	2	Formation à quatre
+MUSIQUE	QUINTETTE	3	Formation à cinq
+MUSIQUE	SOLO	1	Joué seul
+MUSIQUE	CHŒUR	2	Chanteurs ensemble
+MUSIQUE	CHORALE	1	Groupe de chanteurs
+MUSIQUE	ORCHESTRE	1	Formation de musiciens
+MUSIQUE	GROUPE	1	Formation de rock
+MUSIQUE	FANFARE	2	Orchestre de cuivres
+MUSIQUE	BAL	1	On y danse
+MUSIQUE	CONCERT	1	Spectacle musical
+MUSIQUE	SCÈNE	1	Là où jouent les musiciens
+MUSIQUE	TOURNÉE	2	Série de concerts
+MUSIQUE	FESTIVAL	1	Grand rassemblement musical
+MUSIQUE	RAPPEL	2	Bis réclamé par le public
+MUSIQUE	BIS	1	Encore !
+MUSIQUE	BRAVO	1	Cri d'admiration du public
+MUSIQUE	ALBUM	1	Disque complet
+MUSIQUE	DISQUE	1	Vinyle
+MUSIQUE	VINYLE	2	Disque noir
+MUSIQUE	TUBE	1	Chanson à succès
+MUSIQUE	SINGLE	2	Disque d'un seul titre
+MUSIQUE	TITRE	1	Morceau d'un album
+MUSIQUE	MORCEAU	1	Composition musicale
+MUSIQUE	CLIP	1	Vidéo d'une chanson
+MUSIQUE	STUDIO	2	Lieu d'enregistrement
+MUSIQUE	MICRO	1	Il capte la voix
+MUSIQUE	CASQUE	1	Il se pose sur les oreilles
+MUSIQUE	ENCEINTE	2	Haut-parleur
+MUSIQUE	PLATINE	3	Tourne-disque
+MUSIQUE	RADIO	1	Elle diffuse des chansons
+MUSIQUE	PIANO	1	Instrument à touches noires et blanches
+MUSIQUE	ORGUE	2	Instrument d'église
+MUSIQUE	VIOLON	1	Instrument à archet
+MUSIQUE	ARCHET	2	Il frotte les cordes
+MUSIQUE	GUITARE	1	Instrument à six cordes
+MUSIQUE	HARPE	2	Instrument des anges
+MUSIQUE	LUTH	3	Ancêtre de la guitare
+MUSIQUE	LYRE	3	Harpe antique
+MUSIQUE	BANJO	2	Guitare du country
+MUSIQUE	UKULÉLÉ	3	Petite guitare hawaïenne
+MUSIQUE	CONTREBASSE	3	Le plus grand des violons
+MUSIQUE	VIOLONCELLE	3	Violon qui se joue assis
+MUSIQUE	FLÛTE	1	Instrument à vent en bois
+MUSIQUE	FIFRE	3	Petite flûte militaire
+MUSIQUE	HAUTBOIS	3	Instrument à anche double
+MUSIQUE	CLARINETTE	2	Instrument à anche simple
+MUSIQUE	BASSON	3	Grave des bois
+MUSIQUE	SAXO	2	Instrument du jazz
+MUSIQUE	TROMPETTE	1	Cuivre à pistons
+MUSIQUE	TROMBONE	2	Cuivre à coulisse
+MUSIQUE	TUBA	2	Gros cuivre grave
+MUSIQUE	COR	2	Cuivre enroulé
+MUSIQUE	CLAIRON	2	Il sonne le réveil
+MUSIQUE	CORNET	3	Petite trompette
+MUSIQUE	TAMBOUR	1	Instrument à peau
+MUSIQUE	BATTERIE	1	Ensemble de percussions
+MUSIQUE	CYMBALE	2	Disque de cuivre frappé
+MUSIQUE	GONG	2	Grand disque qui résonne
+MUSIQUE	TRIANGLE	2	Percussion en métal
+MUSIQUE	XYLOPHONE	2	Lames de bois frappées
+MUSIQUE	MARACAS	2	On les secoue
+MUSIQUE	TAMBOURIN	2	Petit tambour à grelots
+MUSIQUE	GRELOT	3	Petite clochette
+MUSIQUE	CLOCHE	1	Elle carillonne
+MUSIQUE	CARILLON	2	Jeu de cloches
+MUSIQUE	ACCORDÉON	1	Piano à bretelles
+MUSIQUE	HARMONICA	2	Petit instrument à souffle
+MUSIQUE	CORNEMUSE	2	Instrument écossais
+MUSIQUE	BINIOU	3	Cornemuse bretonne
+MUSIQUE	VIELLE	4	Instrument à roue
+MUSIQUE	SITAR	4	Luth indien
+MUSIQUE	OCARINA	4	Petite flûte en terre
+MUSIQUE	KAZOO	4	Mirliton américain
+MUSIQUE	CLAVIER	1	Rangée de touches
+MUSIQUE	TOUCHE	1	On l'enfonce au piano
+MUSIQUE	CORDE	1	Elle vibre sur la guitare
+MUSIQUE	PÉDALE	2	Elle prolonge le son du piano
+MUSIQUE	PISTON	3	Valve de trompette
+MUSIQUE	ANCHE	3	Languette qui vibre
+MUSIQUE	EMBOUCHURE	4	On y pose les lèvres
+MUSIQUE	MÉDIATOR	3	Petit plectre de guitariste
+MUSIQUE	DIAPASON	2	Il donne le la
+MUSIQUE	MÉTRONOME	2	Il bat la mesure
+MUSIQUE	PUPITRE	2	Support de partition
+MUSIQUE	BAGUETTE	1	Outil du chef d'orchestre
+MUSIQUE	AMPLI	2	Il augmente le son
+MUSIQUE	VOLUME	1	Intensité du son
+MUSIQUE	ÉCHO	1	Son répété
+MUSIQUE	ÉCOUTER	1	Prêter l'oreille
+MUSIQUE	OREILLE	1	Organe de l'ouïe|Jouer d'...
+MUSIQUE	JOUER	1	Interpréter un morceau
+MUSIQUE	JAZZ	1	Musique de La Nouvelle-Orléans
+MUSIQUE	BLUES	1	Musique triste du Mississippi
+MUSIQUE	ROCK	1	Musique électrique
+MUSIQUE	POP	1	Musique populaire
+MUSIQUE	RAP	1	Musique parlée
+MUSIQUE	SLAM	2	Poésie déclamée
+MUSIQUE	REGGAE	2	Musique jamaïcaine
+MUSIQUE	FUNK	2	Musique groovy
+MUSIQUE	SOUL	2	Musique de l'âme
+MUSIQUE	DISCO	1	Musique des années soixante-dix
+MUSIQUE	TECHNO	2	Musique électronique
+MUSIQUE	ELECTRO	2	Musique de synthèse
+MUSIQUE	PUNK	2	Rock rebelle
+MUSIQUE	METAL	2	Rock très lourd
+MUSIQUE	GOSPEL	2	Chant religieux afro-américain
+MUSIQUE	COUNTRY	2	Musique des cow-boys
+MUSIQUE	SALSA	2	Danse latine
+MUSIQUE	TANGO	1	Danse argentine
+MUSIQUE	VALSE	1	Danse à trois temps
+MUSIQUE	POLKA	2	Danse de Bohême
+MUSIQUE	JAVA	3	Danse de bal musette
+MUSIQUE	TWIST	2	Danse des années soixante
+MUSIQUE	RUMBA	2	Danse cubaine
+MUSIQUE	SAMBA	1	Danse du carnaval de Rio
+MUSIQUE	MAMBO	3	Danse cubaine
+MUSIQUE	FLAMENCO	2	Danse andalouse
+MUSIQUE	BOLÉRO	3	Œuvre de Ravel
+MUSIQUE	OPÉRA	1	Théâtre chanté
+MUSIQUE	OPÉRETTE	3	Opéra léger
+MUSIQUE	ARIA	3	Air d'opéra
+MUSIQUE	DIVA	2	Grande cantatrice
+MUSIQUE	LIVRET	3	Texte d'opéra
+MUSIQUE	SONATE	3	Œuvre pour soliste
+MUSIQUE	SYMPHONIE	2	Grande œuvre pour orchestre
+MUSIQUE	CONCERTO	3	Œuvre pour soliste et orchestre
+MUSIQUE	REQUIEM	3	Messe des morts
+MUSIQUE	PRÉLUDE	3	Morceau d'introduction
+MUSIQUE	FUGUE	3	Forme de Bach
+MUSIQUE	NOCTURNE	3	Pièce de Chopin
+MUSIQUE	BERCEUSE	2	Chanson pour endormir
+MUSIQUE	COMPTINE	2	Chanson d'enfant
+MUSIQUE	CANON	2	Chant à voix décalées
+MUSIQUE	HYMNE	2	Chant national
+MUSIQUE	CANTIQUE	3	Chant d'église
+MUSIQUE	BALLADE	2	Chanson lente
+MUSIQUE	SÉRÉNADE	3	Chant sous le balcon
+MUSIQUE	RONDO	4	Forme à refrain
+MUSIQUE	MENUET	3	Danse de cour
+MUSIQUE	GAVOTTE	4	Danse ancienne
+MUSIQUE	FINALE	2	Dernier mouvement
+MUSIQUE	OUVERTURE	3	Introduction d'opéra
+MUSIQUE	MOUVEMENT	3	Partie d'une symphonie
+MUSIQUE	ADAGIO	3	Lent
+MUSIQUE	ALLEGRO	3	Vif et gai
+MUSIQUE	ANDANTE	4	Modéré
+MUSIQUE	PRESTO	3	Très rapide
+MUSIQUE	LENTO	4	Très lent
+MUSIQUE	FORTE	3	Joué fort
+MUSIQUE	PIANISSIMO	4	Très doux
+MUSIQUE	CRESCENDO	3	De plus en plus fort
+MUSIQUE	LEGATO	4	Lié
+MUSIQUE	STACCATO	4	Détaché
+MUSIQUE	TRILLE	4	Ornement rapide
+MUSIQUE	ARPÈGE	3	Accord égrené
+MUSIQUE	OCTAVE	3	Intervalle de huit notes
+MUSIQUE	TIERCE	3	Intervalle de trois notes
+MUSIQUE	QUINTE	3	Intervalle de cinq notes
+MUSIQUE	MAJEUR	2	Mode joyeux
+MUSIQUE	MINEUR	2	Mode mélancolique
+MUSIQUE	TON	2	Tonalité
+MUSIQUE	DEMI	2	... ton
+MUSIQUE	UNISSON	3	Tous sur la même note
+MUSIQUE	CHEF	1	Il dirige l'orchestre
+MUSIQUE	MAESTRO	2	Grand chef d'orchestre
+MUSIQUE	CHANTEUR	1	Interprète vocal
+MUSIQUE	CHANTEUSE	1	Elle chante
+MUSIQUE	MUSICIEN	1	Il joue d'un instrument
+MUSIQUE	PIANISTE	1	Joueur de piano
+MUSIQUE	VIOLONISTE	2	Joueur de violon
+MUSIQUE	GUITARISTE	2	Joueur de guitare
+MUSIQUE	BATTEUR	2	Il tient les baguettes
+MUSIQUE	BASSISTE	3	Joueur de guitare basse
+MUSIQUE	RAPPEUR	2	Il fait du rap
+MUSIQUE	ROCKEUR	2	Fan de rock
+MUSIQUE	CHORISTE	2	Membre d'une chorale
+MUSIQUE	SOLISTE	2	Il joue seul
+MUSIQUE	COMPOSITEUR	3	Il écrit la musique
+MUSIQUE	PAROLIER	3	Il écrit les textes
+MUSIQUE	TROUBADOUR	3	Poète chanteur du Moyen Âge
+MUSIQUE	MÉNESTREL	4	Musicien ambulant médiéval
+MUSIQUE	BARDE	3	Poète celte
+MUSIQUE	VIRTUOSE	3	Musicien prodigieux
+MUSIQUE	FAN	1	Admirateur
+MUSIQUE	IDOLE	2	Star adorée
+MUSIQUE	STAR	1	Vedette
+MUSIQUE	VEDETTE	2	Tête d'affiche
+MUSIQUE	PUBLIC	1	Spectateurs
+MUSIQUE	APPLAUDIR	1	Battre des mains
+MUSIQUE	SIFFLER	2	Huer|Fredonner
+MUSIQUE	FREDONNER	2	Chantonner
+MUSIQUE	CHANTONNER	2	Chanter doucement
+MUSIQUE	SIFFLET	2	Il fait tuiii
+MUSIQUE	RÉPÉTITION	2	Entraînement avant le concert
+MUSIQUE	AUDITION	2	Essai de musicien
+MUSIQUE	KARAOKÉ	2	Chanter sur une bande
+MUSIQUE	PLAYBACK	3	Chant mimé
+MUSIQUE	REPRISE	2	Nouvelle version d'une chanson
+MUSIQUE	REMIX	2	Version retravaillée
+MUSIQUE	MIXER	3	Mélanger les pistes
+MUSIQUE	PISTE	2	Plage d'un disque
+MUSIQUE	SAMPLE	4	Extrait réutilisé
+MUSIQUE	BEAT	3	Rythme du rap
+MUSIQUE	GROOVE	3	Swing irrésistible
+MUSIQUE	SWING	2	Balancement du jazz
+MUSIQUE	IMPRO	3	Jeu sans partition
+MUSIQUE	JAM	4	Improvisation entre musiciens
+MUSIQUE	BOEUF	4	Faire un ... : improviser ensemble
+MUSIQUE	CONSERVATOIRE	4	École de musique
+MUSIQUE	MUSETTE	3	Bal ... : à l'accordéon
+MUSIQUE	GUINGUETTE	3	Bal au bord de l'eau
+MUSIQUE	CABARET	3	Spectacle de chansons
+MUSIQUE	OLYMPIA	3	Salle parisienne mythique
+MUSIQUE	ZÉNITH	3	Grande salle de concert
+MUSIQUE	ÉTOILE	2	Star de la chanson
+MUSIQUE	LYRIQUE	3	Art ... : l'opéra
+MUSIQUE	VOCALISE	3	Exercice de chant
+MUSIQUE	TIMBRE	3	Couleur d'un son
+MUSIQUE	AIGU	2	Son haut
+MUSIQUE	GRAVE	2	Son bas
+MUSIQUE	FAUX	1	Il chante ...
+MUSIQUE	JUSTE	1	Chanter ...
+MUSIQUE	SONO	2	Matériel de sonorisation
+MUSIQUE	BAFFLE	3	Haut-parleur
+MUSIQUE	CASSETTE	2	Ancienne bande audio
+MUSIQUE	JUKEBOX	3	Distributeur de chansons
+MUSIQUE	GRAMOPHONE	4	Ancêtre du tourne-disque
+MUSIQUE	PHONO	4	Vieux tourne-disque
+MUSIQUE	LUTHIER	3	Fabricant de violons
+MUSIQUE	SAXOPHONE	2	Inventé par Adolphe Sax
+MUSIQUE	SYNTHÉ	3	Clavier électronique
+MUSIQUE	BOÎTE	2	... à musique
+MUSIQUE	MANDOLINE	3	Petit luth napolitain
+MUSIQUE	BALALAÏKA	4	Luth russe triangulaire
+MUSIQUE	DJEMBÉ	3	Tambour africain
+MUSIQUE	TAMTAM	3	Tambour africain
+MUSIQUE	CASTAGNETTES	3	Claquettes espagnoles
+MUSIQUE	CLAQUETTES	2	Danse aux semelles ferrées
+MUSIQUE	MARCHE	2	... nuptiale
+MUSIQUE	FUNÈBRE	3	Marche ...
+MUSIQUE	NUPTIALE	4	Marche ...
+MUSIQUE	SONNERIE	2	Mélodie du téléphone
+MUSIQUE	JINGLE	3	Indicatif publicitaire
+MUSIQUE	GÉNÉRIQUE	2	Musique d'ouverture
+MUSIQUE	INDICATIF	4	Air d'une émission
+MUSIQUE	LA	1	Note de référence
+MUSIQUE	AIRS	2	Mélodies
+MUSIQUE	CHANTS	2	Mélodies chantées
+MUSIQUE	NOTES	1	Do, ré, mi...
+MUSIQUE	OUÏE	2	Sens du mélomane
+MUSIQUE	OUIR	4	Entendre, en vieux français
+MUSIQUE	RIFF	3	Motif de guitare rock
+MUSIQUE	LIVE	2	En concert
+MUSIQUE	HIT	2	Tube
+MUSIQUE	TOP	2	Classement des ventes
+MUSIQUE	DIVA	2	Prima donna
+MUSIQUE	DUOS	2	Chants à deux
+MUSIQUE	SOLI	4	Pluriel savant de solo
+MUSIQUE	TRIOS	2	Ensembles de trois
+MUSIQUE	CORS	3	Cuivres de chasse
+MUSIQUE	HARPES	3	Instruments à cordes pincées
+MUSIQUE	LUTHS	4	Instruments médiévaux
+MUSIQUE	FIFRES	4	Petites flûtes
+MUSIQUE	ORGUES	2	Instruments d'église
+MUSIQUE	OS	3	Percussion de fortune
+MUSIQUE	CAJON	4	Caisse à percussion
+MUSIQUE	TABLA	4	Tambour indien
+MUSIQUE	TAM	3	...-tam
+MUSIQUE	GAMMES	2	Exercices du pianiste
+MUSIQUE	ÉCHELLE	4	Gamme, pour le musicien
+MUSIQUE	BIS	1	Rappel du public
+MUSIQUE	OLA	2	Vague du public
+MUSIQUE	CRI	1	Son de la foule
+MUSIQUE	HUER	3	Siffler l'artiste
+MUSIQUE	OVATION	3	Applaudissements enthousiastes
+MUSIQUE	SALLE	1	Lieu du concert
+MUSIQUE	ESTRADE	3	Petite scène
+MUSIQUE	PODIUM	2	Scène surélevée
+MUSIQUE	LOGE	2	Coulisse de l'artiste
+MUSIQUE	TRAC	2	Peur avant d'entrer en scène
+MUSIQUE	OPUS	3	Œuvre numérotée
+MUSIQUE	ODE	3	Poème chanté
+MUSIQUE	LIED	4	Chant allemand
+MUSIQUE	AVE	3	... Maria
+MUSIQUE	MESSE	3	Œuvre sacrée
+MUSIQUE	RAGA	4	Mélodie indienne
+MUSIQUE	SKA	3	Ancêtre du reggae
+MUSIQUE	DUB	4	Reggae remixé
+MUSIQUE	HOUSE	3	Musique électronique de Chicago
+MUSIQUE	TRANCE	3	Musique électronique hypnotique
+MUSIQUE	RAÏ	3	Musique algérienne
+MUSIQUE	ZOUK	3	Musique antillaise
+MUSIQUE	FADO	3	Chant portugais
+MUSIQUE	YODEL	4	Chant tyrolien
+MUSIQUE	JODLER	4	Chanter à la tyrolienne
+MUSIQUE	ROCK	1	Elvis en fut le roi
+MUSIQUE	TWIST	2	Danse en tournant les hanches
+MUSIQUE	SLOW	2	Danse lente
+MUSIQUE	BAL	1	Soirée dansante
+MUSIQUE	DANSE	1	Elle suit la musique
+MUSIQUE	DANSER	1	Bouger en rythme
+MUSIQUE	PAS	1	Mouvement de danse
+MUSIQUE	BALLET	2	Danse classique
+MUSIQUE	TUTU	2	Jupe de ballerine
+MUSIQUE	BALLERINE	2	Danseuse classique
+MUSIQUE	POINTES	3	Chaussons de danseuse
+MUSIQUE	HIPHOP	3	Culture du rap
+MUSIQUE	BREAK	3	...-dance
+MUSIQUE	RAPPER	3	Débiter des rimes
+MUSIQUE	RIME	2	Son répété en fin de vers
+MUSIQUE	VERS	2	Ligne de chanson
+MUSIQUE	STROPHE	3	Couplet
+MUSIQUE	TEXTE	1	Paroles
+MUSIQUE	PAROLES	1	Texte de la chanson
+MUSIQUE	AUTEUR	2	Il écrit les paroles
+MUSIQUE	LABEL	3	Maison de disques
+MUSIQUE	VENTES	2	Elles font l'or du disque
+MUSIQUE	OR	1	Disque d'...
+MUSIQUE	PLATINE	3	Disque de ...
+MUSIQUE	SACEM	4	Société des droits d'auteur
+MUSIQUE	FÊTE	1	... de la musique, le 21 juin
+MUSIQUE	JUIN	2	Mois de la fête de la musique
+MUSIQUE	LUTRIN	4	Pupitre d'église
+MUSIQUE	CHANTRE	4	Chanteur d'église
+MUSIQUE	CLOCHER	3	Il abrite les cloches
+MUSIQUE	SONNER	1	Faire retentir la cloche
+MUSIQUE	TINTER	3	Sonner légèrement
+MUSIQUE	VIBRER	2	Résonner
+MUSIQUE	RÉSONNER	2	Faire écho
+MUSIQUE	ACCORDER	2	Régler un instrument
+MUSIQUE	ACCORDEUR	3	Il règle les pianos
+MUSIQUE	JOUEUR	2	... de flûte
+MUSIQUE	SOUFFLER	2	Jouer de la trompette
+MUSIQUE	PINCER	3	Faire vibrer une corde
+MUSIQUE	GRATTER	2	Jouer de la guitare, familièrement
+MUSIQUE	TAPER	2	Battre le rythme
+MUSIQUE	BATTRE	2	... la mesure
+MUSIQUE	TAMBOURINER	3	Frapper en cadence
+MUSIQUE	SIFFLER	2	Faire de la musique avec les lèvres
+MUSIQUE	FREDON	4	Refrain, en vieux français
+MUSIQUE	ORPHÉE	3	Musicien de la mythologie
+MUSIQUE	MUSE	3	Euterpe en est une
+MUSIQUE	LYRE	3	Instrument d'Orphée
+MUSIQUE	PAN	3	Flûte de ...
+MUSIQUE	SIRÈNE	3	Chanteuse qui charmait Ulysse
+MUSIQUE	MOZART	2	Auteur de La Flûte enchantée
+MUSIQUE	BACH	2	Compositeur des Brandebourgeois
+MUSIQUE	RAVEL	3	Auteur du Boléro
+MUSIQUE	BIZET	3	Auteur de Carmen
+MUSIQUE	VERDI	3	Auteur d'Aïda
+MUSIQUE	LISZT	4	Pianiste hongrois
+MUSIQUE	CHOPIN	2	Pianiste polonais
+MUSIQUE	SATIE	4	Auteur des Gymnopédies
+MUSIQUE	LULLY	4	Musicien de Louis XIV
+MUSIQUE	BREL	2	Chanteur du Plat Pays
+MUSIQUE	PIAF	2	La Môme
+MUSIQUE	BRASSENS	2	Chanteur à la pipe
+MUSIQUE	TRENET	3	Le fou chantant
+MUSIQUE	AZNAVOUR	3	Chanteur de La Bohème
+MUSIQUE	RENAUD	3	Chanteur de Mistral gagnant
+MUSIQUE	SARDOU	3	Chanteur des Lacs du Connemara
+MUSIQUE	CARMEN	3	Opéra de Bizet
+MUSIQUE	AÏDA	3	Opéra de Verdi
+MUSIQUE	TOSCA	4	Opéra de Puccini
+MUSIQUE	NORMA	4	Opéra de Bellini
+# --- FRANCE ---
+FRANCE	PARIS	1	Capitale de la France
+FRANCE	LYON	1	Ville des bouchons et de Guignol
+FRANCE	NICE	1	Ville de la promenade des Anglais
+FRANCE	LILLE	1	Capitale des Flandres
+FRANCE	NANTES	1	Ville des ducs de Bretagne
+FRANCE	RENNES	1	Capitale de la Bretagne
+FRANCE	BREST	1	Port du Finistère
+FRANCE	TOURS	2	Ville de la Loire
+FRANCE	ROUEN	2	Capitale de la Normandie
+FRANCE	CAEN	2	Ville du Calvados
+FRANCE	AMIENS	2	Ville de la Somme
+FRANCE	REIMS	2	Ville du sacre des rois
+FRANCE	METZ	2	Ville de Moselle
+FRANCE	NANCY	2	Place Stanislas
+FRANCE	DIJON	1	Ville de la moutarde
+FRANCE	BESANÇON	3	Capitale de la Franche-Comté
+FRANCE	GRENOBLE	2	Capitale des Alpes
+FRANCE	ANNECY	2	Ville au lac
+FRANCE	CHAMBÉRY	3	Ville de Savoie
+FRANCE	VALENCE	3	Ville de la Drôme
+FRANCE	AVIGNON	2	Cité des papes
+FRANCE	NÎMES	2	Ville des arènes romaines
+FRANCE	ARLES	2	Ville de Van Gogh en Provence
+FRANCE	TOULON	2	Port militaire du Var
+FRANCE	CANNES	1	Ville du festival de cinéma
+FRANCE	ANTIBES	3	Ville de la Côte d'Azur
+FRANCE	MENTON	3	Ville du citron
+FRANCE	AJACCIO	2	Ville natale de Napoléon
+FRANCE	BASTIA	3	Ville de Haute-Corse
+FRANCE	PAU	2	Ville du Béarn
+FRANCE	BAYONNE	2	Ville du jambon
+FRANCE	BIARRITZ	2	Station du surf
+FRANCE	NIORT	3	Ville des Deux-Sèvres
+FRANCE	POITIERS	3	Ville du Futuroscope
+FRANCE	LIMOGES	2	Ville de la porcelaine
+FRANCE	TULLE	4	Ville de Corrèze
+FRANCE	CAHORS	3	Ville du Lot
+FRANCE	ALBI	3	Ville de Toulouse-Lautrec
+FRANCE	RODEZ	3	Ville de l'Aveyron
+FRANCE	NARBONNE	3	Ville de l'Aude
+FRANCE	SÈTE	3	Port de l'Hérault
+FRANCE	AGEN	3	Ville du pruneau
+FRANCE	TARBES	3	Ville des Hautes-Pyrénées
+FRANCE	LOURDES	2	Ville de pèlerinage
+FRANCE	CARNAC	3	Ville des menhirs
+FRANCE	QUIMPER	3	Ville de Cornouaille
+FRANCE	VANNES	3	Ville du Morbihan
+FRANCE	LORIENT	3	Port aux cinq ports
+FRANCE	MORLAIX	4	Ville au viaduc
+FRANCE	DINAN	4	Cité médiévale bretonne
+FRANCE	LAVAL	3	Ville de Mayenne
+FRANCE	ANGERS	2	Ville de la Tapisserie de l'Apocalypse
+FRANCE	BLOIS	3	Ville de château royal
+FRANCE	ORLÉANS	2	Ville de Jeanne d'Arc
+FRANCE	CHARTRES	2	Ville à la cathédrale
+FRANCE	TROYES	3	Ville de l'andouillette
+FRANCE	SEDAN	3	Ville au château fort
+FRANCE	COLMAR	2	Ville d'Alsace
+FRANCE	MULHOUSE	3	Ville du Haut-Rhin
+FRANCE	VICHY	2	Ville d'eaux de l'Allier
+FRANCE	MOULINS	4	Ville de l'Allier
+FRANCE	NEVERS	3	Ville de la Nièvre
+FRANCE	AUXERRE	3	Ville de l'Yonne
+FRANCE	BEAUNE	3	Ville des Hospices
+FRANCE	MÂCON	3	Ville de Saône-et-Loire
+FRANCE	CALAIS	2	Port face à l'Angleterre
+FRANCE	DUNKERQUE	2	Port du Nord
+FRANCE	BOULOGNE	3	Port de la sardine
+FRANCE	ARRAS	3	Ville du Pas-de-Calais
+FRANCE	LENS	3	Ville minière du Nord
+FRANCE	ÉVIAN	2	Ville de l'eau minérale
+FRANCE	VERSAILLES	1	Château du Roi-Soleil
+FRANCE	GIVERNY	3	Jardin de Monet
+FRANCE	ÉTRETAT	2	Falaises normandes
+FRANCE	DEAUVILLE	2	Station chic normande
+FRANCE	HONFLEUR	3	Port des peintres
+FRANCE	CORSE	1	Île de Beauté
+FRANCE	BRETAGNE	1	Région des crêpes
+FRANCE	NORMANDIE	1	Région du camembert
+FRANCE	ALSACE	1	Région de la choucroute
+FRANCE	LORRAINE	2	Région de la quiche
+FRANCE	PROVENCE	1	Région de la lavande
+FRANCE	SAVOIE	2	Région de la tartiflette
+FRANCE	AUVERGNE	2	Région des volcans
+FRANCE	OCCITANIE	2	Région de Toulouse
+FRANCE	AQUITAINE	2	Région de Bordeaux
+FRANCE	BOURGOGNE	2	Région des escargots et du vin
+FRANCE	CHAMPAGNE	1	Région des bulles
+FRANCE	PICARDIE	3	Région d'Amiens
+FRANCE	GASCOGNE	3	Pays de d'Artagnan
+FRANCE	BÉARN	3	Pays de Pau
+FRANCE	LIMOUSIN	3	Région des vaches rousses
+FRANCE	BERRY	3	Pays de George Sand
+FRANCE	SOLOGNE	3	Pays d'étangs et de chasse
+FRANCE	BEAUCE	3	Grenier à blé
+FRANCE	VENDÉE	2	Département des chouans
+FRANCE	PÉRIGORD	2	Pays du foie gras
+FRANCE	QUERCY	4	Pays de Cahors
+FRANCE	ARMOR	4	Bretagne de la mer
+FRANCE	ARGOAT	4	Bretagne intérieure
+FRANCE	JURA	2	Massif du comté
+FRANCE	VOSGES	2	Massif de l'Est
+FRANCE	ALPES	1	Massif du mont Blanc
+FRANCE	PYRÉNÉES	2	Montagnes de la frontière espagnole
+FRANCE	CÉVENNES	3	Montagnes du Gard et de la Lozère
+FRANCE	MORVAN	4	Massif de Bourgogne
+FRANCE	VERCORS	3	Massif des maquisards
+FRANCE	CAMARGUE	2	Pays des gardians
+FRANCE	LANDES	2	Plus grande forêt de France
+FRANCE	MÉDOC	3	Vignoble bordelais
+FRANCE	CORRÈZE	3	Département de Tulle
+FRANCE	CANTAL	2	Département du fromage
+FRANCE	LOZÈRE	3	Département le moins peuplé
+FRANCE	ARIÈGE	3	Département pyrénéen
+FRANCE	GARD	3	Département du pont romain
+FRANCE	VAR	2	Département de Toulon
+FRANCE	EURE	3	Département normand
+FRANCE	AISNE	3	Département de Laon
+FRANCE	OISE	2	Département de Beauvais
+FRANCE	SOMME	2	Baie de Picardie
+FRANCE	MANCHE	2	Mer et département normand
+FRANCE	DOUBS	3	Rivière de Besançon
+FRANCE	AIN	3	Département de Bourg-en-Bresse
+FRANCE	LOT	3	Département de Cahors
+FRANCE	TARN	3	Rivière d'Albi
+FRANCE	ISÈRE	3	Rivière de Grenoble
+FRANCE	DORDOGNE	2	Rivière du Périgord
+FRANCE	GARONNE	2	Fleuve de Bordeaux
+FRANCE	SEINE	1	Fleuve de Paris
+FRANCE	LOIRE	1	Plus long fleuve de France
+FRANCE	RHÔNE	1	Fleuve de Lyon
+FRANCE	RHIN	2	Fleuve frontière avec l'Allemagne
+FRANCE	MARNE	2	Rivière des taxis de 14
+FRANCE	MEUSE	3	Fleuve de Verdun
+FRANCE	SAÔNE	2	Rivière de Lyon
+FRANCE	ALLIER	3	Rivière d'Auvergne
+FRANCE	VIENNE	3	Rivière du Limousin
+FRANCE	CHER	3	Rivière de Chenonceau
+FRANCE	INDRE	4	Rivière du Berry
+FRANCE	YONNE	3	Rivière d'Auxerre
+FRANCE	ORNE	3	Fleuve de Caen
+FRANCE	ADOUR	4	Fleuve de Bayonne
+FRANCE	DURANCE	3	Rivière provençale
+FRANCE	VERDON	3	Gorges de Provence
+FRANCE	ARDÈCHE	3	Rivière aux gorges
+FRANCE	LÉMAN	2	Lac de Genève et d'Évian
+FRANCE	ANNECY	2	Lac des Alpes
+FRANCE	OUESSANT	3	Île bretonne du phare
+FRANCE	BELLE	3	...-Île-en-Mer
+FRANCE	RÉ	3	Île de Charente-Maritime
+FRANCE	OLÉRON	3	Île de Charente
+FRANCE	YEU	4	Île vendéenne
+FRANCE	GROIX	4	Île du Morbihan
+FRANCE	BRÉHAT	4	Île des Côtes-d'Armor
+FRANCE	MONT	1	... Saint-Michel
+FRANCE	BLANC	1	Mont ... : toit des Alpes
+FRANCE	VENTOUX	2	Géant de Provence
+FRANCE	PUY	3	Volcan d'Auvergne
+FRANCE	DÔME	3	Puy de ...
+FRANCE	ESTEREL	4	Massif rouge du Var
+FRANCE	CAP	2	... Fréhel ou ... Corse
+FRANCE	ARCACHON	2	Bassin des huîtres
+FRANCE	PILAT	3	Dune géante
+FRANCE	CALANQUE	3	Crique de Marseille
+FRANCE	CORNICHE	3	Route en bord de falaise
+FRANCE	GORGES	2	... du Verdon
+FRANCE	MARAIS	3	... poitevin
+FRANCE	BOCAGE	3	Paysage normand
+FRANCE	GARRIGUE	3	Lande provençale
+FRANCE	MAQUIS	3	Végétation corse
+FRANCE	CRÊPE	1	Spécialité bretonne
+FRANCE	GALETTE	1	Crêpe de sarrasin
+FRANCE	CIDRE	1	Boisson normande
+FRANCE	CALVA	3	Eau-de-vie normande
+FRANCE	FAR	3	Flan breton
+FRANCE	KOUIGN	4	... amann
+FRANCE	CAMEMBERT	1	Fromage normand
+FRANCE	BRIE	1	Fromage de Meaux
+FRANCE	COMTÉ	1	Fromage du Jura
+FRANCE	CANTAL	2	Fromage d'Auvergne
+FRANCE	REBLOCHON	2	Fromage de la tartiflette
+FRANCE	ROQUEFORT	2	Fromage aux moisissures de brebis
+FRANCE	MUNSTER	2	Fromage alsacien
+FRANCE	MAROILLES	3	Fromage du Nord
+FRANCE	BEAUFORT	3	Fromage de Savoie
+FRANCE	SALERS	4	Fromage et vache d'Auvergne
+FRANCE	TOMME	2	Fromage de Savoie
+FRANCE	RACLETTE	1	Fromage fondu savoyard
+FRANCE	FONDUE	1	Plat savoyard au caquelon
+FRANCE	TARTIFLETTE	2	Gratin au reblochon
+FRANCE	CHOUCROUTE	1	Plat alsacien
+FRANCE	QUICHE	1	Spécialité lorraine
+FRANCE	MIRABELLE	2	Prune de Lorraine
+FRANCE	BRETZEL	2	Biscuit alsacien
+FRANCE	KOUGLOF	3	Brioche alsacienne
+FRANCE	CASSOULET	1	Plat de Castelnaudary
+FRANCE	BOUILLABAISSE	2	Soupe de Marseille
+FRANCE	AÏOLI	2	Mayonnaise à l'ail provençale
+FRANCE	TAPENADE	2	Purée d'olives
+FRANCE	PISTOU	3	Pesto provençal
+FRANCE	SOCCA	4	Galette niçoise
+FRANCE	PISSALADIÈRE	3	Tarte aux oignons niçoise
+FRANCE	CALISSON	3	Confiserie d'Aix
+FRANCE	NOUGAT	2	Spécialité de Montélimar
+FRANCE	CANELÉ	2	Gâteau bordelais
+FRANCE	MADELEINE	2	Gâteau de Commercy
+FRANCE	MACARON	2	Douceur de Nancy
+FRANCE	BÊTISE	3	Bonbon de Cambrai
+FRANCE	BERLINGOT	3	Bonbon de Carpentras
+FRANCE	PRALINE	3	Spécialité de Lyon
+FRANCE	QUENELLE	3	Spécialité lyonnaise
+FRANCE	ANDOUILLETTE	3	Spécialité de Troyes
+FRANCE	TRUFFADE	4	Plat auvergnat
+FRANCE	ALIGOT	3	Purée au fromage de l'Aubrac
+FRANCE	POTÉE	3	Plat auvergnat au chou
+FRANCE	GARBURE	4	Soupe béarnaise
+FRANCE	PIPERADE	3	Plat basque
+FRANCE	PIMENT	3	... d'Espelette
+FRANCE	GALETTE	2	... des rois
+FRANCE	CROISSANT	1	Viennoiserie française
+FRANCE	BAGUETTE	1	Pain français
+FRANCE	BÉRET	2	Couvre-chef basque
+FRANCE	MARINIÈRE	2	Pull rayé breton
+FRANCE	SABOT	3	Chaussure de bois
+FRANCE	COIFFE	3	Bonnet de dentelle bretonne
+FRANCE	FEST	4	... -noz : fête bretonne
+FRANCE	BIGOUDÈNE	4	Femme du pays de Quimper
+FRANCE	GARDIAN	3	Cavalier de Camargue
+FRANCE	CHOUAN	4	Insurgé vendéen
+FRANCE	CIGALE	2	Elle chante en Provence
+FRANCE	LAVANDE	1	Fleur violette de Provence
+FRANCE	OLIVIER	2	Arbre provençal
+FRANCE	MISTRAL	2	Vent de Provence
+FRANCE	TRAMONTANE	3	Vent du Roussillon
+FRANCE	SANTON	3	Figurine de la crèche provençale
+FRANCE	PÉTANQUE	1	Jeu de boules provençal
+FRANCE	BOULES	1	Jeu de pétanque
+FRANCE	COCHONNET	2	Petite boule
+FRANCE	PASTIS	2	Apéritif anisé de Marseille
+FRANCE	BASQUE	2	Langue d'Euskadi
+FRANCE	BRETON	2	Langue de Bretagne
+FRANCE	CORSE	2	Langue de l'île de Beauté
+FRANCE	OC	3	Langue d'...
+FRANCE	OÏL	4	Langue d'... : du Nord
+FRANCE	PATOIS	3	Parler régional
+FRANCE	ALSACIEN	3	Dialecte germanique de l'Est
+FRANCE	CHTI	3	Habitant du Nord
+FRANCE	BREIZH	4	Bretagne en breton
+FRANCE	MARSEILLE	1	Cité phocéenne
+FRANCE	TOULOUSE	1	Ville rose
+FRANCE	BORDEAUX	1	Capitale du vin
+FRANCE	STRASBOURG	2	Capitale de l'Alsace
+FRANCE	MONTPELLIER	3	Capitale de l'Hérault
+FRANCE	MARIANNE	2	Symbole de la République
+FRANCE	COQ	1	Emblème de la France
+FRANCE	TRICOLORE	2	Bleu, blanc, rouge
+FRANCE	DRAPEAU	1	Bleu, blanc, rouge
+FRANCE	HEXAGONE	2	Surnom de la France
+FRANCE	ÉLYSÉE	2	Palais du président
+FRANCE	LOUVRE	1	Musée de la Joconde
+FRANCE	EIFFEL	1	Tour de Paris
+FRANCE	ARC	1	... de Triomphe
+FRANCE	NOTRE	2	...-Dame de Paris
+FRANCE	PANTHÉON	3	Temple des grands hommes
+FRANCE	INVALIDES	3	Tombeau de Napoléon
+FRANCE	JUILLET	1	Le 14 : fête nationale
+FRANCE	BASTILLE	2	Prise le 14 juillet
+FRANCE	GAULOIS	1	Ancien habitant de la France
+FRANCE	GAULE	2	France antique
+FRANCE	CELTE	3	Peuple ancien de Bretagne
+FRANCE	NORMAND	2	Habitant de Rouen
+FRANCE	BRETON	2	Habitant de Rennes
+FRANCE	ALSACIEN	2	Habitant de Strasbourg
+FRANCE	PROVENÇAL	3	Habitant de Provence
+FRANCE	SAVOYARD	3	Habitant de Savoie
+FRANCE	AUVERGNAT	3	Habitant de Clermont
+FRANCE	PARISIEN	1	Habitant de la capitale
+FRANCE	LYONNAIS	2	Habitant de Lyon
+FRANCE	NIÇOIS	3	Habitant de Nice
+FRANCE	MARSEILLAIS	3	Habitant de Marseille
+FRANCE	CORSE	2	Habitant de l'Île de Beauté
+FRANCE	DOM	4	Département d'outre-mer, en abrégé
+FRANCE	TOM	4	Territoire d'outre-mer, en abrégé
+FRANCE	RÉUNION	2	Île française de l'océan Indien
+FRANCE	GUYANE	2	Département d'Amérique du Sud
+FRANCE	MARTINIQUE	2	Île aux fleurs
+FRANCE	GUADELOUPE	2	Île papillon
+FRANCE	MAYOTTE	3	Île de l'océan Indien
+FRANCE	TAHITI	2	Île de Polynésie
+FRANCE	CHENONCEAU	3	Château sur le Cher
+FRANCE	CHAMBORD	2	Château de François Ier
+FRANCE	AMBOISE	3	Château où repose Léonard de Vinci
+FRANCE	CARCASSONNE	2	Cité médiévale fortifiée
+FRANCE	LASCAUX	3	Grotte préhistorique
+FRANCE	MILLAU	3	Viaduc géant
+FRANCE	VÉZELAY	4	Colline éternelle
+FRANCE	ROCAMADOUR	4	Cité suspendue du Lot
+FRANCE	GARD	3	Pont du ...
+FRANCE	IF	4	Château d'... au large de Marseille
+FRANCE	RÉ	3	Île de la Charente
+FRANCE	DAX	3	Ville thermale des Landes
+FRANCE	GAP	3	Ville des Hautes-Alpes
+FRANCE	ALÈS	4	Ville du Gard
+FRANCE	AUCH	4	Ville du Gers
+FRANCE	FOIX	4	Ville de l'Ariège
+FRANCE	LAON	4	Ville de l'Aisne
+FRANCE	SENS	4	Ville de l'Yonne
+FRANCE	LOCHES	4	Ville d'Indre-et-Loire
+FRANCE	LUÇON	4	Ville vendéenne
+FRANCE	SAUMUR	3	Ville du Cadre noir
+FRANCE	CLUNY	3	Ville de la grande abbaye
+FRANCE	VIENNE	3	Ville romaine de l'Isère
+FRANCE	ORANGE	3	Ville au théâtre antique
+FRANCE	HYÈRES	3	Ville des palmiers du Var
+FRANCE	GRASSE	2	Capitale du parfum
+FRANCE	FRÉJUS	3	Ville du Var
+FRANCE	VANNES	3	Ville du golfe du Morbihan
+FRANCE	AURAY	4	Ville du Morbihan
+FRANCE	ROSCOFF	3	Port des oignons rosés
+FRANCE	SAINT	2	... -Malo
+FRANCE	MALO	3	Saint-... : cité corsaire
+FRANCE	CHER	3	Département de Bourges
+FRANCE	EURE	3	Département d'Évreux
+FRANCE	GERS	3	Département d'Auch
+FRANCE	ORNE	3	Département d'Alençon
+FRANCE	TARN	3	Département d'Albi
+FRANCE	NORD	1	Département de Lille
+FRANCE	JURA	2	Département de Lons-le-Saunier
+FRANCE	AUDE	3	Département de Carcassonne
+FRANCE	OISE	3	Rivière de Compiègne
+FRANCE	AUBE	3	Département de Troyes
+FRANCE	DRÔME	3	Département de Valence
+FRANCE	GIRONDE	2	Estuaire de Bordeaux
+FRANCE	HÉRAULT	3	Département de Montpellier
+FRANCE	SARTHE	3	Département du Mans
+FRANCE	MAYENNE	3	Département de Laval
+FRANCE	LOIRET	3	Département d'Orléans
+FRANCE	CREUSE	3	Département de Guéret
+FRANCE	VOSGES	3	Département d'Épinal
+FRANCE	MANS	2	Le ... : ville des 24 heures
+FRANCE	TOUR	1	... Eiffel
+FRANCE	SEINE	1	Elle traverse Paris
+FRANCE	QUAI	2	Bord de Seine
+FRANCE	PONT	1	Il enjambe la Seine
+FRANCE	NEUF	2	Pont ... : le plus vieux de Paris
+FRANCE	CITÉ	3	Île de la ...
+FRANCE	MÉTRO	1	Transport parisien
+FRANCE	RER	2	Train de banlieue parisien
+FRANCE	SNCF	2	Trains français
+FRANCE	TGV	1	Train à grande vitesse
+FRANCE	ROI	1	Louis XIV en était un
+FRANCE	REINE	2	Marie-Antoinette en était une
+FRANCE	SOLEIL	2	Roi-... : Louis XIV
+FRANCE	CAPET	4	Hugues, premier roi de sa dynastie
+FRANCE	CLOVIS	3	Roi des Francs
+FRANCE	NAPOLÉON	1	Empereur des Français
+FRANCE	JEANNE	2	... d'Arc
+FRANCE	GAULLE	3	Général de la France libre
+FRANCE	BAGUETTE	1	Pain long typiquement français
+FRANCE	VIN	1	Bordeaux ou bourgogne
+FRANCE	ROUGE	1	Vin de Bourgogne
+FRANCE	ROSÉ	2	Vin de Provence
+FRANCE	BRUT	3	Champagne peu sucré
+FRANCE	CRU	2	Grand ... classé
+FRANCE	CHABLIS	3	Vin blanc de l'Yonne
+FRANCE	MÉDOC	3	Vin rouge bordelais
+FRANCE	BEAUJOLAIS	2	Vin nouveau de novembre
+FRANCE	MUSCADET	3	Vin blanc nantais
+FRANCE	COGNAC	2	Eau-de-vie charentaise
+FRANCE	ARMAGNAC	3	Eau-de-vie gasconne
+FRANCE	KIR	2	Apéritif de Dijon
+FRANCE	CASSIS	2	Liqueur de Bourgogne|Port provençal
+FRANCE	ANIS	3	Parfum du pastis
+FRANCE	OLIVE	1	Fruit provençal
+FRANCE	HUÎTRE	2	Spécialité d'Arcachon
+FRANCE	MOULE	1	... -frites : plat du Nord
+FRANCE	FRITES	1	Avec les moules dans le Nord
+FRANCE	GAUFRE	2	Spécialité du Nord
+FRANCE	CRÊPES	1	On en mange à la Chandeleur
+FRANCE	BEURRE	1	Salé en Bretagne
+FRANCE	SEL	2	Fleur de ... de Guérande
+FRANCE	PONT	3	...-l'Évêque : fromage normand
+FRANCE	CHÈVRE	2	Fromage de Loire
+FRANCE	BLEU	2	Fromage persillé d'Auvergne
+FRANCE	FOIE	2	... gras du Sud-Ouest
+FRANCE	CONFIT	3	... de canard
+FRANCE	MAGRET	2	Filet de canard
+FRANCE	JAMBON	1	... de Bayonne
+FRANCE	SAUCISSON	2	Charcuterie de Lyon
+FRANCE	RILLETTES	3	Pâté du Mans
+FRANCE	PÂTÉ	2	... breton
+FRANCE	CRÈME	2	... d'Isigny
+FRANCE	ANCHOIS	3	Spécialité de Collioure
+FRANCE	SARDINE	2	Poisson de Douarnenez
+FRANCE	BOUCHON	2	Restaurant lyonnais
+FRANCE	GONE	4	Gamin de Lyon
+FRANCE	MINOT	4	Gamin de Marseille
+FRANCE	PITCHOUN	4	Petit, en Provence
+FRANCE	FADA	3	Fou, à Marseille
+FRANCE	PEUCHÈRE	4	Exclamation provençale
+FRANCE	DRACHE	4	Grosse averse en Belgique et dans le Nord
+FRANCE	CHOCOLATINE	3	Pain au chocolat du Sud-Ouest
+FRANCE	POCHE	3	Sac, dans le Sud-Ouest
+FRANCE	BISE	1	Elle se fait sur la joue
+FRANCE	GARE	1	Lieu de départ des trains
+FRANCE	MAIRIE	1	Hôtel de ville
+FRANCE	PRÉFET	3	Représentant de l'État
+FRANCE	COMMUNE	2	Plus petite division administrative
+FRANCE	CANTON	3	Division d'arrondissement
+FRANCE	VILLAGE	1	Petite commune
+FRANCE	BOURG	3	Gros village
+FRANCE	CLOCHER	2	Symbole du village français
+FRANCE	LAVOIR	3	On y lavait le linge
+FRANCE	FONTAINE	2	Elle orne la place du village
+FRANCE	HALLE	3	Marché couvert
+FRANCE	MARCHÉ	1	On y fait ses courses le dimanche
+FRANCE	BISTROT	2	Café du coin
+FRANCE	TERRASSE	2	On y prend un café au soleil
+FRANCE	APÉRO	1	Moment convivial
+FRANCE	BALUCHON	4	Sac du compagnon du Tour de France
+FRANCE	TOUR	2	... de France
+FRANCE	MAILLOT	2	... jaune
+FRANCE	COL	2	... du Tourmalet
+FRANCE	ALPE	3	L'...-d'Huez
+FRANCE	GALIBIER	4	Col des Alpes
+FRANCE	AUBISQUE	4	Col pyrénéen
+FRANCE	TOURMALET	3	Col mythique des Pyrénées
+FRANCE	GAVARNIE	4	Cirque des Pyrénées
+FRANCE	CHAMONIX	2	Station du mont Blanc
+FRANCE	MEGÈVE	3	Station chic de Haute-Savoie
+FRANCE	COURCHEVEL	3	Station des Trois Vallées
+FRANCE	AVORIAZ	4	Station sans voitures
+# --- NATURE ---
+NATURE	ARBRE	1	Il a un tronc et des branches
+NATURE	FLEUR	1	Elle s'épanouit au printemps
+NATURE	FEUILLE	1	Elle tombe en automne
+NATURE	TIGE	1	Elle porte la fleur
+NATURE	RACINE	1	Elle puise l'eau du sol
+NATURE	BRANCHE	1	Bras de l'arbre
+NATURE	TRONC	1	Corps de l'arbre
+NATURE	ÉCORCE	2	Peau de l'arbre
+NATURE	SÈVE	2	Sang de l'arbre
+NATURE	BOURGEON	2	Promesse de feuille
+NATURE	PÉTALE	2	Partie colorée de la fleur
+NATURE	POLLEN	2	Poudre des étamines
+NATURE	GRAINE	1	On la sème
+NATURE	BULBE	3	Oignon de tulipe
+NATURE	ÉPINE	1	Piquant de la rose
+NATURE	MOUSSE	2	Elle couvre les pierres humides
+NATURE	LICHEN	3	Champignon et algue associés
+NATURE	FOUGÈRE	2	Plante des sous-bois
+NATURE	LIERRE	2	Plante grimpante
+NATURE	HERBE	1	Elle pousse dans le pré
+NATURE	GAZON	1	Herbe tondue
+NATURE	TRÈFLE	2	À quatre feuilles, il porte chance
+NATURE	ORTIE	2	Elle pique
+NATURE	CHARDON	2	Plante à piquants
+NATURE	PISSENLIT	2	On le mange par la racine
+NATURE	PÂQUERETTE	2	Petite fleur blanche des pelouses
+NATURE	MARGUERITE	1	Je t'aime un peu, beaucoup...
+NATURE	COQUELICOT	1	Fleur rouge des blés
+NATURE	BLEUET	2	Fleur bleue des champs
+NATURE	MUGUET	1	Fleur du 1er mai
+NATURE	TULIPE	1	Fleur des Pays-Bas
+NATURE	ROSE	1	Reine des fleurs
+NATURE	LILAS	2	Arbuste aux grappes mauves
+NATURE	LYS	2	Fleur royale
+NATURE	IRIS	2	Fleur bleue aux pétales retombants
+NATURE	ŒILLET	2	Fleur à pétales dentelés
+NATURE	VIOLETTE	2	Petite fleur discrète
+NATURE	JONQUILLE	2	Narcisse jaune
+NATURE	JACINTHE	3	Fleur à bulbe parfumée
+NATURE	ORCHIDÉE	2	Fleur exotique
+NATURE	TOURNESOL	1	Il suit le soleil
+NATURE	LAVANDE	1	Fleur violette parfumée
+NATURE	BRUYÈRE	2	Fleur des landes
+NATURE	GENÊT	3	Arbuste jaune des landes
+NATURE	AJONC	3	Arbuste épineux breton
+NATURE	ROSEAU	2	Il plie mais ne rompt pas
+NATURE	JONC	3	Plante des marais
+NATURE	NÉNUPHAR	2	Fleur flottante
+NATURE	CHÊNE	1	Arbre aux glands
+NATURE	HÊTRE	2	Arbre aux faînes
+NATURE	BOULEAU	2	Arbre à l'écorce blanche
+NATURE	SAPIN	1	Arbre de Noël
+NATURE	PIN	1	Arbre à pommes de pin
+NATURE	ÉPICÉA	3	Grand conifère
+NATURE	MÉLÈZE	3	Conifère qui perd ses aiguilles
+NATURE	CÈDRE	2	Arbre du Liban
+NATURE	IF	3	Conifère toxique
+NATURE	SAULE	2	Arbre pleureur
+NATURE	PEUPLIER	2	Arbre élancé des rivières
+NATURE	TILLEUL	2	Arbre à tisane
+NATURE	ÉRABLE	2	Arbre au sirop
+NATURE	FRÊNE	3	Arbre aux bois souple
+NATURE	ORME	3	Arbre des mails
+NATURE	PLATANE	2	Arbre des places
+NATURE	MARRONNIER	2	Arbre aux marrons
+NATURE	CHÂTAIGNIER	3	Arbre aux châtaignes
+NATURE	NOISETIER	2	Arbre aux noisettes
+NATURE	NOYER	2	Arbre aux noix
+NATURE	AULNE	4	Arbre des berges
+NATURE	CHARME	3	Arbre des haies
+NATURE	HOUX	2	Arbuste piquant de Noël
+NATURE	BUIS	3	Arbuste des haies taillées
+NATURE	SUREAU	3	Arbuste aux baies noires
+NATURE	AUBÉPINE	3	Arbuste épineux en fleurs
+NATURE	GLAND	1	Fruit du chêne
+NATURE	PIGNE	4	Pomme de pin
+NATURE	FAÎNE	4	Fruit du hêtre
+NATURE	BAIE	2	Petit fruit charnu
+NATURE	MÛRE	1	Fruit de la ronce
+NATURE	RONCE	2	Elle donne des mûres
+NATURE	MYRTILLE	2	Petite baie bleue
+NATURE	CHAMPIGNON	1	Il pousse après la pluie
+NATURE	CÈPE	2	Champignon recherché
+NATURE	GIROLLE	3	Champignon jaune
+NATURE	MORILLE	3	Champignon alvéolé
+NATURE	TRUFFE	2	Diamant noir
+NATURE	FORÊT	1	Grand bois
+NATURE	BOIS	1	Petite forêt
+NATURE	BOSQUET	2	Petit bois
+NATURE	CLAIRIÈRE	2	Trouée dans la forêt
+NATURE	SOUSBOIS	3	Dessous des arbres
+NATURE	HAIE	2	Rangée d'arbustes
+NATURE	PRÉ	1	Herbe à vaches
+NATURE	PRAIRIE	1	Grand pré
+NATURE	CHAMP	1	Terre cultivée
+NATURE	LANDE	3	Terre de bruyères
+NATURE	MARAIS	2	Terrain humide
+NATURE	ÉTANG	1	Petit lac
+NATURE	MARE	1	Petite étendue d'eau
+NATURE	LAC	1	Grande étendue d'eau douce
+NATURE	RIVIÈRE	1	Cours d'eau
+NATURE	RUISSEAU	1	Petit cours d'eau
+NATURE	TORRENT	2	Cours d'eau de montagne
+NATURE	SOURCE	1	Naissance de la rivière
+NATURE	CASCADE	1	Chute d'eau
+NATURE	GROTTE	1	Cavité dans la roche
+NATURE	MONTAGNE	1	Grande élévation
+NATURE	COLLINE	1	Petite hauteur
+NATURE	VALLÉE	1	Creux entre deux montagnes
+NATURE	VALLON	2	Petite vallée
+NATURE	FALAISE	2	Paroi rocheuse en bord de mer
+NATURE	DUNE	1	Colline de sable
+NATURE	PLAGE	1	Bord de mer sablé
+NATURE	GALET	2	Caillou de plage
+NATURE	ROCHER	1	Gros bloc de pierre
+NATURE	VOLCAN	1	Il crache de la lave
+NATURE	GLACIER	2	Rivière de glace
+NATURE	NEIGE	1	Elle tombe en flocons
+NATURE	PLUIE	1	Elle mouille
+NATURE	ORAGE	1	Tonnerre et éclairs
+NATURE	ÉCLAIR	1	Lumière de l'orage
+NATURE	TONNERRE	1	Bruit de l'orage
+NATURE	ARC	1	... -en-ciel
+NATURE	NUAGE	1	Il cache le soleil
+NATURE	BRUME	2	Brouillard léger
+NATURE	ROSÉE	2	Gouttes du matin
+NATURE	GIVRE	2	Glace sur les branches
+NATURE	GRÊLE	2	Pluie de glace
+NATURE	VENT	1	Air en mouvement
+NATURE	BRISE	1	Vent léger
+NATURE	TEMPÊTE	1	Vent violent
+NATURE	SOLEIL	1	Astre du jour
+NATURE	LUNE	1	Astre de la nuit
+NATURE	ÉTOILE	1	Elle brille la nuit
+NATURE	AUBE	2	Lever du jour
+NATURE	AURORE	2	Premières lueurs
+NATURE	CRÉPUSCULE	3	Tombée du jour
+NATURE	SAISON	1	Printemps ou été
+NATURE	PRINTEMPS	1	Saison des fleurs
+NATURE	ÉTÉ	1	Saison chaude
+NATURE	AUTOMNE	1	Saison des feuilles mortes
+NATURE	HIVER	1	Saison froide
+NATURE	HUMUS	3	Terre de feuilles décomposées
+NATURE	TERREAU	2	Terre riche
+NATURE	COMPOST	2	Engrais fait maison
+NATURE	SOL	1	Terre sous nos pieds
+NATURE	ARGILE	2	Terre glaise
+NATURE	SABLE	1	Il fait les dunes
+NATURE	JARDIN	1	Terrain de fleurs et légumes
+NATURE	POTAGER	1	Jardin de légumes
+NATURE	VERGER	1	Jardin d'arbres fruitiers
+NATURE	SERRE	2	Abri vitré pour plantes
+NATURE	MASSIF	3	Parterre de fleurs
+NATURE	PELOUSE	1	Gazon
+NATURE	BÊCHE	2	Outil pour retourner la terre
+NATURE	RÂTEAU	1	Il ramasse les feuilles
+NATURE	PELLE	1	Outil pour creuser
+NATURE	SÉCATEUR	2	Ciseaux du jardinier
+NATURE	ARROSOIR	1	Il arrose les plantes
+NATURE	BROUETTE	1	Elle transporte la terre
+NATURE	TONDEUSE	1	Elle coupe le gazon
+NATURE	SERPETTE	4	Petite serpe
+NATURE	SEMER	1	Mettre des graines en terre
+NATURE	PLANTER	1	Mettre en terre
+NATURE	ARROSER	1	Donner à boire aux plantes
+NATURE	TAILLER	2	Couper les branches
+NATURE	CUEILLIR	1	Ramasser les fleurs
+NATURE	RÉCOLTE	1	Moisson
+NATURE	BUTINER	2	Travail de l'abeille
+NATURE	ABEILLE	1	Elle fait le miel
+NATURE	PAPILLON	1	Il vole de fleur en fleur
+NATURE	CHENILLE	1	Future papillon
+NATURE	COCCINELLE	1	Bête à bon Dieu
+NATURE	LIBELLULE	2	Insecte aux ailes de dentelle
+NATURE	FOURMI	1	Petite travailleuse
+NATURE	CIGALE	1	Elle chante tout l'été
+NATURE	GRILLON	2	Il chante dans l'herbe
+NATURE	SAUTERELLE	2	Elle saute dans les prés
+NATURE	VER	1	... de terre
+NATURE	LOMBRIC	3	Ver de terre
+NATURE	ESCARGOT	1	Il porte sa coquille
+NATURE	LIMACE	2	Escargot sans coquille
+NATURE	HÉRISSON	1	Il a des piquants
+NATURE	ÉCUREUIL	1	Il cache des noisettes
+NATURE	RENARD	1	Rusé de la forêt
+NATURE	BLAIREAU	2	Il creuse un terrier
+NATURE	CHEVREUIL	2	Petit cervidé
+NATURE	CERF	1	Roi de la forêt
+NATURE	BICHE	1	Femelle du cerf
+NATURE	SANGLIER	1	Cochon sauvage
+NATURE	LAPIN	1	Il vit dans un terrier
+NATURE	LIÈVRE	2	Il court vite dans les champs
+NATURE	TAUPE	2	Elle fait des taupinières
+NATURE	MULOT	3	Souris des champs
+NATURE	CHOUETTE	1	Oiseau de nuit
+NATURE	HIBOU	1	Il a des aigrettes
+NATURE	MERLE	2	Oiseau noir au bec jaune
+NATURE	MÉSANGE	2	Petit oiseau des jardins
+NATURE	ROUGE	3	...-gorge
+NATURE	PIVERT	3	Il frappe les troncs
+NATURE	COUCOU	2	Il pond chez les autres
+NATURE	ROSSIGNOL	2	Chanteur de la nuit
+NATURE	HIRONDELLE	2	Elle annonce le printemps
+NATURE	GRENOUILLE	1	Elle coasse
+NATURE	CRAPAUD	1	Il a des pustules
+NATURE	TÊTARD	2	Bébé grenouille
+NATURE	NID	1	Maison de l'oiseau
+NATURE	TERRIER	2	Maison du lapin
+NATURE	TANIÈRE	3	Repaire du fauve
+NATURE	GOUTTE	1	... de rosée
+NATURE	FEUILLAGE	2	Ensemble des feuilles
+NATURE	VERDURE	2	Végétation
+NATURE	FLORE	2	Ensemble des plantes
+NATURE	FAUNE	2	Ensemble des animaux
+NATURE	NATURE	1	Environnement sauvage
+NATURE	ÉCOLOGIE	2	Respect de la nature
+NATURE	RANDONNÉE	1	Longue marche en nature
+NATURE	SENTIER	1	Petit chemin
+NATURE	BALADE	1	Promenade
+NATURE	PIQUE	1	...-nique
+NATURE	CABANE	1	Refuge dans les arbres
+NATURE	CAMPING	1	Vacances sous la tente
+NATURE	TENTE	1	Abri de toile
+NATURE	BOUSSOLE	2	Elle indique le nord
+NATURE	JUMELLES	2	Elles rapprochent les oiseaux
+NATURE	HERBIER	3	Collection de plantes séchées
+NATURE	BOUQUET	1	Fleurs cueillies
+NATURE	COROLLE	3	Ensemble des pétales
+NATURE	PISTIL	4	Organe femelle de la fleur
+NATURE	CHLOROPHYLLE	3	Pigment vert
+NATURE	ALGUE	2	Plante de la mer
+NATURE	VARECH	4	Algues échouées
+NATURE	MUGUET	1	Clochettes de mai
+NATURE	PERCE	3	...-neige
+NATURE	CRESSON	3	Plante des fontaines
+NATURE	MENTHE	1	Plante aromatique fraîche
+NATURE	THYM	2	Herbe de Provence
+NATURE	ROMARIN	2	Herbe aromatique
+NATURE	BASILIC	2	Herbe du pistou
+NATURE	SAUGE	3	Plante aromatique
+NATURE	PERSIL	2	Herbe du jardinier
+NATURE	CIBOULETTE	2	Fines herbes
+NATURE	CAMOMILLE	3	Fleur à tisane
+NATURE	VERVEINE	3	Plante à tisane
+NATURE	OASIS	2	Îlot vert dans le désert
+NATURE	JUNGLE	2	Forêt tropicale
+NATURE	SAVANE	2	Prairie africaine
+NATURE	TOUNDRA	3	Plaine du Grand Nord
+NATURE	STEPPE	3	Plaine herbeuse
+NATURE	BAMBOU	2	Grande herbe d'Asie
+NATURE	PALMIER	1	Arbre des tropiques
+NATURE	CACTUS	1	Plante du désert
+NATURE	BAOBAB	2	Arbre géant d'Afrique
+NATURE	SÉQUOIA	3	Arbre géant de Californie
+NATURE	LIANE	2	Plante grimpante de la jungle
+NATURE	ÉCHO	2	Il répond dans la montagne
+NATURE	ARC	2	...-en-ciel après la pluie
+NATURE	GERMER	2	Sortir de terre
+NATURE	ÉCLORE	3	S'ouvrir
+NATURE	FANER	2	Perdre sa fraîcheur
+NATURE	FLEURIR	1	Se couvrir de fleurs
+NATURE	POUSSER	1	Grandir
+NATURE	IF	3	Arbre des cimetières
+NATURE	LIS	2	Fleur blanche
+NATURE	EAU	1	Elle coule dans la rivière
+NATURE	LAC	1	Il reflète les montagnes
+NATURE	MER	1	Grande étendue salée
+NATURE	ÎLE	1	Terre entourée d'eau
+NATURE	ÎLOT	2	Petite île
+NATURE	GUÉ	3	Passage dans la rivière
+NATURE	RIVE	1	Bord de la rivière
+NATURE	BERGE	2	Rive escarpée
+NATURE	ONDE	3	Eau, en poésie
+NATURE	FLOT	2	Vague
+NATURE	VAGUE	1	Elle vient mourir sur la plage
+NATURE	ÉCUME	2	Mousse des vagues
+NATURE	CIEL	1	Il est bleu par beau temps
+NATURE	AIR	1	On le respire
+NATURE	AZUR	2	Bleu du ciel
+NATURE	NUÉE	3	Gros nuage
+NATURE	GEL	1	Froid qui fige
+NATURE	FROID	1	Il fait grelotter
+NATURE	GLACE	1	Eau gelée
+NATURE	SOL	1	Terre ferme
+NATURE	ROC	2	Rocher
+NATURE	CRÊTE	2	Sommet de la montagne
+NATURE	PIC	2	Sommet pointu
+NATURE	COL	2	Passage en montagne
+NATURE	CIME	2	Haut de l'arbre
+NATURE	NID	1	Abri d'oisillons
+NATURE	ŒUF	1	L'oiseau le couve
+NATURE	PLUME	1	Elle couvre l'oiseau
+NATURE	AILE	1	Elle permet de voler
+NATURE	BEC	1	Bouche de l'oiseau
+NATURE	CHANT	1	... des oiseaux
+NATURE	GAI	2	Pinson
+NATURE	PINSON	2	Gai comme un ...
+NATURE	GEAI	3	Oiseau bavard des bois
+NATURE	PIE	2	Elle vole les objets brillants
+NATURE	BUSE	3	Rapace des champs
+NATURE	MILAN	3	Rapace au vol plané
+NATURE	HÉRON	2	Échassier des étangs
+NATURE	CANARD	1	Oiseau des mares
+NATURE	CYGNE	1	Oiseau blanc des lacs
+NATURE	OIE	1	Oiseau de basse-cour
+NATURE	ÂNE	1	Il brait dans le pré
+NATURE	VACHE	1	Elle broute dans le pré
+NATURE	MOUTON	1	Il broute en troupeau
+NATURE	LOUP	1	Il hurle dans la forêt
+NATURE	OURS	1	Il hiberne
+NATURE	LYNX	3	Chat sauvage
+NATURE	DAIM	3	Petit cervidé
+NATURE	FAON	2	Petit de la biche
+NATURE	LOIR	3	Il dort tout l'hiver
+NATURE	MARMOTTE	2	Elle siffle en montagne
+NATURE	CHAMOIS	3	Antilope des Alpes
+NATURE	BOUQUETIN	3	Chèvre des sommets
+NATURE	VIPÈRE	2	Serpent venimeux
+NATURE	LÉZARD	1	Il se chauffe au soleil
+NATURE	ORVET	4	Lézard sans pattes
+NATURE	TRITON	3	Amphibien des mares
+NATURE	GUÊPE	1	Elle pique
+NATURE	FRELON	2	Grosse guêpe
+NATURE	BOURDON	2	Grosse abeille
+NATURE	MOUCHE	1	Elle bourdonne
+NATURE	TAON	3	Mouche qui pique les vaches
+NATURE	ARAIGNÉE	1	Elle tisse sa toile
+NATURE	TOILE	1	Piège de l'araignée
+NATURE	RUCHE	1	Maison des abeilles
+NATURE	MIEL	1	Il est fait par les abeilles
+NATURE	CIRE	2	Matière des alvéoles
+NATURE	NECTAR	3	Suc des fleurs
+NATURE	SUC	3	Jus des plantes
+NATURE	FRUIT	1	Il succède à la fleur
+NATURE	NOIX	1	Fruit du noyer
+NATURE	NOISETTE	1	Fruit du noisetier
+NATURE	CHÂTAIGNE	1	Fruit du châtaignier
+NATURE	POMME	1	... de pin
+NATURE	CÔNE	3	Fruit du conifère
+NATURE	AIGUILLE	2	Feuille du pin
+NATURE	RAMEAU	2	Petite branche
+NATURE	BRINDILLE	2	Petite branche sèche
+NATURE	SOUCHE	2	Reste du tronc coupé
+NATURE	BÛCHE	1	Morceau de bois
+NATURE	ROSEAUX	3	Plantes des berges
+NATURE	JONCS	4	Plantes des marais
+NATURE	TAPIS	3	... de feuilles mortes
+NATURE	HUMIDE	2	Mouillé par la rosée
+NATURE	SAUVAGE	1	Non domestiqué
+NATURE	VERT	1	Couleur de la nature
+NATURE	VERDOYANT	3	Bien vert
+NATURE	FLEURI	1	Couvert de fleurs
+NATURE	BOISÉ	3	Couvert d'arbres
+NATURE	OMBRE	1	Fraîcheur sous les arbres
+NATURE	LUMIÈRE	1	Elle fait pousser les plantes
+NATURE	SOLEIL	1	Il fait pousser les plantes
+NATURE	CHALEUR	1	Celle de l'été
+NATURE	PLUIES	3	Averses
+NATURE	AVERSE	1	Pluie soudaine
+NATURE	GIBOULÉE	3	Averse de mars
+NATURE	BRUINE	3	Pluie très fine
+NATURE	SÈCHE	3	Saison ... sous les tropiques
+NATURE	SÉCHERESSE	2	Manque de pluie
+NATURE	CRUE	2	Débordement de la rivière
+NATURE	TERRE	1	Notre planète
+NATURE	PLANÈTE	1	La Terre en est une
+NATURE	CLIMAT	1	Temps moyen d'une région
+NATURE	ESPÈCE	2	Groupe d'êtres vivants
+NATURE	RÉSERVE	2	Zone protégée
+NATURE	PARC	1	... naturel régional

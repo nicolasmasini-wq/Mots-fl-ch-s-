@@ -4,7 +4,7 @@ import kotlin.random.Random
 
 /**
  * Code de partage d'une grille, par exemple « 21-K7Q2M9 » :
- * 1er chiffre = niveau (1 à 4), 2e chiffre = thème (0 = sans thème, 1 à 5 = ordre de [Theme]),
+ * 1er chiffre = niveau (1 à 4), 2e caractère = thème (0 = sans thème, puis 1 à 9, A, B… = ordre de [Theme] dans l'alphabet du code),
  * puis 6 caractères = la graine du générateur. Le même code donne la même grille sur tous les
  * téléphones qui ont la même version de l'appli (même dictionnaire).
  */
@@ -22,7 +22,7 @@ data class PuzzleCode(val level: Int, val theme: Theme?, val seed: Long) {
                 chars[i] = ALPHABET[(s % 32).toInt()]
                 s /= 32
             }
-            return "$level${theme?.let { it.ordinal + 1 } ?: 0}-${String(chars)}"
+            return "$level${ALPHABET[theme?.let { it.ordinal + 1 } ?: 0]}-${String(chars)}"
         }
 
     /** Identifiant de la grille en base : rejouer un code rouvre la même partie. */
@@ -53,7 +53,7 @@ data class PuzzleCode(val level: Int, val theme: Theme?, val seed: Long) {
             if (clean.length != 2 + SEED_LENGTH) return null
             val level = clean[0].digitToIntOrNull() ?: return null
             if (level !in Puzzle.DIFFICULTY_LEVELS) return null
-            val themeIndex = clean[1].digitToIntOrNull() ?: return null
+            val themeIndex = ALPHABET.indexOf(clean[1]).takeIf { it >= 0 } ?: return null
             val theme = when (themeIndex) {
                 0 -> null
                 in 1..Theme.entries.size -> Theme.entries[themeIndex - 1]
