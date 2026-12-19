@@ -3071,3 +3071,1521 @@ VITRAIL	2	Verre coloré
 VOLCAN	1	Montagne de feu
 VOYOU	2	Petit délinquant
 ZEPHYR	3	Vent doux
+# --- Lot v1.4.0 (décembre 2026) ---
+ABAISSER	2	Faire descendre|Humilier
+ABATTOIR	2	On y tue le bétail
+ABATTRE	2	Faire tomber|Tuer un animal
+ABCÈS	2	Amas de pus
+ABDIQUER	3	Renoncer au trône
+ABÎME	2	Gouffre très profond
+ABOIEMENT	2	Cri du chien
+ABONDER	3	Être en grande quantité
+ABORDER	2	Accoster|Traiter un sujet
+ABOUTIR	2	Arriver à terme
+ABRÉGER	2	Raccourcir
+ABREUVER	3	Faire boire le bétail
+ABRITER	2	Mettre à couvert
+ABRUPT	2	Escarpé|Brusque
+ABSENCE	1	Manque à l'appel
+ABSOLU	2	Total|Sans restriction
+ABSURDE	2	Insensé
+ABUS	2	Excès
+ABUSER	2	Exagérer|Tromper
+ACAJOU	3	Bois rougeâtre
+ACCABLER	3	Écraser de reproches
+ACCORDER	2	Octroyer|Régler un instrument
+ACCROCHER	1	Suspendre
+ACCUEIL	1	Réception
+ACCUSER	1	Mettre en cause
+ACERBE	3	Mordant, caustique
+ACHARNÉ	2	Obstiné
+ACHETER	1	Faire une emplette
+ACHEVER	2	Terminer
+ACQUÉRIR	3	Obtenir|Acheter
+ACROBATE	1	Artiste de cirque agile
+ADHÉRER	3	Coller|S'inscrire à un club
+ADJOINT	2	Second du maire
+ADMETTRE	2	Reconnaître|Accepter
+ADMIRER	2	Regarder avec émerveillement
+ADORER	1	Aimer énormément
+ADOUCIR	2	Rendre plus doux
+ADULTE	1	Grande personne
+ADVERSE	3	Opposé
+AÉRIEN	2	Relatif à l'air
+AFFABLE	4	Aimable, accueillant
+AFFALER	3	S'écrouler dans un fauteuil
+AFFAMÉ	2	Qui a très faim
+AFFINER	3	Rendre plus fin|Laisser mûrir le fromage
+AFFREUX	1	Horrible
+AFFRONT	3	Offense publique
+AFIN	2	Dans le but de
+AGITER	1	Remuer
+AGONIE	3	Derniers moments
+AGRANDIR	1	Rendre plus grand
+AGRÉER	4	Accepter favorablement
+AGRUME	2	Orange ou citron
+AGUERRI	4	Endurci
+AÏEUL	3	Grand-père
+AIGRETTE	4	Petit héron blanc|Faisceau de plumes
+AIGUISER	2	Rendre tranchant
+AILLEURS	1	Autre part
+AJOURNER	3	Reporter à plus tard
+AJOUTER	1	Mettre en plus
+ALAMBIC	3	Appareil à distiller
+ALANGUIR	4	Rendre languissant
+ALERTER	1	Prévenir d'un danger
+ALIÉNER	4	Céder|Rendre fou
+ALIGNER	2	Mettre en ligne
+ALIMENT	1	Nourriture
+ALLÉGÉ	2	Moins gras
+ALLÉGER	2	Rendre plus léger
+ALLIANCE	2	Bague de mariage|Pacte
+ALLIÉ	2	Partenaire
+ALLONGER	2	Étirer|Coucher
+ALLOUER	3	Attribuer
+ALLUMETTE	1	Petit bâton à flamme
+ALORS	1	À ce moment-là
+ALOURDIR	2	Rendre plus lourd
+ALPIN	2	Des hautes montagnes
+ALTESSE	3	Titre princier
+ALUN	4	Sel astringent
+AMARRER	3	Attacher un bateau
+AMASSER	3	Accumuler
+AMBITION	2	Désir de réussir
+AMENER	1	Conduire jusqu'ici
+AMEUTER	3	Rassembler la foule
+AMIANTE	3	Fibre isolante interdite
+AMICAL	1	Sympathique|Match sans enjeu
+AMIDON	3	Il raidit le linge
+AMINCIR	2	Rendre plus mince
+AMONT	3	Vers la source
+AMORCER	3	Commencer|Appâter
+AMPHORE	3	Vase antique à deux anses
+AMUSANT	1	Drôle
+AMUSER	1	Divertir
+ÂNERIE	2	Bêtise
+ANNEXE	2	Dépendance|Pièce jointe
+ANNONCER	1	Faire savoir
+ANNUAIRE	2	Liste de numéros
+ANODIN	3	Sans importance
+ANTAN	4	D'autrefois
+ANXIEUX	2	Inquiet
+AOÛT	1	Mois des vacances
+APLANIR	3	Rendre plat|Résoudre
+APLOMB	3	Verticalité|Assurance
+APÔTRE	2	Disciple du Christ
+APPORTER	1	Amener avec soi
+APPRENTI	1	Il se forme chez un artisan
+APPROCHE	2	Arrivée|Méthode
+APPUYER	1	Presser|Soutenir
+ÂPRE	3	Rude au goût
+ARBUSTE	1	Petit arbre
+ARCEAU	3	Petit arc métallique
+ARDEUR	2	Fougue
+ARRACHER	1	Enlever en tirant
+ARSENAL	3	Dépôt d'armes
+ASPIRER	2	Inspirer|Souhaiter
+ASSEOIR	1	Mettre sur une chaise
+ASSIÉGER	3	Encercler une ville
+ASSOIFFÉ	2	Qui a très soif
+ASSOMMER	2	Frapper violemment|Ennuyer
+ATROCE	2	Abominable
+ATTABLER	3	Mettre à table
+ATTELER	3	Attacher à la charrette
+ATTENDRE	1	Patienter
+ATTENTIF	1	Concentré
+ATTERRIR	1	Se poser
+ATTIRER	1	Charmer
+AUBÉPINE	3	Arbuste épineux à fleurs blanches
+AUGURE	4	Présage
+AUMÔNE	3	Don au mendiant
+AURÉOLE	2	Cercle lumineux des saints|Tache
+AUSPICE	4	Présage
+AUVENT	3	Petit toit en saillie
+AVAL	3	Garantie de paiement|Vers l'embouchure
+AVALANCHE	1	Chute de neige
+AVALER	1	Ingurgiter
+AVANCER	1	Aller de l'avant
+AVENANT	3	Aimable|Modification de contrat
+AVISER	3	Apercevoir|Informer
+AVOUER	1	Reconnaître sa faute
+BABINE	3	Lèvre du chien
+BABIOLE	3	Bricole
+BÂBORD	3	Côté gauche du navire
+BÂCHE	2	Toile imperméable
+BADAUD	3	Curieux qui flâne
+BADINER	4	Plaisanter
+BAFOUER	3	Ridiculiser
+BAGARRE	1	Rixe
+BAGATELLE	3	Chose futile
+BAGNARD	3	Forçat
+BAIL	2	Contrat de location
+BÂILLON	3	Il empêche de crier
+BAISSER	1	Descendre
+BALANCER	1	Osciller|Jeter
+BALAYER	1	Nettoyer avec le balai
+BALBUTIER	3	Bredouiller
+BALLOT	3	Gros paquet|Nigaud
+BALOURD	3	Lourdaud
+BALUCHON	3	Petit paquet de vagabond
+BAMBOU	2	Nourriture du panda
+BAN	3	Applaudissement rythmé|Exil
+BANDAGE	2	Pansement
+BANDIT	1	Malfaiteur
+BANLIEUE	1	Autour de la ville
+BANNIÈRE	3	Étendard
+BANQUIER	1	Il garde notre argent
+BAPTÊME	2	Premier sacrement|Premier vol
+BAQUET	3	Petit cuvier
+BARAQUE	2	Cabane|Maison
+BARATIN	2	Boniment
+BARBARE	2	Cruel|Envahisseur
+BARIOLER	3	Peinturlurer
+BARON	2	Titre de noblesse
+BARRIQUE	3	Tonneau
+BASCULER	2	Pencher brusquement
+BASQUE	2	Du pays d'Euskadi|Pan de veste
+BASSINE	2	Grand récipient rond
+BASTION	3	Rempart
+BATAILLON	3	Unité militaire
+BATIFOLER	4	Folâtrer
+BAUME	3	Onguent apaisant
+BAVARDER	1	Papoter
+BAZAR	2	Désordre|Magasin
+BÉCASSE	3	Oiseau des bois|Sotte
+BENÊT	3	Niais
+BERNER	3	Duper
+BÉTAIL	2	Animaux de la ferme
+BEUGLER	3	Meugler fort
+BIAIS	3	Moyen détourné|De travers
+BIBERON	1	Bouteille du bébé
+BICOQUE	3	Petite maison
+BIELLE	4	Pièce de moteur
+BIENTÔT	1	Dans peu de temps
+BILE	3	Sécrétion du foie
+BISTRO	2	Petit café
+BLÂMER	3	Désapprouver
+BLANCHIR	2	Pâlir|Innocenter
+BLÊME	2	Très pâle
+BLEUET	2	Fleur des blés couleur azur
+BLEUIR	3	Devenir bleu
+BLINDER	3	Renforcer d'acier
+BLOTTIR	2	Se pelotonner
+BLOUSE	1	Vêtement de travail
+BLUFF	2	Coup de poker
+BOHÈME	3	Vie d'artiste sans règle
+BOITER	2	Clopiner
+BOMBE	1	Engin explosif
+BONDIR	1	Sauter
+BONHOMME	1	... de neige|Homme simple
+BORGNE	2	Qui n'a qu'un œil
+BOUCHON	1	Il ferme la bouteille|Embouteillage
+BOUFFON	2	Fou du roi
+BOUGER	1	Remuer
+BOULET	2	Projectile de canon|Fardeau
+BOULOT	1	Travail
+BOURBIER	3	Lieu boueux|Situation inextricable
+BOURDE	3	Gaffe
+BOURG	3	Gros village
+BOURGEON	2	Futur rameau
+BOURREAU	2	Exécuteur
+BOURRU	3	D'humeur rude
+BOUSCULER	2	Pousser brutalement
+BOUTIQUE	1	Petit magasin
+BOUVREUIL	4	Passereau au ventre rouge
+BOVIN	2	Bœuf ou vache
+BOX	3	Garage individuel|Stalle d'écurie
+BRACELET	1	Bijou du poignet
+BRANDIR	2	Agiter en l'air
+BRAQUER	2	Diriger une arme|Attaquer une banque
+BRASIER	2	Grand feu
+BRAVER	3	Défier
+BRAVO	1	Félicitation
+BRÈCHE	2	Ouverture dans un mur
+BRIDER	3	Retenir
+BRIMER	3	Vexer
+BRIN	2	Tige fine
+BRISER	1	Casser
+BROCANTE	2	Vide-grenier
+BROCHE	2	Bijou épinglé|Tige de rôtissoire
+BRODER	2	Orner de fils|Inventer
+BRONCHER	3	Manifester son désaccord
+BROUHAHA	3	Bruit confus
+BROUILLARD	2	Brume épaisse
+BROUILLER	2	Mélanger|Fâcher
+BRU	3	Belle-fille
+BRÛLER	1	Consumer par le feu
+BRÛLURE	1	Lésion due au feu
+BRUYÈRE	2	Plante des landes
+BÛCHERON	1	Il abat les arbres
+BUE	2	Avalée
+BUIS	3	Arbuste des haies
+BUTTE	2	Petite colline
+BUVARD	3	Papier absorbant
+CABAS	3	Sac à provisions
+CABRI	3	Chevreau
+CABRIOLE	3	Pirouette
+CACHE	1	Planque
+CACHOT	2	Cellule de prison
+CADAVRE	2	Corps sans vie
+CADENCE	2	Rythme
+CADRAN	2	Face de l'horloge
+CAFETIÈRE	1	Elle fait le café
+CAHOT	4	Secousse sur la route
+CAILLOT	3	Grumeau de sang
+CAISSON	3	Coffre étanche
+CAJOLER	3	Câliner
+CAL	3	Durillon
+CALCAIRE	2	Roche blanche|Dépôt dans la bouilloire
+CALE	3	Fond du navire|Coin
+CALÈCHE	3	Voiture à cheval
+CALEÇON	1	Sous-vêtement d'homme
+CALENDRIER	2	Il donne les dates
+CALIBRE	3	Diamètre|Envergure
+CALVAIRE	3	Épreuve pénible
+CAMARADE	1	Copain
+CAMÉE	4	Pierre sculptée en relief
+CAMOUFLER	2	Dissimuler
+CAMPAGNE	1	Loin de la ville
+CANINE	2	Dent pointue
+CANIVEAU	2	Rigole de la rue
+CANTIQUE	3	Chant religieux
+CAPORAL	2	Grade militaire
+CAPOT	2	Il couvre le moteur
+CARCASSE	2	Squelette|Armature
+CARDINAL	3	Prélat en rouge|Point principal
+CARENCE	3	Manque
+CARGAISON	2	Chargement du navire
+CARREFOUR	1	Croisement de routes
+CARRIÈRE	2	Parcours professionnel|Exploitation de pierres
+CARROSSE	2	Voiture de Cendrillon
+CAS	1	Situation|Exemple
+CASTE	3	Classe fermée
+CATALOGUE	2	Liste de produits
+CAUCHEMAR	1	Mauvais rêve
+CAUSER	2	Bavarder|Provoquer
+CÉLÉBRER	2	Fêter
+CENSURE	3	Contrôle des écrits
+CERTES	3	Assurément
+CERVELLE	2	Matière du crâne
+CET	1	Démonstratif masculin
+CHAHUT	3	Tapage en classe
+CHAIR	2	Viande|Peau
+CHALAND	4	Péniche|Client
+CHÂLE	3	Étoffe sur les épaules
+CHANDELLE	2	Bougie
+CHANTER	1	Pousser la chansonnette
+CHANVRE	3	Fibre textile
+CHAPELET	3	Grains de prière|Suite
+CHARDON	2	Plante à piquants
+CHARPENTE	2	Ossature du toit
+CHARRETTE	2	Voiture à cheval
+CHAUDRON	2	Marmite de sorcière
+CHAUMIÈRE	3	Maison au toit de paille
+CHAUSSON	1	Pantoufle|Pâtisserie aux pommes
+CHAUVE	1	Sans cheveux
+CHENAPAN	3	Garnement
+CHENIL	3	Logement des chiens
+CHÉRIR	3	Aimer tendrement
+CHÉTIF	3	Malingre
+CHEVILLE	1	Articulation du pied
+CHIPER	3	Dérober
+CHOC	1	Collision
+CHOPE	3	Grand verre à bière
+CHU	4	Tombé, en vieux français
+CHUCHOTER	2	Parler tout bas
+CIERGE	3	Grande bougie d'église
+CIMETIÈRE	2	Champ des morts
+CIRAGE	2	Il fait briller les chaussures
+CIRE	2	Produit des abeilles
+CLAIRIÈRE	2	Espace sans arbres dans la forêt
+CLAMEUR	3	Cris de la foule
+CLAN	2	Tribu
+CLAQUER	2	Fermer bruyamment
+CLARTÉ	2	Lumière|Netteté
+CLÉMENT	2	Indulgent
+CLERC	4	Employé de notaire
+CLIGNER	2	Fermer à demi les yeux
+COCASSE	3	Comique
+COCHER	3	Conducteur de fiacre|Marquer d'une croix
+COGNER	2	Frapper
+COHUE	3	Foule bruyante
+COIFFE	3	Bonnet traditionnel
+COIFFEUR	1	Il coupe les cheveux
+COMBLE	2	Grenier|Plein à ras bord
+COMMÈRE	3	Bavarde
+COMMODE	2	Meuble à tiroirs|Pratique
+COMPLICE	2	Associé dans le méfait
+CONCIERGE	2	Gardien d'immeuble
+CONCOURS	1	Compétition
+CONQUE	4	Grand coquillage
+CONTRÉE	3	Région
+CONVIVE	3	Invité à table
+CORDON	2	Petite corde
+CORNEMUSE	3	Instrument écossais
+CORSAIRE	3	Pirate du roi
+CORVÉE	2	Tâche pénible
+COSTAUD	1	Robuste
+COTTE	4	... de mailles : armure de chevalier
+COUCHE	1	Lange|Épaisseur
+COUCHER	1	Mettre au lit
+COUDRE	1	Assembler au fil
+COUFFIN	3	Panier de bébé
+COULEUVRE	3	Serpent non venimeux
+COURBE	2	Arrondie
+COURROUX	4	Colère
+COURSIER	3	Livreur|Cheval
+COURTOIS	3	Poli
+COUTUME	2	Tradition
+CRACHIN	3	Pluie fine
+CRAINDRE	2	Avoir peur de
+CRÂNE	1	Boîte osseuse de la tête
+CRASSE	2	Saleté|Mauvais tour
+CRÉCELLE	4	Moulinet bruyant
+CRESSON	3	Salade des fontaines
+CREUSER	1	Faire un trou
+CREVASSE	2	Fente dans le glacier
+CROCODILE	1	Reptile aux grandes dents
+CROTTE	2	Excrément
+CRUE	2	Montée des eaux
+CUEILLIR	1	Ramasser des fleurs
+CUIRASSE	3	Armure du torse
+CULBUTE	3	Roulade
+CULOTTE	1	Sous-vêtement
+CURÉ	2	Prêtre de paroisse
+CUVE	3	Grand réservoir
+CYPRÈS	3	Conifère des cimetières
+DAIGNER	3	Condescendre à
+DALLE	2	Plaque de pierre|Avoir la ... : avoir faim
+DAMNER	3	Vouer à l'enfer
+DANSER	1	Valser
+DARDER	4	Lancer comme un trait
+DATER	2	Inscrire le jour|Être démodé
+DÉBALLER	1	Sortir du carton
+DÉBARRAS	2	Cagibi
+DÉBATTRE	2	Discuter
+DÉBILE	2	Stupide
+DÉBIT	2	Flux|Sortie d'argent
+DÉBLAYER	3	Dégager le passage
+DÉBOIRE	3	Déception
+DÉBORDÉ	2	Submergé de travail
+DÉBOUCHER	2	Ouvrir une bouteille
+DÉBOURSER	3	Payer
+DEBOUT	1	Sur ses pieds
+DÉCALER	2	Déplacer un peu
+DÉCAMPER	3	Déguerpir
+DÉCANTER	4	Laisser reposer un liquide
+DÉCAPANT	3	Corrosif|Humour grinçant
+DÉCENCE	3	Pudeur
+DÉCERNER	3	Attribuer un prix
+DÉCHET	1	Ordure
+DÉCHIRER	1	Mettre en morceaux
+DÉCLIC	2	Petit bruit sec|Prise de conscience
+DÉCLIN	2	Décadence
+DÉCOLLER	1	Quitter le sol
+DÉCOMBRES	3	Ruines
+DÉCOUDRE	2	Défaire une couture
+DÉCOUVRIR	1	Trouver
+DÉCRIRE	1	Dépeindre
+DÉCROCHER	1	Prendre le téléphone
+DÉDAIN	3	Mépris
+DÉFAILLIR	3	S'évanouir
+DÉFAIRE	1	Détacher
+DÉFENDRE	1	Protéger|Interdire
+DÉFIER	2	Provoquer
+DÉFILER	2	Marcher en cortège
+DÉFUNT	2	Mort
+DÉGAGER	2	Libérer
+DÉGÂT	1	Dommage
+DÉGOÛT	2	Répugnance
+DÉGUISER	1	Travestir
+DÉJOUER	3	Faire échouer
+DÉLABRÉ	3	En ruine
+DÉLAI	2	Temps accordé
+DÉLAISSER	3	Abandonner
+DÉLAVÉ	3	Aux couleurs passées
+DÉLIER	3	Détacher
+DÉLIT	2	Infraction
+DÉLOGER	3	Chasser de sa place
+DÉLUGE	2	Pluie torrentielle
+DÉMANGER	2	Gratter
+DÉMARCHE	2	Allure|Formalité
+DÉMÊLER	2	Coiffer|Éclaircir
+DÉMÉNAGER	2	Changer de logement
+DÉMENCE	3	Folie
+DÉMENER	3	Se donner du mal
+DÉMENTIR	3	Nier
+DÉMODÉ	2	Ringard
+DÉMOLIR	2	Détruire
+DÉNICHER	2	Trouver après recherche
+DÉNOUER	2	Défaire un nœud
+DENRÉE	3	Produit alimentaire
+DÉPANNER	2	Réparer|Rendre service
+DÉPIT	3	Contrariété
+DÉPLIER	2	Ouvrir une carte
+DÉPOSER	1	Poser|Laisser
+DÉPOUILLE	3	Corps du défunt|Peau de l'animal
+DÉROBER	3	Voler
+DÉROUTE	3	Fuite désordonnée
+DÉSARROI	3	Détresse
+DESCENDRE	1	Aller en bas
+DÉSERTER	3	Abandonner son poste
+DÉSIRER	2	Souhaiter
+DÉSOBÉIR	1	Ne pas écouter
+DÉSOLER	2	Attrister
+DESSÉCHER	3	Rendre sec
+DÉTALER	3	Filer à toute vitesse
+DÉTRESSE	2	Grande angoisse
+DÉTRÔNER	3	Renverser du trône
+DÉVALER	3	Descendre à toute allure
+DEVANCER	3	Précéder
+DÉVASTER	3	Ravager
+DÉVERSER	3	Répandre
+DEVIN	3	Voyant
+DEVINER	1	Trouver par intuition
+DÉVOILER	2	Révéler
+DÉVORER	1	Manger goulûment
+DÉVOT	4	Très pieux
+DIABLE	1	Démon
+DIÈTE	3	Régime
+DILEMME	3	Choix difficile
+DILUER	3	Délayer dans l'eau
+DÎME	4	Impôt de l'Église
+DIRIGER	1	Commander|Orienter
+DISCOURS	2	Allocution
+DISETTE	4	Pénurie de vivres
+DISGRÂCE	4	Perte de faveur
+DISPUTER	2	Gronder|Jouer un match
+DISSIPER	3	Faire disparaître
+DISTRAIT	1	Étourdi
+DIVAGUER	3	Délirer
+DOCILE	2	Obéissant
+DODU	2	Potelé
+DOIGTÉ	3	Habileté|Tact
+DOLENT	4	Plaintif
+DOMPTER	2	Dresser un fauve
+DOPER	2	Stimuler
+DORLOTER	3	Choyer
+DOT	3	Apport de la mariée
+DOUER	4	Pourvoir d'un talent
+DOUILLET	2	Confortable|Sensible à la douleur
+DOULEUR	1	Souffrance
+DOYEN	2	Le plus âgé
+DRAINER	3	Assécher
+DRESSER	2	Monter|Éduquer un animal
+DROITE	1	Côté opposé à gauche
+DUE	2	Ce qu'on doit, au féminin
+ÉBAHI	3	Stupéfait
+ÉBATS	4	Jeux
+ÉBÈNE	3	Bois noir
+ÉBLOUIR	2	Aveugler|Émerveiller
+ÉBOUEUR	2	Il ramasse les poubelles
+ÉBRANLER	3	Secouer
+ÉCARLATE	2	Rouge vif
+ÉCARTER	2	Éloigner
+ÉCHAFAUD	3	Plate-forme du supplice
+ÉCHANGER	1	Troquer
+ÉCHARDE	2	Petit éclat de bois sous la peau
+ÉCHASSE	3	Long bâton pour marcher haut
+ÉCHAUFFER	2	Chauffer|Préparer ses muscles
+ÉCHINE	3	Colonne vertébrale
+ÉCHOPPE	3	Petite boutique
+ÉCHOUER	1	Rater
+ÉCLORE	3	S'ouvrir
+ÉCŒURER	2	Dégoûter
+ÉCONDUIRE	4	Repousser un prétendant
+ÉCOPE	4	Pelle à vider l'eau
+ÉCORCHER	2	Égratigner
+ÉCOSSER	3	Retirer les petits pois
+ÉCRASER	1	Aplatir
+ÉCROU	3	Il se visse sur le boulon
+ÉCUELLE	3	Bol
+ÉCUMER	3	Mousser|Piller
+ÉDENTÉ	3	Sans dents
+ÉDIFICE	2	Bâtiment
+ÉDREDON	2	Couette
+EFFACER	1	Gommer
+EFFARER	4	Effrayer
+EFFLEURER	3	Frôler
+EFFONDRER	2	S'écrouler
+EFFRAYER	1	Faire peur
+ÉGARER	2	Perdre
+ÉGAYER	3	Rendre gai
+ÉGLANTINE	4	Fleur du rosier sauvage
+ÉGORGER	3	Trancher la gorge
+ÉLAGUER	3	Tailler les branches
+ÉLANCER	3	Se précipiter
+ÉLEVER	1	Éduquer|Hausser
+ÉLOGE	2	Louange
+ÉLOIGNER	1	Écarter
+ÉLUDER	3	Esquiver
+EMBARRAS	2	Gêne
+EMBAUMER	3	Parfumer
+EMBELLIR	2	Rendre plus beau
+EMBRASSER	1	Donner un baiser
+EMBRUNS	3	Gouttes de vagues
+ÉMERAUDE	2	Pierre verte
+ÉMIETTER	2	Réduire en miettes
+ÉMIGRER	3	Quitter son pays
+ÉMOI	3	Trouble
+ÉMOUSSER	4	Rendre moins tranchant
+EMPAILLER	3	Naturaliser
+EMPESTER	3	Puer
+EMPILER	2	Entasser
+EMPLETTE	3	Achat
+EMPOIGNER	3	Saisir
+EMPORTER	1	Prendre avec soi
+EMPREINTE	2	Trace
+EMPRUNT	2	Prêt de la banque
+ENCADRER	2	Mettre sous verre
+ENCENS	3	Résine qui fume à l'église
+ENCOCHE	3	Petite entaille
+ENDIGUER	3	Contenir
+ENDORMIR	1	Faire dormir
+ENDUIRE	3	Recouvrir
+ÉNERVER	1	Agacer
+ENFILER	2	Passer un vêtement
+ENFOUIR	3	Enterrer
+ENGELURE	3	Crevasse due au froid
+ENGLOUTIR	3	Avaler d'un coup
+ENGOURDIR	3	Rendre insensible
+ENGRAIS	2	Fumier
+ENIVRER	3	Soûler
+ENJAMBER	2	Passer par-dessus
+ENLACER	2	Serrer dans ses bras
+ENLEVER	1	Retirer|Kidnapper
+ENLISER	3	S'embourber
+ENNOBLIR	4	Rendre noble
+ENQUÊTE	1	Investigation
+ENRAGER	3	Être furieux
+ENRAYER	3	Stopper
+ENRHUMER	2	Attraper froid
+ENTAILLER	3	Inciser
+ENTASSER	2	Empiler
+ENTONNOIR	2	Il aide à verser
+ENTRAVER	3	Gêner
+ENTREPÔT	2	Hangar
+ENVAHIR	2	Occuper par la force
+ENVELOPPE	1	Elle contient la lettre
+ENVOÛTER	3	Ensorceler
+ÉPANCHER	4	Confier ses sentiments
+ÉPARGNER	2	Économiser|Laisser la vie sauve
+ÉPATANT	2	Formidable
+ÉPHÉMÈRE	3	De courte durée
+ÉPIER	3	Espionner
+ÉPINGLE	1	Petite pointe à tête
+ÉPIQUE	3	Digne d'une épopée
+ÉPITHÈTE	4	Adjectif accolé au nom
+ÉPLORÉ	4	En larmes
+ÉPOUVANTE	3	Terreur
+ÉPROUVER	3	Ressentir
+ÉPUISER	2	Exténuer
+ÉRIGER	3	Construire
+ERRER	2	Vagabonder
+ESCABEAU	2	Petite échelle
+ESCADRON	3	Unité de cavalerie
+ESCARPÉ	3	Abrupt
+ESCORTE	3	Suite qui accompagne
+ESPIÈGLE	3	Malicieux
+ESQUIVE	3	Évitement
+ESSIEU	3	Axe des roues
+ESSORER	2	Tordre le linge
+ESTAFETTE	4	Messager militaire
+ESTAMPE	4	Gravure imprimée
+ESTOMAC	1	Organe de la digestion
+ÉTALON	3	Cheval reproducteur|Référence
+ÉTAMINE	4	Organe mâle de la fleur
+ÉTANCHER	4	Apaiser sa soif
+ÉTAU	3	Outil de serrage
+ÉTAYER	4	Soutenir
+ÉTEINDRE	1	Couper la lumière
+ÉTERNUER	1	Faire atchoum
+ÉTINCELER	3	Briller
+ÉTOURDI	2	Distrait
+ÉTREINDRE	3	Serrer dans ses bras
+ÉTRENNE	4	Cadeau du Nouvel An
+ÉTROIT	1	Serré
+ÉVADER	2	S'enfuir de prison
+ÉVANOUIR	2	Perdre connaissance
+ÉVITER	1	Esquiver
+ÉVOQUER	2	Rappeler
+EXAUCER	3	Satisfaire un vœu
+EXIGER	2	Réclamer
+EXILER	3	Bannir
+EXODE	3	Fuite en masse
+FÂCHER	1	Mettre en colère
+FACTEUR	1	Il distribue le courrier
+FAÏENCE	3	Céramique émaillée
+FAILLIR	3	Manquer de
+FAÎTE	4	Sommet
+FALOT	4	Lanterne|Terne
+FANFARON	3	Vantard
+FANGE	4	Boue
+FANTASQUE	4	Capricieux
+FAROUCHE	2	Sauvage
+FASCINE	4	Fagot de branchages
+FASTE	3	Luxe
+FATRAS	4	Fouillis
+FAUCHER	2	Couper l'herbe|Voler
+FAUFILER	3	Se glisser
+FAUSSAIRE	3	Contrefacteur
+FAUSSER	3	Altérer
+FAUVE	1	Lion ou tigre
+FÉCOND	3	Fertile
+FÊLURE	3	Fissure
+FENDRE	2	Couper en long
+FENTE	2	Ouverture étroite
+FÉODAL	3	Du Moyen Âge seigneurial
+FERRAILLE	2	Vieux métal
+FERRER	3	Poser des fers|Accrocher le poisson
+FESTOYER	3	Faire la fête
+FEZ	4	Chéchia turque
+FIANCÉ	1	Futur époux
+FICHER	3	Planter|Mettre en carte
+FIEL	4	Amertume
+FIENTE	3	Excrément d'oiseau
+FIGER	2	Immobiliser
+FILOU	3	Escroc
+FIT	1	Réalisa
+FLAIRER	2	Sentir
+FLAMBEAU	2	Torche
+FLANC	2	Côté
+FLAQUE	1	Petite mare
+FLATTER	2	Complimenter
+FLÉCHIR	3	Plier
+FLÉTRIR	3	Faner
+FLORAISON	3	Épanouissement des fleurs
+FLOTTER	1	Rester à la surface
+FLUET	3	Mince
+FOC	4	Voile d'avant
+FOISON	4	À ... : en abondance
+FOL	4	Fou devant une voyelle
+FOLÂTRER	4	Batifoler
+FONDER	2	Créer
+FONDRE	1	Devenir liquide
+FORBAN	4	Pirate
+FORÇAT	3	Bagnard
+FORGERON	2	Il bat le fer
+FORTIN	4	Petit fort
+FOSSOYEUR	3	Il creuse les tombes
+FOUILLER	2	Explorer
+FOURBE	3	Hypocrite
+FOURRAGE	3	Nourriture du bétail
+FOURRÉ	3	Buisson épais
+FOURREAU	3	Gaine de l'épée
+FRACAS	2	Grand bruit
+FRAÎCHEUR	2	Froid léger
+FRANCHIR	2	Passer
+FRAPPER	1	Taper
+FREDONNER	2	Chantonner
+FREIN	1	Il arrête le véhicule
+FRÊLE	3	Fragile
+FRÉMIR	3	Trembler
+FRETIN	4	Petits poissons
+FRIAND	3	Gourmand|Petit gâteau
+FRICASSÉE	4	Ragoût
+FRIMAS	4	Brouillard givrant
+FRINGANT	3	Plein d'allant
+FRIPER	4	Froisser
+FRIPON	3	Coquin
+FROISSER	2	Chiffonner|Vexer
+FRÔLER	2	Effleurer
+FRONDE	3	Lance-pierre|Révolte
+FRUGAL	4	Simple et léger
+FUI	3	Évité, déserté
+FUIR	1	S'échapper
+FUMIER	2	Engrais naturel
+FUNESTE	3	Fatal
+FUREUR	2	Rage
+FURTIF	3	Discret
+FÛT	3	Tonneau|Tronc
+FUTAIE	4	Forêt de grands arbres
+GÂCHER	2	Gaspiller
+GADOUE	3	Boue
+GAFFE	2	Bévue|Perche de marin
+GAGE	2	Garantie
+GAGER	4	Parier
+GAILLARD	3	Costaud|Partie du pont d'un navire
+GALANT	3	Courtois avec les dames
+GALOPER	1	Courir comme un cheval
+GAMBADER	2	Sautiller
+GAMINERIE	3	Enfantillage
+GARÇONNET	2	Petit gamin
+GARENNE	4	Lapin sauvage
+GARNEMENT	3	Chenapan
+GARNIR	2	Remplir|Orner
+GARROT	3	Lien serré contre l'hémorragie
+GASPILLER	2	Dilapider
+GÂTER	2	Pourrir|Choyer
+GAVER	3	Bourrer
+GEINDRE	3	Gémir
+GÉMIR	2	Se plaindre
+GENCIVE	2	Elle entoure les dents
+GENDRE	2	Mari de la fille
+GÊNER	1	Embarrasser
+GERCER	4	Craqueler la peau
+GERÇURE	3	Petite fente de la peau
+GIBET	4	Potence
+GICLER	3	Jaillir
+GIFLE	1	Claque
+GIGOTER	2	Remuer sans cesse
+GIN	3	Alcool de genièvre
+GLACIAL	1	Très froid
+GLANER	3	Ramasser après la moisson
+GLAPIR	4	Crier comme le renard
+GLISSER	1	Déraper
+GLOIRE	2	Renommée
+GLOUTON	2	Goinfre
+GLU	3	Colle
+GOGUENARD	4	Moqueur
+GOND	3	Charnière de porte
+GONDOLE	2	Barque de Venise
+GONFLER	1	Remplir d'air
+GONG	2	Disque de bronze qui résonne
+GOSIER	3	Gorge
+GOUDRON	2	Bitume
+GOULOT	2	Col de bouteille
+GRABAT	4	Lit misérable
+GRACIER	3	Pardonner une peine
+GRAPPE	2	Bouquet de raisin
+GRAPPIN	4	Crochet d'abordage
+GRATTER	1	Racler
+GRAVIR	2	Escalader
+GRAVURE	2	Estampe
+GRELOTTER	2	Trembler de froid
+GRÈVE	2	Arrêt de travail|Plage
+GRIGNOTER	2	Manger par petits bouts
+GRIMER	3	Maquiller
+GRIMPER	1	Monter
+GRINCER	2	Crisser
+GRIPPE	1	Maladie de l'hiver
+GRISAILLE	3	Temps gris
+GROMMELER	3	Marmonner
+GRONDER	1	Réprimander
+GROUILLER	3	Fourmiller
+GRUAU	4	Bouillie d'avoine
+GUÉRIR	1	Soigner
+GUÉRITE	3	Abri de sentinelle
+GUETTER	2	Épier
+GUEUX	4	Mendiant
+GUIGNOL	2	Marionnette lyonnaise
+GUIRLANDE	2	Décoration de Noël
+GUISE	3	À ma ... : comme je veux
+HABILE	2	Adroit
+HABITER	1	Résider
+HAGARD	3	Égaré, affolé
+HAINE	2	Aversion profonde
+HAÏR	2	Détester
+HALER	4	Tirer un bateau
+HALETER	3	Souffler fort
+HALTE	2	Pause|Stop !
+HAMEÇON	2	Crochet du pêcheur
+HANCHE	2	Haut de la cuisse
+HANTER	3	Fréquenter en fantôme
+HAPPER	3	Saisir brusquement
+HARCELER	3	Tourmenter sans cesse
+HARDI	3	Audacieux
+HARGNE	3	Mauvaise humeur agressive
+HARNAIS	3	Équipement du cheval
+HARPON	3	Lance du chasseur de baleines
+HAUSSER	2	Lever|Élever
+HAUTAIN	3	Arrogant
+HÉRAUT	4	Messager du roi
+HÉRITER	2	Recevoir un legs
+HÉSITER	1	Balancer
+HEURTER	2	Cogner
+HIDEUX	2	Affreux
+HOCHER	3	Secouer la tête
+HOQUET	2	Contraction répétée
+HORDE	3	Troupe sauvage
+HORMIS	4	Excepté
+HOSTILE	2	Ennemi
+HOTTE	2	Panier du père Noël|Elle aspire en cuisine
+HOUPPE	4	Touffe
+HOUSSE	3	Enveloppe protectrice
+HOUX	2	Arbuste de Noël piquant
+HUER	3	Siffler
+HUMBLE	2	Modeste
+HUMER	3	Sentir
+HURLER	1	Crier fort
+HUTTE	2	Cabane
+IGNORER	2	Ne pas savoir|Bouder
+IMITER	1	Copier
+IMMENSE	1	Très grand
+IMPASSE	2	Cul-de-sac
+IMPIE	4	Sans religion
+IMPLORER	3	Supplier
+IMPOLI	1	Grossier
+IMPORTUN	4	Fâcheux
+IMPRÉVU	2	Inattendu
+IMPUNI	3	Sans châtiment
+INCULTE	3	Ignorant|En friche
+INDÉCIS	2	Hésitant
+INDIGNE	3	Pas à la hauteur
+INDOLENT	4	Mou, nonchalant
+INEPTE	4	Stupide
+INFÂME	3	Ignoble
+INFINI	2	Sans fin
+INFIRME	3	Handicapé
+INFLUER	4	Avoir un effet
+INFUSER	3	Faire une tisane
+INGRAT	3	Sans reconnaissance
+INONDER	2	Submerger d'eau
+INOUÏ	3	Extraordinaire
+INQUIET	1	Soucieux
+INSENSÉ	3	Fou
+INSIGNE	3	Emblème
+INSIPIDE	3	Fade
+INSOLENT	2	Effronté
+INSTINCT	2	Intuition naturelle
+INTRUS	2	Indésirable
+INUTILE	1	Qui ne sert à rien
+INVITER	1	Convier
+IRRITER	2	Agacer
+ISOLER	2	Mettre à part
+IVRAIE	4	Mauvaise herbe
+IVRE	2	Soûl
+JACASSER	3	Bavarder comme la pie
+JACHÈRE	4	Terre au repos
+JAILLIR	2	Gicler
+JALON	3	Repère
+JAPPER	3	Aboyer
+JARRET	3	Arrière du genou
+JASER	3	Cancaner
+JATTE	4	Coupe ronde
+JAUGER	3	Évaluer
+JAUNIR	2	Devenir jaune
+JOB	2	Petit boulot
+JOINDRE	2	Unir|Contacter
+JONC	3	Plante des marais
+JONCHER	3	Recouvrir le sol
+JONGLER	2	Lancer des balles en l'air
+JOUE	1	Partie du visage
+JOUFFLU	3	Aux grosses joues
+JOUIR	3	Profiter
+JOVIAL	3	Gai
+JOYEUX	1	Gai
+JUBILER	3	Se réjouir
+JUCHER	4	Percher
+JUGER	2	Rendre un verdict
+JUPON	3	Dessous de jupe
+JURER	2	Promettre|Dire des gros mots
+JUTEUX	2	Plein de jus
+LABOURER	2	Retourner la terre
+LACER	3	Nouer les lacets
+LACET	1	Cordon de chaussure
+LÂCHER	1	Laisser tomber
+LACONIQUE	4	Bref
+LAINEUX	3	Doux comme la toison
+LAMBEAU	3	Morceau déchiré
+LAMENTER	3	Se plaindre
+LAMPION	3	Lanterne de fête
+LANGER	3	Changer bébé
+LANGUIR	3	S'ennuyer d'attendre
+LANIÈRE	3	Bande de cuir
+LAPER	3	Boire comme le chat
+LAPIDER	3	Tuer à coups de pierres
+LAQUAIS	4	Valet
+LARCIN	3	Petit vol
+LARGUER	3	Lâcher les amarres|Quitter
+LARRON	4	Voleur
+LASSER	3	Fatiguer
+LAYETTE	4	Linge de bébé
+LÉCHER	2	Passer la langue
+LÉGUER	3	Donner par testament
+LÈPRE	3	Maladie de la peau
+LIEUE	3	Ancienne mesure de distance
+LIMIER	3	Chien de chasse|Détective
+LIMON	3	Boue fertile
+LINCEUL	4	Drap du mort
+LISERON	3	Plante grimpante
+LIVIDE	3	Blême
+LIVRER	2	Apporter une commande
+LOBE	3	Bas de l'oreille
+LONGER	2	Suivre le bord
+LOPIN	4	Petit terrain
+LOQUACE	4	Bavard
+LOQUE	3	Haillon
+LOQUET	3	Fermeture de porte
+LORGNER	3	Regarder avec envie
+LOTIR	4	Partager en lots
+LOUPE	2	Elle grossit
+LOYAL	2	Fidèle
+LUGUBRE	3	Sinistre
+LURON	4	Joyeux drille
+LUSTRE	2	Plafonnier|Période de cinq ans
+LUTTER	2	Combattre
+MÂCHER	1	Mastiquer
+MACHIN	2	Truc
+MÂCHOIRE	2	Os des dents
+MADRÉ	4	Rusé
+MAINT	4	Plusieurs
+MALADROIT	1	Gauche
+MALHEUR	1	Infortune
+MALMENER	3	Maltraiter
+MALOTRU	4	Goujat
+MANDER	4	Faire venir
+MANGEOIRE	2	Auge
+MANIER	2	Manipuler
+MANIGANCE	3	Intrigue
+MANOIR	2	Petit château
+MANQUER	1	Rater|Faire défaut
+MANSARDE	3	Chambre sous les toits
+MARÂTRE	4	Mauvaise belle-mère
+MARAUDER	4	Chaparder dans les vergers
+MARMONNER	3	Grommeler
+MARMOT	3	Petit enfant
+MAROTTE	4	Manie
+MARQUIS	3	Titre de noblesse
+MARRAINE	1	Elle tient l'enfant au baptême
+MARTYR	3	Victime
+MAUDIRE	3	Souhaiter le malheur
+MAUSSADE	3	Morose
+MAUVAIS	1	Pas bon
+MAZETTE	4	Exclamation d'étonnement
+MÉCÈNE	3	Protecteur des arts
+MÉDIRE	3	Dire du mal
+MÉFAIT	3	Mauvaise action
+MÉFIER	2	Ne pas avoir confiance (se)
+MÊLER	2	Mélanger
+MEMBRE	1	Bras ou jambe|Adhérent
+MENACER	2	Intimider
+MENDIER	2	Demander l'aumône
+MENOTTE	2	Bracelet de police|Petite main
+MENSONGE	1	Contre-vérité
+MÉPRIS	3	Dédain
+MERCIER	3	Marchand de fil
+MÉRITER	2	Être digne de
+MERLIN	4	Hache à fendre|Enchanteur
+MESSAGER	2	Porteur de nouvelles
+MET	1	Pose|Place
+MÉTAIRIE	4	Petite ferme
+MEULE	3	Tas de foin|Roue à moudre
+MEUNIER	2	Il fait la farine
+MEURTRE	2	Homicide
+MIGNON	1	Joli
+MIGRAINE	2	Mal de tête
+MINABLE	2	Médiocre
+MINAUDER	4	Faire des manières
+MINEUR	2	Moins de 18 ans|Ouvrier de la mine
+MISER	2	Parier
+MISÈRE	2	Pauvreté
+MITAINE	3	Gant sans doigts
+MITE	3	Elle ronge les pulls
+MITONNER	4	Cuire doucement
+MOBILE	2	Téléphone|Motif du crime
+MOELLON	4	Pierre de maçonnerie
+MOISIR	2	Pourrir
+MOITE	3	Humide
+MON	1	Possessif
+MONCEAU	3	Tas
+MOQUER	2	Railler
+MOQUEUR	2	Railleur
+MORDRE	1	Planter les dents
+MOROSE	3	Triste
+MORS	4	Pièce de la bride
+MOTTE	3	Bloc de terre
+MOUCHERON	3	Petit insecte volant
+MOUDRE	3	Écraser le grain
+MOUE	3	Grimace
+MOUILLER	1	Tremper
+MOURIR	1	Décéder
+MOUSQUET	4	Arme à feu ancienne
+MOUVOIR	4	Mettre en mouvement
+MOYEU	4	Centre de la roue
+MUFLE	3	Museau|Goujat
+MUGIR	3	Meugler
+MUGUET	2	Fleur du 1er mai
+MULE	2	Femelle du mulet|Pantoufle
+MUNIR	3	Équiper
+MURAILLE	2	Haut mur
+MURMURER	2	Chuchoter
+MUSETTE	4	Bal populaire|Sac
+MUTER	3	Changer de poste
+MYOPE	2	Il voit mal de loin
+NACELLE	3	Panier de la montgolfière
+NAGUÈRE	4	Il y a peu
+NANTIR	4	Pourvoir
+NARGUER	3	Provoquer
+NARINE	2	Trou du nez
+NARRER	3	Raconter
+NASEAU	3	Narine du cheval
+NAVRER	3	Désoler
+NÉANT	3	Rien
+NÉGLIGER	2	Délaisser
+NEIGER	1	Il tombe des flocons
+NÉNUPHAR	2	Plante des étangs
+NETTOYER	1	Laver
+NICHER	3	Faire son nid
+NIGAUD	3	Benêt
+NOCE	2	Mariage
+NOCIF	3	Nuisible
+NOCTURNE	2	De la nuit
+NON	1	Refus
+NOTABLE	3	Personnage important
+NOUER	2	Faire un nœud
+NOURRICE	2	Elle garde les enfants
+NOVICE	3	Débutant
+NOYAU	1	Centre du fruit
+NOYER	2	Arbre à noix|Submerger
+NUIRE	3	Faire du tort
+NUQUE	2	Arrière du cou
+OBÉIR	1	Écouter les ordres
+OBSÈQUES	3	Funérailles
+OBSTINÉ	3	Têtu
+OBTENIR	2	Recevoir
+OBUS	3	Projectile d'artillerie
+OCCIRE	4	Tuer, en vieux français
+OCULISTE	3	Médecin des yeux
+ODIEUX	2	Détestable
+ŒILLET	2	Fleur|Trou de lacet
+OFFENSE	3	Insulte
+OFFRIR	1	Donner
+OINDRE	4	Enduire d'huile sainte
+OISEUX	4	Inutile
+OISON	4	Petit de l'oie
+OMBRAGE	3	Ombre des feuillages|Prendre ... : se vexer
+ONGUENT	4	Pommade
+ONT	1	Possèdent
+OPAQUE	3	Pas transparent
+OPINER	4	Approuver
+OPULENT	4	Très riche
+ORAISON	4	Prière
+ORDURE	2	Déchet
+OREILLER	1	Coussin du lit
+ORFÈVRE	3	Artisan des métaux précieux
+ORGUEIL	2	Fierté excessive
+ORNER	2	Décorer
+OSCILLER	3	Balancer
+OUBLI	2	Trou de mémoire
+OURLER	4	Replier le bord d'un tissu
+OUTRAGE	3	Offense grave
+PAGAILLE	2	Désordre
+PAILLASSE	4	Matelas grossier
+PAISIBLE	2	Calme
+PAÎTRE	3	Brouter
+PAL	4	Pieu
+PALABRE	4	Discussion interminable
+PALIER	2	Plateforme d'escalier|Étape
+PALISSADE	3	Clôture de pieux
+PALPER	3	Toucher
+PALPITER	3	Battre fort
+PÂMER	4	S'évanouir d'émotion
+PAMPHLET	4	Écrit satirique
+PANNEAU	1	Pancarte
+PANTIN	3	Marionnette
+PANTOUFLE	1	Chausson
+PAPOTER	2	Bavarder
+PAQUEBOT	2	Grand navire de croisière
+PARADE	2	Défilé|Riposte
+PARAGES	4	Environs
+PARCELLE	3	Morceau de terrain
+PARDON	1	Excuse
+PARER	3	Orner|Esquiver un coup
+PARESSE	1	Fainéantise
+PARIER	2	Miser
+PARJURE	4	Faux serment
+PAROI	2	Mur
+PAROISSE	3	Territoire du curé
+PARTERRE	3	Massif de fleurs
+PARVENIR	2	Arriver
+PATAUD	3	Lourdaud
+PATAUGER	2	Marcher dans l'eau
+PATIENCE	1	Calme dans l'attente
+PÂTIR	4	Souffrir de
+PÂTRE	4	Berger
+PÂTURE	3	Pré où paît le bétail
+PAYSAN	1	Agriculteur
+PÉCHEUR	3	Il commet une faute
+PÉCULE	4	Petites économies
+PÉDANT	3	Prétentieux
+PEIGNE	1	Il coiffe
+PEINER	3	Avoir du mal
+PÈLERIN	3	Voyageur de Compostelle
+PELOTE	2	Boule de laine
+PELUCHE	1	Doudou
+PENCHER	2	Incliner
+PÉNIBLE	1	Difficile
+PENSIF	2	Songeur
+PÉPIN	1	Graine de fruit|Petit souci
+PERCER	2	Trouer
+PERCHER	2	Jucher
+PERCHOIR	3	Barre pour oiseau
+PET	2	Vent
+PÉTILLER	2	Faire des bulles
+PEUPLIER	2	Arbre élancé
+PICHET	3	Petit broc
+PICORER	2	Becqueter
+PIÉTON	1	Il marche dans la rue
+PIEU	3	Poteau pointu
+PIEUX	3	Croyant|Pluriel de pieu
+PILLER	2	Saccager
+PIOCHE	2	Outil de terrassier
+PIPEAU	3	Petite flûte|Mensonge
+PIQUER	1	Faire une piqûre
+PITRE	3	Clown
+PLAIDER	3	Défendre au tribunal
+PLAINDRE	2	Avoir pitié
+PLAISIR	1	Joie
+PLANCHER	1	Sol en bois
+PLEURER	1	Verser des larmes
+PLIER	1	Courber
+PLONGER	1	Sauter dans l'eau
+PLOYER	4	Fléchir
+POIGNARD	2	Couteau d'attaque
+POITRINE	1	Buste
+PONCE	4	Pierre légère
+PORCHE	3	Entrée couverte
+POSTURE	3	Attitude du corps
+POTION	2	Breuvage magique
+POULICHE	3	Jeune jument
+POURPRE	3	Rouge foncé
+POUSSER	1	Grandir|Bousculer
+PRÉCOCE	3	En avance
+PRÉLUDE	3	Introduction musicale
+PRESSER	2	Comprimer|Hâter
+PREUX	4	Vaillant chevalier
+PRIER	2	Implorer
+PRIEURÉ	4	Petit monastère
+PROMENER	1	Balader
+PRUDENT	1	Précautionneux
+PUE	2	Sent mauvais
+PUISER	3	Tirer de l'eau
+PUTOIS	3	Petit carnivore malodorant
+QUÉMANDER	4	Mendier
+QUERELLE	3	Dispute
+QUINTAL	3	Cent kilos
+QUITTER	1	Partir de
+QUOLIBET	4	Raillerie
+RABÂCHER	3	Répéter sans cesse
+RABOTER	3	Aplanir le bois
+RABOUGRI	4	Chétif
+RACLER	3	Gratter
+RACONTER	1	Narrer
+RADIEUX	2	Rayonnant
+RAFFOLER	3	Adorer
+RAFLER	3	Tout prendre
+RAGE	1	Colère|Maladie du chien
+RAGOT	3	Commérage
+RAIDE	2	Rigide|Pentu
+RAIDIR	3	Tendre
+RAINURE	3	Entaille longue
+RAJEUNIR	2	Paraître plus jeune
+RÂLE	4	Souffle rauque|Oiseau des marais
+RALENTIR	1	Freiner
+RÂLER	2	Protester
+RALLIER	3	Rejoindre
+RAMAGE	4	Chant des oiseaux
+RAMASSER	1	Recueillir
+RAMBARDE	3	Garde-fou
+RAMENER	1	Reconduire
+RAMIER	4	Gros pigeon
+RANCŒUR	3	Amertume
+RANÇON	2	Prix de la libération
+RANGÉE	2	File
+RANIMER	3	Réveiller
+RAPIÉCER	4	Raccommoder
+RASSASIER	3	Combler la faim
+RASSURER	1	Tranquilliser
+RATATINÉ	3	Ridé
+RATISSER	3	Passer le râteau|Fouiller
+RATTRAPER	1	Rejoindre
+RAUQUE	3	Voix éraillée
+RAVAGE	3	Dévastation
+RAVIR	3	Enchanter|Enlever
+RAVIVER	3	Ranimer
+RAYER	2	Barrer
+RAYURE	2	Strie
+RÉAGIR	2	Répondre
+REBELLE	2	Insoumis
+REBONDIR	2	Faire un bond
+REBORD	2	Bord en saillie
+REBUT	4	Déchet
+RECEL	4	Détention d'objets volés
+RECEVOIR	1	Accueillir
+RÉCHAUD	3	Petit fourneau
+RECOUDRE	3	Coudre à nouveau
+RECULER	1	Aller en arrière
+REDOUTER	2	Craindre
+REDRESSER	2	Remettre droit
+RÉFLÉCHIR	1	Penser
+REFUSER	1	Dire non
+RÉGALER	2	Offrir un bon repas
+REGARDER	1	Observer
+RÉGIMENT	2	Unité militaire
+RÉGNER	2	Gouverner
+REGRETTER	1	Déplorer
+REJETER	2	Refuser
+RÉJOUIR	2	Faire plaisir
+RELÂCHER	2	Libérer
+RELIER	2	Joindre
+REMÈDE	2	Médicament
+REMORDS	2	Regret d'une faute
+REMPARTS	3	Murailles
+REMUER	2	Agiter
+RENCONTRE	1	Rendez-vous
+RENDRE	1	Restituer
+RENFORT	2	Aide supplémentaire
+RENIER	3	Désavouer
+RENIFLER	2	Sentir
+RENTRER	1	Revenir chez soi
+RENVERSER	1	Faire tomber
+RÉPANDRE	2	Étaler
+RÉPARER	1	Remettre en état
+REPENTIR	4	Regret
+RÉPLIQUER	3	Riposter
+REPOUSSER	2	Rejeter
+REPU	4	Rassasié
+RESCAPÉ	3	Survivant
+RÉSISTER	2	Tenir bon
+RÉSOUDRE	2	Trouver la solution
+RESSORT	2	Spirale élastique
+RÉTICENT	3	Hésitant
+RETIRER	1	Enlever
+RETRAITE	2	Fin de carrière|Recul
+RÉUSSIR	1	Avoir du succès
+RÉVOLTE	2	Rébellion
+RHUME	1	Nez qui coule
+RICANER	3	Rire méchamment
+RICOCHER	3	Rebondir sur l'eau
+RIDER	3	Plisser
+RIDICULE	1	Grotesque
+RIMER	3	Faire des vers
+RINCER	2	Passer à l'eau claire
+RIPOSTE	3	Contre-attaque
+RIVERAIN	3	Habitant du bord
+ROBUSTE	2	Solide
+RÔDER	3	Errer avec de mauvaises intentions
+ROGNE	4	Colère
+ROITELET	4	Minuscule oiseau|Petit roi
+RONCE	2	Branche épineuse
+RONCHON	3	Grognon
+RONDIN	3	Bûche ronde
+RONFLER	1	Faire du bruit en dormant
+RONGER	2	Grignoter
+RONRONNER	2	Chanter comme le chat
+ROQUET	3	Petit chien hargneux
+ROTURIER	4	Non noble
+ROUCOULER	3	Chanter comme le pigeon
+ROUGIR	1	Devenir rouge
+ROUILLER	2	S'oxyder
+ROULER	1	Avancer en tournant
+ROUQUIN	2	Roux
+ROUSPÉTER	3	Râler
+ROUSSIR	3	Brûler légèrement
+RUADE	3	Coup de sabot
+RUBIS	2	Pierre rouge
+RUDE	2	Rugueux|Pénible
+RUER	3	Lancer les sabots
+RUGUEUX	3	Rêche
+RUISSELER	3	Couler
+RUMEUR	2	Bruit qui court
+RUMINER	3	Remâcher
+RUPTURE	2	Séparation
+RUSTRE	3	Grossier
+RUTILER	4	Briller
+SABLER	4	Fêter au champagne
+SACCAGER	3	Dévaster
+SAGACE	4	Perspicace
+SAIGNER	2	Perdre du sang
+SAILLIE	4	Avancée
+SALUER	1	Dire bonjour
+SANGLOTER	2	Pleurer fort
+SAPER	3	Miner|Habiller
+SARCLER	4	Désherber
+SARMENT	4	Rameau de vigne
+SATISFAIT	2	Content
+SAUGRENU	4	Bizarre
+SAUMÂTRE	4	Mêlé d'eau salée
+SAUTILLER	2	Faire de petits sauts
+SAUVER	1	Secourir
+SAVANT	2	Érudit
+SAVOURER	2	Déguster
+SCÉLÉRAT	4	Criminel
+SCELLER	3	Fermer d'un sceau
+SCRUPULE	3	Hésitation morale
+SCRUTER	3	Observer attentivement
+SECOUER	2	Agiter
+SECOURIR	2	Aider
+SÉDUIRE	2	Charmer
+SEIGLE	3	Céréale
+SELLER	3	Harnacher un cheval
+SEREIN	2	Calme
+SÉRÉNADE	3	Chant sous le balcon
+SERMENT	2	Promesse solennelle
+SERPE	3	Outil à lame courbe
+SERPENTER	3	Faire des méandres
+SERVIR	1	Être utile|Donner à table
+SEUIL	3	Entrée|Limite
+SÉVÈRE	2	Strict
+SEVRER	4	Priver du lait maternel
+SILLAGE	3	Trace du bateau
+SINGER	3	Imiter
+SINISTRE	2	Lugubre|Catastrophe
+SIR	3	Titre anglais
+SIROTER	3	Boire à petites gorgées
+SOBRE	3	Modéré
+SOI	2	Sa propre personne
+SOIGNER	1	Guérir
+SOLIVE	4	Poutre
+SOMBRE	1	Obscur
+SOMNOLER	3	Dormir à moitié
+SONGER	2	Penser
+SONNER	1	Retentir
+SORDIDE	3	Sale|Ignoble
+SORNETTE	4	Bêtise
+SOUCOUPE	2	Petite assiette
+SOUFFLER	1	Expirer
+SOUFFLET	3	Gifle|Instrument à air
+SOUFFRIR	1	Avoir mal
+SOUHAITER	1	Désirer
+SOUILLER	3	Salir
+SOULAGER	2	Calmer la douleur
+SOULEVER	2	Lever
+SOUMETTRE	3	Proposer|Asservir
+SOUPÇON	2	Doute|Pincée
+SOUPIRER	2	Exhaler son ennui
+SOUPLE	2	Flexible
+SOURCIL	1	Poils au-dessus de l'œil
+SOURNOIS	3	Hypocrite
+SOUTENIR	2	Appuyer
+SOUVENIR	1	Mémoire
+SPLENDIDE	2	Magnifique
+STUPEUR	3	Étonnement
+SUAVE	4	Doux et agréable
+SUBIR	2	Endurer
+SUBIT	3	Soudain
+SUBLIME	2	Admirable
+SUCCOMBER	3	Mourir|Céder
+SUCER	2	Téter
+SUFFOQUER	3	Étouffer
+SUIF	4	Graisse animale
+SUINTER	4	S'écouler goutte à goutte
+SUIVRE	1	Aller derrière
+SURGIR	2	Apparaître brusquement
+SURPLOMB	4	Avancée au-dessus du vide
+SURSAUT	3	Mouvement brusque
+SUSURRER	3	Murmurer
+TABASSER	3	Rouer de coups
+TÂCHER	3	S'efforcer
+TACITE	4	Sous-entendu
+TAG	2	Graffiti
+TAIRE	3	Garder le silence
+TANNER	3	Préparer le cuir|Harceler
+TAPISSER	2	Recouvrir de papier peint
+TAQUIN	2	Malicieux
+TAQUINER	2	Agacer gentiment
+TARAUDER	4	Tourmenter
+TARDER	2	Traîner
+TARDIF	3	Qui vient tard
+TARI	3	À sec
+TÂTER	3	Palper
+TÂTONNER	3	Chercher à l'aveugle
+TAUDIS	3	Logement misérable
+TAVERNE	3	Auberge
+TEIGNE	4	Mite|Personne méchante
+TEINDRE	3	Colorer
+TENACE	3	Obstiné
+TENAILLE	3	Pince
+TENDRE	1	Affectueux|Allonger
+TÉNÈBRES	3	Obscurité
+TENTURE	3	Tapisserie
+TESSON	4	Débris de verre
+TÊTU	1	Entêté
+TIÈDE	2	Ni chaud ni froid
+TIGNASSE	3	Chevelure en désordre
+TILLEUL	2	Arbre à tisane
+TIMBALE	3	Gobelet|Tambour
+TINTER	3	Sonner
+TIRAILLÉ	3	Partagé
+TIRELIRE	1	Petit cochon à pièces
+TISONNIER	4	Il attise le feu
+TISSER	2	Faire une toile
+TITAN	3	Géant
+TITUBER	3	Chanceler
+TOISER	4	Regarder de haut
+TOLÉRER	2	Supporter
+TOMBEREAU	4	Charrette basculante
+TON	1	Possessif|Inflexion de voix
+TONNELLE	3	Abri de verdure
+TONNER	3	Gronder
+TORCHON	2	Linge de cuisine
+TORDRE	2	Tourner
+TOUPIE	2	Jouet qui tourne
+TOURBE	4	Combustible des marais
+TOURMENT	3	Supplice
+TRACAS	3	Souci
+TRACER	2	Dessiner
+TRAÎNER	2	Tirer|Lambiner
+TRAÎTRE	2	Félon
+TRAME	3	Intrigue|Fils du tissu
+TRANCHER	2	Couper|Décider
+TRAVÉE	4	Rangée de bancs
+TRÉBUCHER	2	Faire un faux pas
+TRÊVE	3	Pause dans le combat
+TRICHER	1	Frauder
+TRICOTER	2	Faire un pull
+TRIMER	4	Travailler dur
+TRINGLE	3	Barre à rideaux
+TRINQUER	3	Lever son verre
+TRIOMPHER	3	Vaincre
+TRIPOTER	3	Toucher sans cesse
+TROMPER	2	Duper
+TRÔNER	4	Siéger en majesté
+TROQUER	3	Échanger
+TROUBLER	2	Perturber
+TROUSSEAU	3	Ensemble de clés
+TRUAND	3	Malfrat
+TRUC	1	Machin|Astuce
+TRUELLE	3	Outil du maçon
+TUMULTE	3	Agitation bruyante
+TURBULENT	2	Agité
+TUTEUR	3	Protecteur légal|Piquet de plante
+ULCÈRE	4	Plaie de l'estomac
+USURIER	4	Prêteur abusif
+VACARME	2	Tapage
+VACILLER	3	Chanceler
+VAGABOND	2	Sans domicile
+VAILLANT	2	Courageux
+VAINCRE	2	Battre
+VALSER	3	Danser à trois temps
+VAN	3	Fourgon à chevaux
+VANITÉ	3	Orgueil
+VANNER	4	Trier le grain|Épuiser
+VANTARD	2	Fanfaron
+VANTER	3	Faire l'éloge
+VARECH	4	Algues échouées
+VASTE	2	Étendu
+VAUTRER	4	S'affaler
+VEILLER	2	Ne pas dormir|Surveiller
+VEINARD	3	Chanceux
+VELOURS	2	Tissu doux
+VENGER	2	Réparer une offense
+VENIN	2	Poison du serpent
+VERDURE	2	Végétation
+VERGLAS	1	Glace sur la route
+VERMINE	3	Parasites
+VERNIR	3	Faire briller
+VERROU	2	Loquet
+VERSER	2	Faire couler
+VERTIGE	1	Peur du vide
+VEUF	2	Il a perdu sa femme
+VEXER	2	Froisser
+VICAIRE	4	Adjoint du curé
+VIGUEUR	3	Force
+VIRGULE	1	Signe de ponctuation
+VISIÈRE	3	Partie de casquette
+VIT	1	Aperçut|Est en vie
+VIVACE	4	Résistant
+VIVAT	4	Acclamation
+VIVIER	4	Bassin à poissons
+VOCABLE	4	Mot
+VOCIFÉRER	4	Hurler
+VOGUER	3	Naviguer
+VOIR	1	Regarder
+VOLAILLE	2	Poulet ou dinde
+VOLTIGER	3	Voleter
+VOMIR	2	Rendre
+VORACE	3	Glouton
+VOUER	4	Consacrer
+ZÉZAYER	4	Prononcer les S en Z
