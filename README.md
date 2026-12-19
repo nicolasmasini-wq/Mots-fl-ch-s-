@@ -63,7 +63,7 @@ Le bouton « Nouvelle grille » génère une grille sur le téléphone, sans ré
 
 Le dictionnaire est `core/src/main/resources/fr/motsfleches/core/dictionnaire.tsv`
 (une ligne par mot : `MOT<TAB>niveau<TAB>définition 1|définition 2`, accents permis).
-Il contient environ 1 760 mots. Plus il est riche, plus les grilles sont variées.
+Il contient environ 4 000 mots (≈ 7 100 en comptant les thèmes et les définitions difficiles). Plus il est riche, plus les grilles sont variées.
 
 ## Thèmes
 
