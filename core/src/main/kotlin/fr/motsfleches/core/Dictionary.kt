@@ -11,6 +11,9 @@ enum class Theme(val label: String, val emoji: String) {
     ANIMAUX("Animaux", "🐾"),
     /** Espace Ados : 3 niveaux, vocabulaire du collège et du lycée, sans mots rares ni pièges. */
     ADOS("Ados 13-16 ans", "🎒"),
+    MUSIQUE("Musique", "🎵"),
+    FRANCE("France et régions", "🇫🇷"),
+    NATURE("Nature", "🌿"),
     ;
 
     companion object {

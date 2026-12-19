@@ -63,13 +63,13 @@ Le bouton « Nouvelle grille » génère une grille sur le téléphone, sans ré
 
 Le dictionnaire est `core/src/main/resources/fr/motsfleches/core/dictionnaire.tsv`
 (une ligne par mot : `MOT<TAB>niveau<TAB>définition 1|définition 2`, accents permis).
-Il contient environ 1 760 mots. Plus il est riche, plus les grilles sont variées.
+Il contient environ 4 000 mots (≈ 7 100 en comptant les thèmes et les définitions difficiles). Plus il est riche, plus les grilles sont variées.
 
 ## Thèmes
 
 « Nouvelle grille » propose un niveau puis un thème : 🎬 Cinéma, ⚽ Sport, 🌍 Géographie, 🍳 Cuisine,
-🎓 Culture générale, ou 🎲 Sans thème. Les mots du thème (fichier
-`core/src/main/resources/fr/motsfleches/core/themes.tsv`, environ 650 à 700 par thème) sont placés en
+🎓 Culture générale, 🐾 Animaux, 🎒 Ados, 🎵 Musique, 🇫🇷 France et régions, 🌿 Nature, ou 🎲 Sans thème. Les mots du thème (fichier
+`core/src/main/resources/fr/motsfleches/core/themes.tsv`, environ 350 à 700 par thème) sont placés en
 priorité avec une définition propre au thème, et le mot mystère est pris dans le thème. Le reste de la
 grille est complété avec le dictionnaire général.
 

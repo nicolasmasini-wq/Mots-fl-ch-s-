@@ -25,7 +25,11 @@ class ShareDailyBadgeTest {
         assertEquals(code.generate(dictionary), code.generate(dictionary))
         assertNull(PuzzleCode.parse("5X-ABCDEF"))
         assertNull(PuzzleCode.parse("21-ABC"))
-        assertNull(PuzzleCode.parse("29-ABCDEF"))
+        assertNull(PuzzleCode.parse("2C-ABCDEF"))
+        // Au-delà de 9 thèmes, le 2e caractère devient une lettre ; les anciens codes ne changent pas.
+        assertEquals("2A", PuzzleCode(2, Theme.NATURE, 0).text.take(2))
+        assertEquals(Theme.NATURE, PuzzleCode.parse("2A-000000")?.theme)
+        assertEquals(Theme.CINEMA, PuzzleCode.parse("21-000000")?.theme)
     }
 
     @Test fun `grille du jour stable et différente chaque jour`() {
@@ -49,7 +53,7 @@ class ShareDailyBadgeTest {
 
     @Test fun `badges`() {
         assertTrue(Badge.earned(emptyList(), 0, 0).isEmpty())
-        val grids = Theme.entries.map { FinishedGrid(4, 100, 3, 0, it) }
+        val grids = Theme.entries.take(6).map { FinishedGrid(4, 100, 3, 0, it) }
         val b = Badge.earned(grids, 1, 3)
         assertTrue(Badge.PREMIERE in b && Badge.EXPLORATEUR in b && Badge.EXPERT_SANS_AIDE in b && Badge.ECLAIR in b)
         assertTrue(Badge.SERIE3 in b && Badge.SERIE7 !in b && Badge.DIX !in b)
